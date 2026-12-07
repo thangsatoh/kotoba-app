@@ -1,0 +1,17 @@
+{
+  "_ghi_chu": "Liệt kê các file từ vựng. Thêm file mới = thêm một dòng vào 'files'. Muốn tạm ẩn một file: thêm \"enabled\": false.",
+  "files": [
+    {
+      "file": "G1-1.json",
+      "title": "G1-1 · Từ vựng"
+    },
+    {
+      "file": "G1-Td-thD.json",
+      "title": "G1 · Tự/Tha động"
+    },
+    {
+      "file": "G1-doiNghia.json",
+      "title": "G1 · Trái nghĩa"
+    }
+  ]
+}

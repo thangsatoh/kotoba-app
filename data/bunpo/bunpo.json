@@ -1,0 +1,2325 @@
+[
+  {
+    "category_id": 1,
+    "category": "I. 動作の対象",
+    "category_vi": "Đối tượng hành động",
+    "items": [
+      {
+        "id": 1,
+        "pattern": "～について",
+        "reading": "について",
+        "level": "N2",
+        "meaning": "về…",
+        "note": null,
+        "examples": [
+          {"jp": "日本の歴史について研究しています。", "vi": "Tôi đang nghiên cứu về lịch sử Nhật Bản."}
+        ]
+      },
+      {
+        "id": 2,
+        "pattern": "～に関して・～に関する",
+        "reading": "にかんして・にかんする",
+        "level": "N2",
+        "meaning": "liên quan đến…",
+        "note": null,
+        "examples": [
+          {"jp": "その件に関して、新しい情報が入った。", "vi": "Về vụ việc đó, đã có thông tin mới."}
+        ]
+      },
+      {
+        "id": 3,
+        "pattern": "～に対して・～に対する",
+        "reading": "にたいして・にたいする",
+        "level": "N2",
+        "meaning": "đối với…",
+        "note": null,
+        "examples": [
+          {"jp": "目上の人に対して敬語を使う。", "vi": "Dùng kính ngữ đối với người bề trên."}
+        ]
+      },
+      {
+        "id": 4,
+        "pattern": "～にこたえて・～にこたえる",
+        "reading": "にこたえて・にこたえる",
+        "level": "N2",
+        "meaning": "đáp lại…, đáp ứng…",
+        "note": null,
+        "examples": [
+          {"jp": "ファンの期待にこたえて歌った。", "vi": "Đã hát để đáp lại kỳ vọng của người hâm mộ."}
+        ]
+      },
+      {
+        "id": 5,
+        "pattern": "～をめぐって・～をめぐる",
+        "reading": "をめぐって・をめぐる",
+        "level": "N2",
+        "meaning": "xoay quanh…",
+        "note": null,
+        "examples": [
+          {"jp": "遺産をめぐって兄弟で争っている。", "vi": "Anh em đang tranh chấp xoay quanh vấn đề di sản."}
+        ]
+      },
+      {
+        "id": 6,
+        "pattern": "～向けに・～向けの・～向けだ",
+        "reading": "むけに・むけの・むけだ",
+        "level": "N2",
+        "meaning": "dành cho…",
+        "note": null,
+        "examples": [
+          {"jp": "これは初心者向けの教科書です。", "vi": "Đây là sách giáo khoa dành cho người mới bắt đầu."}
+        ]
+      },
+      {
+        "id": 7,
+        "pattern": "～にかかわる",
+        "reading": "にかかわる",
+        "level": "N1",
+        "meaning": "liên quan đến…, ảnh hưởng đến…",
+        "note": "văn viết, quan trọng",
+        "examples": [
+          {"jp": "命にかかわる重大な病気だ。", "vi": "Đây là căn bệnh nghiêm trọng liên quan đến tính mạng."},
+          {"jp": "彼の今後の人生にかかわる問題だ。", "vi": "Đây là vấn đề ảnh hưởng đến cuộc đời sau này của anh ấy."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 2,
+    "category": "II. 目的",
+    "category_vi": "Mục đích",
+    "items": [
+      {
+        "id": 8,
+        "pattern": "～ように",
+        "reading": "ように",
+        "level": "N2",
+        "meaning": "để…, sao cho…",
+        "note": null,
+        "examples": [
+          {"jp": "忘れないようにメモをする。", "vi": "Tôi ghi chú để không quên."}
+        ]
+      },
+      {
+        "id": 9,
+        "pattern": "～上で",
+        "reading": "うえで",
+        "level": "N2",
+        "meaning": "để (làm bước chuẩn bị)…",
+        "note": null,
+        "examples": [
+          {"jp": "日本で働く上で、言葉は不可欠だ。", "vi": "Để làm việc ở Nhật, ngôn ngữ là không thể thiếu."}
+        ]
+      },
+      {
+        "id": 10,
+        "pattern": "～べく",
+        "reading": "べく",
+        "level": "N1",
+        "meaning": "nhằm mục đích…",
+        "note": "văn viết, quan trọng",
+        "examples": [
+          {"jp": "彼は歌手になるべく毎日練習している。", "vi": "Anh ấy luyện tập mỗi ngày nhằm trở thành ca sĩ."},
+          {"jp": "問題を解決すべく会議が開かれた。", "vi": "Cuộc họp đã được tổ chức nhằm giải quyết vấn đề."}
+        ]
+      },
+      {
+        "id": 11,
+        "pattern": "～んがため (に)・～んがための",
+        "reading": "んがために・んがための",
+        "level": "N1",
+        "meaning": "để (cố gắng đạt được)…",
+        "note": "văn viết, quan trọng",
+        "examples": [
+          {"jp": "家族を守らんがため、必死に働いた。", "vi": "Anh ấy làm việc chăm chỉ để bảo vệ gia đình."},
+          {"jp": "勝利せんがために戦った。", "vi": "Chiến đấu để giành chiến thắng."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 3,
+    "category": "III. 手段・媒介",
+    "category_vi": "Phương tiện & Trung gian",
+    "items": [
+      {
+        "id": 12,
+        "pattern": "～によって・～による",
+        "reading": "によって・による",
+        "level": "N2",
+        "meaning": "bằng cách…, do…",
+        "note": null,
+        "examples": [
+          {"jp": "バスによって学校へ行く。", "vi": "Đi học bằng xe buýt."}
+        ]
+      },
+      {
+        "id": 13,
+        "pattern": "～によって",
+        "reading": "によって",
+        "level": "N2",
+        "meaning": "tùy vào… (sự khác biệt)",
+        "note": null,
+        "examples": [
+          {"jp": "人によって考え方が違う。", "vi": "Cách suy nghĩ khác nhau tùy vào mỗi người."}
+        ]
+      },
+      {
+        "id": 14,
+        "pattern": "～によると・～によれば",
+        "reading": "によると・によれば",
+        "level": "N2",
+        "meaning": "theo như (nguồn thông tin)…",
+        "note": null,
+        "examples": [
+          {"jp": "天気予報によれば、明日は雨らしい。", "vi": "Theo dự báo thời tiết, có vẻ ngày mai trời sẽ mưa."}
+        ]
+      },
+      {
+        "id": 15,
+        "pattern": "～を通じて・～を通して",
+        "reading": "をつうじて・をとおして",
+        "level": "N2",
+        "meaning": "thông qua…",
+        "note": null,
+        "examples": [
+          {"jp": "友人を通じて彼と知り合った。", "vi": "Tôi quen anh ấy thông qua một người bạn."}
+        ]
+      },
+      {
+        "id": 16,
+        "pattern": "～をもって",
+        "reading": "をもって",
+        "level": "N1",
+        "meaning": "bằng…, tại thời điểm…",
+        "note": "văn viết, trang trọng",
+        "examples": [
+          {"jp": "本日をもって閉会いたします。", "vi": "Hôm nay chúng tôi xin bế mạc."},
+          {"jp": "優れた技術をもって製品を作る。", "vi": "Làm ra sản phẩm bằng kỹ thuật ưu việt."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 4,
+    "category": "IV. 起点・終点・限界・範囲",
+    "category_vi": "Điểm bắt đầu・Kết thúc・Hạn mức・Phạm vi",
+    "items": [
+      {
+        "id": 17,
+        "pattern": "～をはじめ（として）・～をはじめとする",
+        "reading": "をはじめ（として）・をはじめとする",
+        "level": "N2",
+        "meaning": "Trước tiên là… (đại diện tiêu biểu)",
+        "note": null,
+        "examples": [
+          {"jp": "この学校には、日本をはじめとして多くの国の学生がいる。", "vi": "Trường này có sinh viên từ nhiều quốc gia, bắt đầu từ Nhật Bản."}
+        ]
+      },
+      {
+        "id": 18,
+        "pattern": "～からして",
+        "reading": "からして",
+        "level": "N2",
+        "meaning": "Ngay từ… (đã thấy có điểm đặc trưng)",
+        "note": null,
+        "examples": [
+          {"jp": "服装からして、彼らしくない。", "vi": "Ngay từ cách ăn mặc đã thấy không giống anh ấy."}
+        ]
+      },
+      {
+        "id": 19,
+        "pattern": "～から～にかけて",
+        "reading": "から～にかけて",
+        "level": "N2",
+        "meaning": "Từ… đến… (khoảng thời gian/địa điểm)",
+        "note": null,
+        "examples": [
+          {"jp": "昨夜から今朝にかけて雨が降った。", "vi": "Trời mưa từ đêm qua đến sáng nay."}
+        ]
+      },
+      {
+        "id": 20,
+        "pattern": "～にわたって・～にわたる",
+        "reading": "にわたって・にわたる",
+        "level": "N2",
+        "meaning": "Suốt/ Khắp… (phạm vi rộng)",
+        "note": null,
+        "examples": [
+          {"jp": "5年間にわたって研究を続けた。", "vi": "Tiếp tục nghiên cứu suốt 5 năm."}
+        ]
+      },
+      {
+        "id": 21,
+        "pattern": "～を通じて・～を通して",
+        "reading": "をつうじて・をとおして",
+        "level": "N2",
+        "meaning": "Suốt trong khoảng thời gian…",
+        "note": null,
+        "examples": [
+          {"jp": "この地方は一年を通じて暖かい。", "vi": "Vùng này ấm áp quanh năm."}
+        ]
+      },
+      {
+        "id": 22,
+        "pattern": "～を皮切りに（して）・～を皮切りとして",
+        "reading": "をかわきりに（して）・をかわきりとして",
+        "level": "N1",
+        "meaning": "Bắt đầu với… (sau đó bùng nổ/phát triển tiếp)",
+        "note": "quan trọng, văn viết",
+        "examples": [
+          {"jp": "ピアノの発表会を皮切りに、音楽活動を始めた。", "vi": "Bắt đầu hoạt động âm nhạc với buổi biểu diễn piano."}
+        ]
+      },
+      {
+        "id": 23,
+        "pattern": "～に至るまで",
+        "reading": "にいたるまで",
+        "level": "N1",
+        "meaning": "Đến tận mức/ Đến cả…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "掃除は天井から床に至るまで完璧だ。", "vi": "Việc dọn dẹp hoàn hảo từ trần nhà đến tận sàn nhà."}
+        ]
+      },
+      {
+        "id": 24,
+        "pattern": "～を限りに",
+        "reading": "をかぎりに",
+        "level": "N1",
+        "meaning": "Đến hết…/ Lần cuối…",
+        "note": null,
+        "examples": [
+          {"jp": "今日を限りに、この店は閉店する。", "vi": "Cửa hàng này sẽ đóng cửa từ hôm nay."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 5,
+    "category": "V. 時点・場面",
+    "category_vi": "Thời điểm・Tình huống",
+    "items": [
+      {
+        "id": 25,
+        "pattern": "～折（に）・～折の",
+        "reading": "おり（に）・おりの",
+        "level": "N2",
+        "meaning": "Nhân dịp/ Khi…",
+        "note": null,
+        "examples": [
+          {"jp": "お近くにお越しの折には、ぜひお立ち寄りください。", "vi": "Khi có dịp đến gần đây, xin hãy ghé qua."}
+        ]
+      },
+      {
+        "id": 26,
+        "pattern": "～際に・～際の",
+        "reading": "さいに・さいの",
+        "level": "N2",
+        "meaning": "Khi… (trang trọng)",
+        "note": null,
+        "examples": [
+          {"jp": "申し込みの際に、身分証明書が必要です。", "vi": "Khi đăng ký, cần có giấy tờ tùy thân."}
+        ]
+      },
+      {
+        "id": 27,
+        "pattern": "～に際して",
+        "reading": "にさいして",
+        "level": "N2",
+        "meaning": "Nhân khi bắt đầu… (chuẩn bị sự kiện)",
+        "note": null,
+        "examples": [
+          {"jp": "開店に際して、多くの花が届いた。", "vi": "Nhân dịp khai trương, nhiều hoa đã được gửi đến."}
+        ]
+      },
+      {
+        "id": 28,
+        "pattern": "～最中に・～最中だ",
+        "reading": "さいちゅうに・さいちゅうだ",
+        "level": "N2",
+        "meaning": "Đúng lúc đang cao trào…",
+        "note": null,
+        "examples": [
+          {"jp": "試合の最中に雨が降ってきた。", "vi": "Đang lúc trận đấu diễn ra thì trời đổ mưa."}
+        ]
+      },
+      {
+        "id": 29,
+        "pattern": "～にあって",
+        "reading": "にあって",
+        "level": "N1",
+        "meaning": "Trong hoàn cảnh/ Ở vào tình thế…",
+        "note": "quan trọng, văn viết",
+        "examples": [
+          {"jp": "厳しい状況にあって、彼は諦めなかった。", "vi": "Trong hoàn cảnh khắc nghiệt, anh ấy đã không bỏ cuộc."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 6,
+    "category": "VI. 時間的同時性",
+    "category_vi": "Tính đồng thời",
+    "items": [
+      {
+        "id": 30,
+        "pattern": "～たとたんに",
+        "reading": "たとたんに",
+        "level": "N2",
+        "meaning": "Vừa mới… thì ngay lập tức (bất ngờ)",
+        "note": null,
+        "examples": [
+          {"jp": "家を出たとたんに、雨が降ってきた。", "vi": "Vừa mới ra khỏi nhà thì trời đổ mưa."}
+        ]
+      },
+      {
+        "id": 31,
+        "pattern": "～かと思うと・～かと思ったら",
+        "reading": "かとおもうと・かとおもったら",
+        "level": "N2",
+        "meaning": "Vừa mới thấy… thì đã…",
+        "note": null,
+        "examples": [
+          {"jp": "赤ちゃんは泣いたかと思うと、もう笑っている。", "vi": "Em bé vừa mới khóc xong thì đã cười ngay."}
+        ]
+      },
+      {
+        "id": 32,
+        "pattern": "～次第",
+        "reading": "しだい",
+        "level": "N2",
+        "meaning": "Sau khi… thì sẽ làm ngay (có ý chí)",
+        "note": null,
+        "examples": [
+          {"jp": "到着次第、ご連絡いたします。", "vi": "Ngay sau khi đến, tôi sẽ liên lạc."}
+        ]
+      },
+      {
+        "id": 33,
+        "pattern": "～が早いか",
+        "reading": "がはやいか",
+        "level": "N1",
+        "meaning": "Vừa mới… xong là ngay lập tức (nhanh chóng)",
+        "note": "quan trọng, văn viết",
+        "examples": [
+          {"jp": "ベルが鳴るが早いか、生徒たちが教室を飛び出した。", "vi": "Chuông vừa reo là học sinh phóng ngay ra khỏi lớp."}
+        ]
+      },
+      {
+        "id": 34,
+        "pattern": "～や・～や否や",
+        "reading": "や・やいなや",
+        "level": "N1",
+        "meaning": "Vừa mới… thì ngay (bất ngờ)",
+        "note": "quan trọng, văn viết",
+        "examples": [
+          {"jp": "帰宅するや否や、電話が鳴った。", "vi": "Vừa về đến nhà thì điện thoại reo."}
+        ]
+      },
+      {
+        "id": 35,
+        "pattern": "～なり",
+        "reading": "なり",
+        "level": "N1",
+        "meaning": "Vừa mới… là đã lập tức (hành động bất thường)",
+        "note": "văn viết",
+        "examples": [
+          {"jp": "彼は部屋に入ってくるなり、怒り出した。", "vi": "Anh ấy vừa bước vào phòng là đã nổi giận."}
+        ]
+      },
+      {
+        "id": 36,
+        "pattern": "～そばから",
+        "reading": "そばから",
+        "level": "N1",
+        "meaning": "Vừa mới… là lại cứ… (lặp đi lặp lại)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "掃除するそばから子供が散らかす。", "vi": "Vừa dọn dẹp xong thì trẻ con lại làm bừa."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 7,
+    "category": "VII. 時間的前後関係",
+    "category_vi": "Mối quan hệ trước sau về thời gian",
+    "items": [
+      {
+        "id": 37,
+        "pattern": "～てはじめて",
+        "reading": "てはじめて",
+        "level": "N2",
+        "meaning": "Sau khi…, lần đầu tiên mới…",
+        "note": null,
+        "examples": [
+          {"jp": "先生に指摘されてはじめて、自分の間違いに気づいた。", "vi": "Sau khi được thầy chỉ ra, tôi mới nhận ra lỗi của mình."}
+        ]
+      },
+      {
+        "id": 38,
+        "pattern": "～上で・～上の",
+        "reading": "うえで・うえの",
+        "level": "N2",
+        "meaning": "Sau khi… (điều kiện quan trọng cho hành động sau)",
+        "note": null,
+        "examples": [
+          {"jp": "資料を確認した上で、返事をする。", "vi": "Sau khi kiểm tra tài liệu xong, tôi sẽ trả lời."}
+        ]
+      },
+      {
+        "id": 39,
+        "pattern": "～て以来",
+        "reading": "ていらい",
+        "level": "N2",
+        "meaning": "Kể từ khi… đến giờ vẫn tiếp tục",
+        "note": null,
+        "examples": [
+          {"jp": "日本に来て以来、ずっと忙しい。", "vi": "Kể từ khi đến Nhật, tôi luôn bận rộn."}
+        ]
+      },
+      {
+        "id": 40,
+        "pattern": "～てからでないと・～てからでなければ",
+        "reading": "てからでないと・てからでなければ",
+        "level": "N2",
+        "meaning": "Nếu không… thì không thể làm gì sau đó",
+        "note": null,
+        "examples": [
+          {"jp": "許可をもらってからでないと、何もできない。", "vi": "Nếu không được phép thì không thể làm gì cả."}
+        ]
+      },
+      {
+        "id": 41,
+        "pattern": "～に先立って・～に先立つ",
+        "reading": "にさきだって・にさきだつ",
+        "level": "N2",
+        "meaning": "Trước khi làm gì đó (như chuẩn bị)",
+        "note": null,
+        "examples": [
+          {"jp": "開会に先立って、挨拶が行われた。", "vi": "Trước khi khai mạc, một bài phát biểu đã được thực hiện."}
+        ]
+      },
+      {
+        "id": 42,
+        "pattern": "～てからというもの",
+        "reading": "てからというもの",
+        "level": "N1",
+        "meaning": "Kể từ khi…, trạng thái đó vẫn tiếp diễn",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "子供が生まれてからというもの、自分の時間がない。", "vi": "Kể từ khi sinh con, tôi không còn thời gian cho bản thân."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 8,
+    "category": "VIII. 進行",
+    "category_vi": "Tiến triển",
+    "items": [
+      {
+        "id": 43,
+        "pattern": "～一方だ",
+        "reading": "いっぽうだ",
+        "level": "N2",
+        "meaning": "Đang ngày càng thay đổi theo chiều hướng xấu",
+        "note": null,
+        "examples": [
+          {"jp": "最近、物価は上がる一方だ。", "vi": "Gần đây, vật giá ngày càng tăng."}
+        ]
+      },
+      {
+        "id": 44,
+        "pattern": "～ばかりだ",
+        "reading": "ばかりだ",
+        "level": "N2",
+        "meaning": "Đang ngày càng thay đổi theo chiều hướng xấu",
+        "note": null,
+        "examples": [
+          {"jp": "台風の影響で、被害は広がるばかりだ。", "vi": "Do ảnh hưởng của bão, thiệt hại ngày càng lan rộng."}
+        ]
+      },
+      {
+        "id": 45,
+        "pattern": "～つつある",
+        "reading": "つつある",
+        "level": "N2",
+        "meaning": "Đang dần thay đổi",
+        "note": null,
+        "examples": [
+          {"jp": "景気は少しずつ回復しつつある。", "vi": "Kinh tế đang dần hồi phục từng chút một."}
+        ]
+      },
+      {
+        "id": 46,
+        "pattern": "～を余儀なくされる",
+        "reading": "をよぎなくされる",
+        "level": "N1",
+        "meaning": "Buộc phải làm gì đó (không mong muốn)",
+        "note": "quan trọng, văn viết",
+        "examples": [
+          {"jp": "悪天候のため、試合の中止を余儀なくされた。", "vi": "Do thời tiết xấu, buộc phải hủy bỏ trận đấu."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 9,
+    "category": "IX. 相関関係",
+    "category_vi": "Mối quan hệ tương quan",
+    "items": [
+      {
+        "id": 47,
+        "pattern": "～ば～ほど・～ほど",
+        "reading": "ば～ほど・ほど",
+        "level": "N2",
+        "meaning": "Càng… thì càng…",
+        "note": null,
+        "examples": [
+          {"jp": "練習すればするほど、上手になる。", "vi": "Càng luyện tập thì càng giỏi."}
+        ]
+      },
+      {
+        "id": 48,
+        "pattern": "～につれて",
+        "reading": "につれて",
+        "level": "N2",
+        "meaning": "Cùng với sự thay đổi, cái khác cũng thay đổi",
+        "note": null,
+        "examples": [
+          {"jp": "年を取るにつれて、体力が落ちてくる。", "vi": "Càng lớn tuổi, thể lực càng giảm."}
+        ]
+      },
+      {
+        "id": 49,
+        "pattern": "～にしたがって",
+        "reading": "にしたがって",
+        "level": "N2",
+        "meaning": "Cùng với sự thay đổi, cái khác cũng thay đổi",
+        "note": null,
+        "examples": [
+          {"jp": "高くなるにしたがって、空気が薄くなる。", "vi": "Càng lên cao, không khí càng loãng."}
+        ]
+      },
+      {
+        "id": 50,
+        "pattern": "～に伴って",
+        "reading": "にともなって",
+        "level": "N2",
+        "meaning": "Cùng với sự thay đổi, cái khác cũng thay đổi",
+        "note": null,
+        "examples": [
+          {"jp": "人口の増加に伴って、ゴミ問題が深刻になる。", "vi": "Cùng với sự gia tăng dân số, vấn đề rác thải ngày càng nghiêm trọng."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 10,
+    "category": "X. 付帯や非付帯",
+    "category_vi": "Kèm theo & Không kèm theo",
+    "items": [
+      {
+        "id": 51,
+        "pattern": "～ついでに",
+        "reading": "ついでに",
+        "level": "N2",
+        "meaning": "Nhân tiện khi làm việc gì đó, làm luôn việc khác",
+        "note": null,
+        "examples": [
+          {"jp": "買い物のついでに、銀行に寄った。", "vi": "Nhân tiện đi mua sắm, tôi ghé qua ngân hàng."}
+        ]
+      },
+      {
+        "id": 52,
+        "pattern": "～つつ",
+        "reading": "つつ",
+        "level": "N2",
+        "meaning": "Vừa… vừa…",
+        "note": "văn viết",
+        "examples": [
+          {"jp": "将来のことを考えつつ、努力している。", "vi": "Vừa suy nghĩ về tương lai, tôi vừa nỗ lực."}
+        ]
+      },
+      {
+        "id": 53,
+        "pattern": "～ことなく",
+        "reading": "ことなく",
+        "level": "N2",
+        "meaning": "Mà không…",
+        "note": "văn viết",
+        "examples": [
+          {"jp": "彼は休むことなく働き続けた。", "vi": "Anh ấy tiếp tục làm việc mà không nghỉ ngơi."}
+        ]
+      },
+      {
+        "id": 54,
+        "pattern": "～かたわら",
+        "reading": "かたわら",
+        "level": "N1",
+        "meaning": "Bên cạnh công việc chính, còn làm việc khác",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼は教師の仕事のかたわら、小説を書いている。", "vi": "Bên cạnh công việc giáo viên, anh ấy còn viết tiểu thuyết."}
+        ]
+      },
+      {
+        "id": 55,
+        "pattern": "～がてら",
+        "reading": "がてら",
+        "level": "N1",
+        "meaning": "Nhân tiện làm việc gì đó, cũng đạt được mục đích khác",
+        "note": null,
+        "examples": [
+          {"jp": "散歩がてら、手紙を出しに行く。", "vi": "Nhân tiện đi dạo, tôi đi gửi thư luôn."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 11,
+    "category": "XI. 限定",
+    "category_vi": "Giới hạn",
+    "items": [
+      {
+        "id": 56,
+        "pattern": "～に限り",
+        "reading": "にかぎり",
+        "level": "N2",
+        "meaning": "Chỉ riêng… (đặc biệt)",
+        "note": null,
+        "examples": [
+          {"jp": "70歳以上の方に限り、入場無料です。", "vi": "Chỉ những người từ 70 tuổi trở lên mới được miễn phí vào cửa."}
+        ]
+      },
+      {
+        "id": 57,
+        "pattern": "～に限って",
+        "reading": "にかぎって",
+        "level": "N2",
+        "meaning": "Chỉ trong trường hợp… (thường là điều xấu xảy ra)",
+        "note": null,
+        "examples": [
+          {"jp": "出かけようとすると、限って雨が降る。", "vi": "Hễ chuẩn bị ra ngoài là y như rằng trời mưa."}
+        ]
+      },
+      {
+        "id": 58,
+        "pattern": "～かぎり（は）",
+        "reading": "かぎり（は）",
+        "level": "N2",
+        "meaning": "Chừng nào còn… thì…",
+        "note": null,
+        "examples": [
+          {"jp": "健康であるかぎり、仕事を続けたい。", "vi": "Chừng nào còn khỏe mạnh, tôi muốn tiếp tục làm việc."}
+        ]
+      },
+      {
+        "id": 59,
+        "pattern": "～（で）さえ / ～（で）すら",
+        "reading": "（で）さえ / （で）すら",
+        "level": "N2",
+        "meaning": "Ngay cả một ví dụ cực đoan như…",
+        "note": null,
+        "examples": [
+          {"jp": "彼でさえ分からない問題を、私が解けるはずがない。", "vi": "Ngay cả anh ấy còn không hiểu, tôi làm sao giải được."}
+        ]
+      },
+      {
+        "id": 60,
+        "pattern": "～こそ",
+        "reading": "こそ",
+        "level": "N2",
+        "meaning": "Chính là… (nhấn mạnh)",
+        "note": null,
+        "examples": [
+          {"jp": "これこそ私が探していた本だ。", "vi": "Đây chính là cuốn sách tôi đang tìm."}
+        ]
+      },
+      {
+        "id": 61,
+        "pattern": "～（で）のみ",
+        "reading": "（で）のみ",
+        "level": "N1",
+        "meaning": "Chỉ… (giới hạn)",
+        "note": "văn viết",
+        "examples": [
+          {"jp": "今日の会議は、役員のみ参加できる。", "vi": "Cuộc họp hôm nay chỉ có ban giám đốc mới được tham gia."}
+        ]
+      },
+      {
+        "id": 62,
+        "pattern": "～をおいて",
+        "reading": "をおいて",
+        "level": "N1",
+        "meaning": "Ngoài… ra không còn ai/cái gì (tốt nhất, duy nhất)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "この役ができるのは、彼をおいて他にはいない。", "vi": "Vai này ngoài anh ấy ra thì không ai làm được."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 12,
+    "category": "XII. 非限定",
+    "category_vi": "Không giới hạn",
+    "items": [
+      {
+        "id": 63,
+        "pattern": "～ばかりでなく・～ばかりか",
+        "reading": "ばかりでなく・ばかりか",
+        "level": "N2",
+        "meaning": "Không chỉ… mà còn…",
+        "note": null,
+        "examples": [
+          {"jp": "彼は日本語ばかりでなく、英語も話せる。", "vi": "Anh ấy không chỉ nói tiếng Nhật mà còn nói được tiếng Anh."}
+        ]
+      },
+      {
+        "id": 64,
+        "pattern": "～に限らず",
+        "reading": "にかぎらず",
+        "level": "N2",
+        "meaning": "Không chỉ… mà còn phạm vi rộng hơn",
+        "note": null,
+        "examples": [
+          {"jp": "このアニメは子供に限らず、大人にも人気がある。", "vi": "Bộ phim hoạt hình này không chỉ trẻ em mà người lớn cũng yêu thích."}
+        ]
+      },
+      {
+        "id": 65,
+        "pattern": "～のみならず",
+        "reading": "のみならず",
+        "level": "N1",
+        "meaning": "Không chỉ…",
+        "note": "văn viết, quan trọng",
+        "examples": [
+          {"jp": "それは本人みならず、家族にとっても重大な問題だ。", "vi": "Đó không chỉ là vấn đề của bản thân mà còn của cả gia đình."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 13,
+    "category": "XIII. 付加",
+    "category_vi": "Bổ sung",
+    "items": [
+      {
+        "id": 66,
+        "pattern": "～うえ(に)",
+        "reading": "うえ(に)",
+        "level": "N2",
+        "meaning": "Thêm vào đó…",
+        "note": null,
+        "examples": [
+          {"jp": "彼は頭がいい上に、性格も優しい。", "vi": "Anh ấy không chỉ thông minh mà còn tốt bụng."}
+        ]
+      },
+      {
+        "id": 67,
+        "pattern": "～はもちろん・～はもとより",
+        "reading": "はもちろん・はもとより",
+        "level": "N2",
+        "meaning": "…là đương nhiên, còn có cái khác nữa",
+        "note": null,
+        "examples": [
+          {"jp": "言葉はもちろん、習慣も学ぶ必要がある。", "vi": "Ngôn ngữ là đương nhiên, còn cần học cả phong tục nữa."}
+        ]
+      },
+      {
+        "id": 68,
+        "pattern": "～に加えて",
+        "reading": "にくわえて",
+        "level": "N2",
+        "meaning": "Thêm vào…",
+        "note": null,
+        "examples": [
+          {"jp": "記録的な大雨に加えて、台風も近づいている。", "vi": "Thêm vào trận mưa lớn kỷ lục, bão cũng đang đến gần."}
+        ]
+      },
+      {
+        "id": 69,
+        "pattern": "～はおろか",
+        "reading": "はおろか",
+        "level": "N1",
+        "meaning": "…là chuyện đương nhiên, thậm chí còn đến mức độ cực đoan hơn",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "忙しくて、休暇はおろか週末の休みもない。", "vi": "Bận đến mức không có cả ngày nghỉ cuối tuần, nói gì đến kỳ nghỉ dài."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 14,
+    "category": "XIV. 比較や最上級",
+    "category_vi": "So sánh & Cấp cao nhất",
+    "items": [
+      {
+        "id": 70,
+        "pattern": "～に比べて",
+        "reading": "にくらべて",
+        "level": "N2",
+        "meaning": "So với…",
+        "note": null,
+        "examples": [
+          {"jp": "去年に比べて、今年の冬は暖かい。", "vi": "So với năm ngoái, mùa đông năm nay ấm hơn."}
+        ]
+      },
+      {
+        "id": 71,
+        "pattern": "～ほど～ない",
+        "reading": "ほど～ない",
+        "level": "N2",
+        "meaning": "Không gì bằng… (so sánh nhất)",
+        "note": null,
+        "examples": [
+          {"jp": "この仕事ほど、やりがいのあるものはない。", "vi": "Không có công việc nào đáng làm bằng công việc này."}
+        ]
+      },
+      {
+        "id": 72,
+        "pattern": "～に限る",
+        "reading": "にかぎる",
+        "level": "N2",
+        "meaning": "…là tốt nhất",
+        "note": null,
+        "examples": [
+          {"jp": "暑い日は、ビールに限る。", "vi": "Ngày nóng thì bia là tuyệt nhất."}
+        ]
+      },
+      {
+        "id": 73,
+        "pattern": "～にもまして",
+        "reading": "にもまして",
+        "level": "N1",
+        "meaning": "Hơn cả…, còn hơn…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "以前にもまして、日本語が上手になった。", "vi": "Tiếng Nhật của tôi đã giỏi hơn trước rất nhiều."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 15,
+    "category": "XV. 対比",
+    "category_vi": "Đối lập",
+    "items": [
+      {
+        "id": 74,
+        "pattern": "～どころか",
+        "reading": "どころか",
+        "level": "N2",
+        "meaning": "Hoàn toàn ngược lại với dự đoán",
+        "note": null,
+        "examples": [
+          {"jp": "週末は休むどころか、仕事が忙しかった。", "vi": "Cuối tuần không những không được nghỉ mà còn bận rộn với công việc."}
+        ]
+      },
+      {
+        "id": 75,
+        "pattern": "～一方（で）",
+        "reading": "いっぽう（で）",
+        "level": "N2",
+        "meaning": "Một mặt… mặt khác…",
+        "note": null,
+        "examples": [
+          {"jp": "一方で開発を進め、一方で環境を守る。", "vi": "Một mặt thúc đẩy phát triển, mặt khác bảo vệ môi trường."}
+        ]
+      },
+      {
+        "id": 76,
+        "pattern": "～に対して",
+        "reading": "にたいして",
+        "level": "N2",
+        "meaning": "Đối lập A với B",
+        "note": null,
+        "examples": [
+          {"jp": "昨日は雨だったのに対して、今日は晴天だ。", "vi": "Hôm qua trời mưa, ngược lại hôm nay trời nắng đẹp."}
+        ]
+      },
+      {
+        "id": 77,
+        "pattern": "～反面",
+        "reading": "はんめん",
+        "level": "N2",
+        "meaning": "Mặt tốt đi đôi với mặt xấu",
+        "note": null,
+        "examples": [
+          {"jp": "便利な反面、複雑で使いにくい。", "vi": "Tiện lợi nhưng mặt khác lại phức tạp và khó sử dụng."}
+        ]
+      },
+      {
+        "id": 78,
+        "pattern": "～というより",
+        "reading": "というより",
+        "level": "N2",
+        "meaning": "Nói là A thì đúng hơn là B",
+        "note": null,
+        "examples": [
+          {"jp": "彼は優しいというより、おとなしい。", "vi": "Anh ấy nói là hiền thì đúng hơn là trầm tính."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 16,
+    "category": "XVI. 判断の立場",
+    "category_vi": "Lập trường đánh giá",
+    "items": [
+      {
+        "id": 79,
+        "pattern": "～にとって",
+        "reading": "にとって",
+        "level": "N2",
+        "meaning": "Từ lập trường của…",
+        "note": null,
+        "examples": [
+          {"jp": "私にとって、この経験は一生の宝だ。", "vi": "Đối với tôi, trải nghiệm này là báu vật cả đời."}
+        ]
+      },
+      {
+        "id": 80,
+        "pattern": "～として",
+        "reading": "として",
+        "level": "N2",
+        "meaning": "Với vai trò/tư cách là…",
+        "note": null,
+        "examples": [
+          {"jp": "留学生として日本に来た。", "vi": "Tôi đến Nhật với tư cách là du học sinh."}
+        ]
+      },
+      {
+        "id": 81,
+        "pattern": "～にしたら・～にすれば",
+        "reading": "にしたら・にすれば",
+        "level": "N2",
+        "meaning": "Nếu đặt vào vị trí của người đó",
+        "note": null,
+        "examples": [
+          {"jp": "親にしたら、子供の幸せが一番だ。", "vi": "Đặt vào vị trí của cha mẹ, hạnh phúc của con cái là quan trọng nhất."}
+        ]
+      },
+      {
+        "id": 82,
+        "pattern": "～からいうと・～からいえば",
+        "reading": "からいうと・からいえば",
+        "level": "N2",
+        "meaning": "Đánh giá từ điểm đó",
+        "note": null,
+        "examples": [
+          {"jp": "彼の成績からいうと、合格は難しい。", "vi": "Xét từ thành tích của anh ấy, việc đỗ là khó."}
+        ]
+      },
+      {
+        "id": 83,
+        "pattern": "～から見ると・～から見れば",
+        "reading": "からみると・からみれば",
+        "level": "N2",
+        "meaning": "Quan sát một cách khách quan",
+        "note": null,
+        "examples": [
+          {"jp": "外部から見ると、不思議な習慣だ。", "vi": "Nhìn từ bên ngoài, đây là một phong tục kỳ lạ."}
+        ]
+      },
+      {
+        "id": 84,
+        "pattern": "～なりに・～なりの",
+        "reading": "なりに・なりの",
+        "level": "N1",
+        "meaning": "Theo cách phù hợp với bản thân/hoàn cảnh",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "私なりに努力したが、力不足だった。", "vi": "Tôi đã cố gắng theo cách của mình, nhưng vẫn chưa đủ."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 17,
+    "category": "XVII. 評価の視点",
+    "category_vi": "Góc nhìn đánh giá",
+    "items": [
+      {
+        "id": 85,
+        "pattern": "～わりに(は)",
+        "reading": "わりに(は)",
+        "level": "N2",
+        "meaning": "So với… thì (trái với dự đoán)",
+        "note": null,
+        "examples": [
+          {"jp": "この店は安いわりに、とても美味しい。", "vi": "Quán này giá rẻ mà lại rất ngon."}
+        ]
+      },
+      {
+        "id": 86,
+        "pattern": "～にしては",
+        "reading": "にしては",
+        "level": "N2",
+        "meaning": "So với sự thật là… (trái với dự đoán)",
+        "note": null,
+        "examples": [
+          {"jp": "初めてにしては、よくできた。", "vi": "Xét là lần đầu tiên thì làm khá tốt."}
+        ]
+      },
+      {
+        "id": 87,
+        "pattern": "～向きに・～向きの",
+        "reading": "むきに・むきの",
+        "level": "N2",
+        "meaning": "Phù hợp với…",
+        "note": null,
+        "examples": [
+          {"jp": "彼の性格は、この仕事向きだ。", "vi": "Tính cách của anh ấy phù hợp với công việc này."}
+        ]
+      },
+      {
+        "id": 88,
+        "pattern": "～ともなると / ～ともなれば",
+        "reading": "ともなると / ともなれば",
+        "level": "N1",
+        "meaning": "Khi đạt đến trình độ cao như…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "プロともなれば、ミスは許されない。", "vi": "Khi đã là dân chuyên nghiệp thì không được phép mắc lỗi."}
+        ]
+      },
+      {
+        "id": 89,
+        "pattern": "～たる",
+        "reading": "たる",
+        "level": "N1",
+        "meaning": "Người ở vị trí cao như…",
+        "note": "văn viết, quan trọng",
+        "examples": [
+          {"jp": "学生たるもの、勉強を第一にすべきだ。", "vi": "Đã là học sinh thì nên đặt việc học lên hàng đầu."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 18,
+    "category": "XVIII. 基準",
+    "category_vi": "Tiêu chuẩn",
+    "items": [
+      {
+        "id": 90,
+        "pattern": "～に基づき / ～に基づく",
+        "reading": "にもとづき / にもとづく",
+        "level": "N2",
+        "meaning": "Dựa trên cơ sở…",
+        "note": null,
+        "examples": [
+          {"jp": "事実に基づき、報告書を書く。", "vi": "Viết báo cáo dựa trên sự thật."}
+        ]
+      },
+      {
+        "id": 91,
+        "pattern": "～をもとに / ～をもとにした",
+        "reading": "をもとに / をもとにした",
+        "level": "N2",
+        "meaning": "Lấy… làm nguyên liệu/cơ sở",
+        "note": null,
+        "examples": [
+          {"jp": "このドラマは実話をもとにしている。", "vi": "Bộ phim này dựa trên một câu chuyện có thật."}
+        ]
+      },
+      {
+        "id": 92,
+        "pattern": "～に沿って / ～に沿う",
+        "reading": "にそって / にそう",
+        "level": "N2",
+        "meaning": "Theo đúng… (kế hoạch, hướng dẫn)",
+        "note": null,
+        "examples": [
+          {"jp": "マニュアルに沿って作業を進める。", "vi": "Tiến hành công việc theo đúng hướng dẫn."}
+        ]
+      },
+      {
+        "id": 93,
+        "pattern": "～に即して",
+        "reading": "にそくして",
+        "level": "N1",
+        "meaning": "Tuân theo, phù hợp với…",
+        "note": "quan trọng, văn viết",
+        "examples": [
+          {"jp": "現実の状況に即して判断する。", "vi": "Đánh giá phù hợp với tình hình thực tế."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 19,
+    "category": "XIX. 関連や対応",
+    "category_vi": "Liên quan & Tương ứng",
+    "items": [
+      {
+        "id": 94,
+        "pattern": "～に応じて",
+        "reading": "におうじて",
+        "level": "N2",
+        "meaning": "Tùy theo…",
+        "note": null,
+        "examples": [
+          {"jp": "季節に応じて服を変える。", "vi": "Thay đổi quần áo tùy theo mùa."}
+        ]
+      },
+      {
+        "id": 95,
+        "pattern": "～次第で",
+        "reading": "しだいで",
+        "level": "N2",
+        "meaning": "Kết quả thay đổi tùy vào…",
+        "note": null,
+        "examples": [
+          {"jp": "天気次第で、予定を変更する。", "vi": "Thay đổi lịch trình tùy theo thời tiết."}
+        ]
+      },
+      {
+        "id": 96,
+        "pattern": "～につけて",
+        "reading": "につけて",
+        "level": "N2",
+        "meaning": "Mỗi khi… (cảm xúc dâng trào)",
+        "note": null,
+        "examples": [
+          {"jp": "写真を見るにつけて、昔を思い出す。", "vi": "Mỗi khi nhìn ảnh, tôi lại nhớ về quá khứ."}
+        ]
+      },
+      {
+        "id": 97,
+        "pattern": "～いかんで",
+        "reading": "いかんで",
+        "level": "N1",
+        "meaning": "Tùy vào kết quả của…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "検査の結果いかんでは、手術が必要だ。", "vi": "Tùy vào kết quả kiểm tra, có thể cần phẫu thuật."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 20,
+    "category": "XX. 無関係や無視や例外",
+    "category_vi": "Không liên quan, Phớt lờ, Ngoại lệ",
+    "items": [
+      {
+        "id": 98,
+        "pattern": "～にかかわらず / ～にせよ",
+        "reading": "にかかわらず / にせよ",
+        "level": "N2",
+        "meaning": "Không liên quan đến…",
+        "note": null,
+        "examples": [
+          {"jp": "性別にかかわらず、誰でも参加できる。", "vi": "Không phân biệt giới tính, ai cũng có thể tham gia."}
+        ]
+      },
+      {
+        "id": 99,
+        "pattern": "～をよそに",
+        "reading": "をよそに",
+        "level": "N1",
+        "meaning": "Phớt lờ…, không liên quan…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "親の心配をよそに、彼は遊んでばかりいる。", "vi": "Phớt lờ nỗi lo của cha mẹ, anh ấy chỉ suốt ngày chơi."}
+        ]
+      },
+      {
+        "id": 100,
+        "pattern": "～をものともせず",
+        "reading": "をものともせず",
+        "level": "N1",
+        "meaning": "Không sợ…, phớt lờ…",
+        "note": null,
+        "examples": [
+          {"jp": "彼は困難をものともせず、目標を達成した。", "vi": "Không sợ khó khăn, anh ấy đã đạt được mục tiêu."}
+        ]
+      },
+      {
+        "id": 101,
+        "pattern": "～問わず",
+        "reading": "とわず",
+        "level": "N2",
+        "meaning": "Không liên quan đến…",
+        "note": null,
+        "examples": [
+          {"jp": "年齢を問わず、募集しています。", "vi": "Chúng tôi đang tuyển dụng không giới hạn độ tuổi."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 21,
+    "category": "XXI. 例示",
+    "category_vi": "Ví dụ điển hình",
+    "items": [
+      {
+        "id": 102,
+        "pattern": "～をはじめ",
+        "reading": "をはじめ",
+        "level": "N2",
+        "meaning": "…là đại diện, còn có những cái khác",
+        "note": null,
+        "examples": [
+          {"jp": "日本をはじめ、多くのアジア諸国が参加した。", "vi": "Nhiều quốc gia châu Á đã tham gia, tiêu biểu là Nhật Bản."}
+        ]
+      },
+      {
+        "id": 103,
+        "pattern": "～といった",
+        "reading": "といった",
+        "level": "N2",
+        "meaning": "Những thứ như là…",
+        "note": null,
+        "examples": [
+          {"jp": "寿司や天ぷらといった日本料理が好きです。", "vi": "Tôi thích những món ăn Nhật Bản như sushi và tempura."}
+        ]
+      },
+      {
+        "id": 104,
+        "pattern": "～なり～なり",
+        "reading": "なり～なり",
+        "level": "N1",
+        "meaning": "A hoặc B (như một lựa chọn)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "電話なりメールなりで連絡してください。", "vi": "Hãy liên lạc bằng điện thoại hoặc email."}
+        ]
+      },
+      {
+        "id": 105,
+        "pattern": "～であれ～であれ",
+        "reading": "であれ～であれ",
+        "level": "N1",
+        "meaning": "Dù là A hay B (cả hai đều giống nhau)",
+        "note": null,
+        "examples": [
+          {"jp": "理由が何であれ、遅刻は認めない。", "vi": "Dù lý do là gì đi nữa, tôi cũng không chấp nhận việc đi muộn."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 22,
+    "category": "XXII. 強調その１",
+    "category_vi": "Nhấn mạnh 1",
+    "items": [
+      {
+        "id": 106,
+        "pattern": "～こそ",
+        "reading": "こそ",
+        "level": "N2",
+        "meaning": "Chính là…",
+        "note": null,
+        "examples": [
+          {"jp": "これこそ私が探していた本だ。", "vi": "Đây chính là cuốn sách tôi đang tìm."}
+        ]
+      },
+      {
+        "id": 107,
+        "pattern": "～さえ / ～ですら",
+        "reading": "さえ / ですら",
+        "level": "N2",
+        "meaning": "Ngay cả một ví dụ cực đoan như…",
+        "note": null,
+        "examples": [
+          {"jp": "彼でさえ分からない問題を、私が解けるはずがない。", "vi": "Ngay cả anh ấy còn không hiểu, tôi làm sao giải được."}
+        ]
+      },
+      {
+        "id": 108,
+        "pattern": "～さえ～ば",
+        "reading": "さえ～ば",
+        "level": "N2",
+        "meaning": "Chỉ cần có điều kiện… thì không cần gì khác",
+        "note": null,
+        "examples": [
+          {"jp": "体さえ丈夫なら、何でもできる。", "vi": "Chỉ cần cơ thể khỏe mạnh thì việc gì cũng làm được."}
+        ]
+      },
+      {
+        "id": 109,
+        "pattern": "～極まる / ～極まりない",
+        "reading": "きわまる / きわまりない",
+        "level": "N1",
+        "meaning": "Vô cùng… (vượt quá giới hạn)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "失礼極まる態度だ。", "vi": "Thái độ vô cùng thất lễ."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 23,
+    "category": "XXVII. 原因・理由 その２",
+    "category_vi": "Nguyên nhân & Lý do 2",
+    "items": [
+      {
+        "id": 110,
+        "pattern": "～あまり",
+        "reading": "あまり",
+        "level": "N2",
+        "meaning": "Vì quá… (cảm xúc/trạng thái quá mạnh)",
+        "note": null,
+        "examples": [
+          {"jp": "緊張のあまり、声が出なくなった。", "vi": "Vì quá căng thẳng, tôi không thể nói thành lời."}
+        ]
+      },
+      {
+        "id": 111,
+        "pattern": "～あまりの～に",
+        "reading": "あまりの～に",
+        "level": "N2",
+        "meaning": "Vì… quá mức",
+        "note": null,
+        "examples": [
+          {"jp": "あまりの驚きに、言葉もなかった。", "vi": "Vì quá kinh ngạc, tôi không nói nên lời."}
+        ]
+      },
+      {
+        "id": 112,
+        "pattern": "～ことだし",
+        "reading": "ことだし",
+        "level": "N2",
+        "meaning": "Vì lý do là… (còn lý do khác nữa)",
+        "note": null,
+        "examples": [
+          {"jp": "天気も良いことだし、散歩に行こう。", "vi": "Thời tiết cũng đẹp, đi dạo thôi."}
+        ]
+      },
+      {
+        "id": 113,
+        "pattern": "～あまり",
+        "reading": "あまり",
+        "level": "N1",
+        "meaning": "Vì đã… quá mức, dẫn đến kết quả",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "働きすぎたあまり、病気になった。", "vi": "Vì làm việc quá sức nên tôi bị bệnh."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 24,
+    "category": "XXVIII. 原因・理由 その３",
+    "category_vi": "Nguyên nhân & Lý do 3",
+    "items": [
+      {
+        "id": 114,
+        "pattern": "～につき",
+        "reading": "につき",
+        "level": "N2",
+        "meaning": "Vì… (văn viết, biển báo)",
+        "note": null,
+        "examples": [
+          {"jp": "休憩中につき、入室禁止。", "vi": "Đang trong giờ nghỉ nên cấm vào."}
+        ]
+      },
+      {
+        "id": 115,
+        "pattern": "～ゆえ（に）",
+        "reading": "ゆえ（に）",
+        "level": "N1",
+        "meaning": "Vì…",
+        "note": "văn viết, quan trọng",
+        "examples": [
+          {"jp": "志半ばにして、病ゆえに亡くなった。", "vi": "Ông ấy đã qua đời vì bệnh khi còn đang dang dở ước nguyện."}
+        ]
+      },
+      {
+        "id": 116,
+        "pattern": "～ものがある",
+        "reading": "ものがある",
+        "level": "N1",
+        "meaning": "Có cảm giác rằng… rất mạnh",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼の話には、心を打たれるものがある。", "vi": "Câu chuyện của anh ấy có một sức lay động lòng người rất lớn."}
+        ]
+      },
+      {
+        "id": 117,
+        "pattern": "～て・～で",
+        "reading": "て・で",
+        "level": "N2",
+        "meaning": "Với lý do là…",
+        "note": null,
+        "examples": [
+          {"jp": "驚いて声が出ない。", "vi": "Tôi kinh ngạc đến mức không thốt nên lời."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 25,
+    "category": "XXIX. 仮定条件・確定条件",
+    "category_vi": "Điều kiện giả định & Điều kiện xác định",
+    "items": [
+      {
+        "id": 118,
+        "pattern": "～なら",
+        "reading": "なら",
+        "level": "N2",
+        "meaning": "Giả định rằng…",
+        "note": null,
+        "examples": [
+          {"jp": "時間があるなら、手伝ってほしい。", "vi": "Nếu có thời gian thì hãy giúp tôi nhé."}
+        ]
+      },
+      {
+        "id": 119,
+        "pattern": "～ば～ほど",
+        "reading": "ば～ほど",
+        "level": "N2",
+        "meaning": "Càng… càng…",
+        "note": null,
+        "examples": [
+          {"jp": "頑張れば頑張るほど、結果が出る。", "vi": "Càng cố gắng thì càng có kết quả."}
+        ]
+      },
+      {
+        "id": 120,
+        "pattern": "～ともなると",
+        "reading": "ともなると",
+        "level": "N1",
+        "meaning": "Khi ở trong tình huống/trình độ…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "社会人ともなれば、責任が伴う。", "vi": "Khi đã là người đi làm thì phải có trách nhiệm."}
+        ]
+      },
+      {
+        "id": 121,
+        "pattern": "～となると",
+        "reading": "となると",
+        "level": "N2",
+        "meaning": "Khi chuyển sang chủ đề…",
+        "note": null,
+        "examples": [
+          {"jp": "彼のこととなると、誰も何も言えない。", "vi": "Hễ động đến chuyện của anh ấy là không ai nói được gì."}
+        ]
+      },
+      {
+        "id": 122,
+        "pattern": "～てこそ",
+        "reading": "てこそ",
+        "level": "N1",
+        "meaning": "Chỉ khi… thì mới có giá trị",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "努力してこそ、成功がある。", "vi": "Chỉ khi nỗ lực mới có thành công."}
+        ]
+      },
+      {
+        "id": 123,
+        "pattern": "～ばこそ",
+        "reading": "ばこそ",
+        "level": "N1",
+        "meaning": "Chính vì có lý do… nên (nhấn mạnh)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "あなたのためを思えばこそ、厳しいことを言う。", "vi": "Chính vì nghĩ cho bạn nên tôi mới nói những lời nghiêm khắc."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 26,
+    "category": "XXVII. 逆接仮定条件",
+    "category_vi": "Điều kiện giả định ngược",
+    "items": [
+      {
+        "id": 124,
+        "pattern": "～としても",
+        "reading": "としても",
+        "level": "N2",
+        "meaning": "Dù cho có giả định… thì kết quả vẫn không đổi",
+        "note": null,
+        "examples": [
+          {"jp": "たとえ失敗したとしても、後悔はしない。", "vi": "Dù có thất bại đi nữa, tôi cũng không hối hận."}
+        ]
+      },
+      {
+        "id": 125,
+        "pattern": "～にせよ / ～にしろ",
+        "reading": "にせよ / にしろ",
+        "level": "N2",
+        "meaning": "Dù là… (đưa ra ví dụ để nhượng bộ)",
+        "note": null,
+        "examples": [
+          {"jp": "行くにせよ行かないにせよ、連絡は必要だ。", "vi": "Dù đi hay không đi, cũng cần phải liên lạc."}
+        ]
+      },
+      {
+        "id": 126,
+        "pattern": "～ものなら",
+        "reading": "ものなら",
+        "level": "N2",
+        "meaning": "Nếu có thể… (giả định mạnh)",
+        "note": null,
+        "examples": [
+          {"jp": "帰れるものなら、今すぐ国へ帰りたい。", "vi": "Nếu có thể về được, tôi muốn về nước ngay bây giờ."}
+        ]
+      },
+      {
+        "id": 127,
+        "pattern": "～（よ）うが / ～（よ）うと",
+        "reading": "（よ）うが / ～（よ）うと",
+        "level": "N1",
+        "meaning": "Dù cho… đi nữa (dù trong hoàn cảnh nào, kết quả vẫn vậy)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "誰が何と言おうが、私は諦めない。", "vi": "Dù ai nói gì đi nữa, tôi cũng sẽ không bỏ cuộc."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 27,
+    "category": "XXVIII. 不可能・可能・困難・容易",
+    "category_vi": "Không thể, Có thể, Khó, Dễ",
+    "items": [
+      {
+        "id": 128,
+        "pattern": "～かねる",
+        "reading": "かねる",
+        "level": "N2",
+        "meaning": "(Về mặt tâm lý) không thể… (từ chối lịch sự)",
+        "note": null,
+        "examples": [
+          {"jp": "その質問にはお答えかねます。", "vi": "Tôi không thể trả lời câu hỏi đó."}
+        ]
+      },
+      {
+        "id": 129,
+        "pattern": "～がたい",
+        "reading": "がたい",
+        "level": "N2",
+        "meaning": "Khó có thể… (khó tin, khó hiểu)",
+        "note": null,
+        "examples": [
+          {"jp": "それは信じがたい事実だ。", "vi": "Đó là một sự thật khó tin."}
+        ]
+      },
+      {
+        "id": 130,
+        "pattern": "～得る / ～得ない",
+        "reading": "える / えない",
+        "level": "N1",
+        "meaning": "Có thể… / Không thể…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "それは起こり得る話だ。", "vi": "Đó là một câu chuyện có thể xảy ra."}
+        ]
+      },
+      {
+        "id": 131,
+        "pattern": "～べくもない",
+        "reading": "べくもない",
+        "level": "N1",
+        "meaning": "(Không có điều kiện nên) không thể…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼は優勝など望むべくもない。", "vi": "Anh ấy không thể nào mong vô địch được."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 28,
+    "category": "XXIX. 傾向・状態",
+    "category_vi": "Xu hướng & Trạng thái",
+    "items": [
+      {
+        "id": 132,
+        "pattern": "～がちだ",
+        "reading": "がちだ",
+        "level": "N2",
+        "meaning": "Có xu hướng… (thường là điều xấu)",
+        "note": null,
+        "examples": [
+          {"jp": "最近、病気がちだ。", "vi": "Dạo gần đây tôi hay bị ốm."}
+        ]
+      },
+      {
+        "id": 133,
+        "pattern": "～気味だ",
+        "reading": "ぎみだ",
+        "level": "N2",
+        "meaning": "Có một chút xu hướng…",
+        "note": null,
+        "examples": [
+          {"jp": "今日は少し風邪気味だ。", "vi": "Hôm nay tôi hơi có cảm giác bị cảm."}
+        ]
+      },
+      {
+        "id": 134,
+        "pattern": "～だらけだ",
+        "reading": "だらけだ",
+        "level": "N2",
+        "meaning": "Đầy… (trạng thái xấu)",
+        "note": null,
+        "examples": [
+          {"jp": "この部屋はゴミだらけだ。", "vi": "Căn phòng này đầy rác."}
+        ]
+      },
+      {
+        "id": 135,
+        "pattern": "～まみれ",
+        "reading": "まみれ",
+        "level": "N2",
+        "meaning": "Bị bẩn bởi…",
+        "note": null,
+        "examples": [
+          {"jp": "泥まみれになって遊んだ。", "vi": "Chơi đùa đến mức lấm lem bùn đất."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 29,
+    "category": "XXX. 様子",
+    "category_vi": "Dáng vẻ, Tình trạng",
+    "items": [
+      {
+        "id": 136,
+        "pattern": "～げだ",
+        "reading": "げだ",
+        "level": "N2",
+        "meaning": "Có vẻ như… (cảm xúc, trạng thái)",
+        "note": null,
+        "examples": [
+          {"jp": "彼は悲しげに話した。", "vi": "Anh ấy nói chuyện với vẻ mặt buồn bã."}
+        ]
+      },
+      {
+        "id": 137,
+        "pattern": "～（よ）うとする",
+        "reading": "（よ）うとする",
+        "level": "N2",
+        "meaning": "Sắp sửa…",
+        "note": null,
+        "examples": [
+          {"jp": "電車が発車しようとしている。", "vi": "Tàu đang chuẩn bị khởi hành."}
+        ]
+      },
+      {
+        "id": 138,
+        "pattern": "～んばかりだ",
+        "reading": "んばかりだ",
+        "level": "N1",
+        "meaning": "Cứ như thể sắp… (nhấn mạnh trạng thái)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼は泣き出さんばかりの顔をしている。", "vi": "Anh ấy làm vẻ mặt như sắp khóc đến nơi."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 30,
+    "category": "XXXI. 経過",
+    "category_vi": "Quá trình",
+    "items": [
+      {
+        "id": 139,
+        "pattern": "～てくる / ～ていく",
+        "reading": "てくる / ていく",
+        "level": "N2",
+        "meaning": "Thay đổi theo thời gian",
+        "note": null,
+        "examples": [
+          {"jp": "寒くなってくる。", "vi": "Trời trở nên lạnh dần."}
+        ]
+      },
+      {
+        "id": 140,
+        "pattern": "～ずじまいだ",
+        "reading": "ずじまいだ",
+        "level": "N1",
+        "meaning": "Kết thúc mà không làm gì cả",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "結局、一度も会わずじまいだった。", "vi": "Cuối cùng, tôi đã không gặp được lần nào."}
+        ]
+      },
+      {
+        "id": 141,
+        "pattern": "～てまで",
+        "reading": "てまで",
+        "level": "N1",
+        "meaning": "Đến mức phải làm… (vất vả)",
+        "note": null,
+        "examples": [
+          {"jp": "借金をしてまで、高級車を買う。", "vi": "Mua xe hơi hạng sang đến mức phải vay nợ."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 31,
+    "category": "XXXII. 結末",
+    "category_vi": "Kết cục",
+    "items": [
+      {
+        "id": 142,
+        "pattern": "～（よ）うとする",
+        "reading": "（よ）うとする",
+        "level": "N2",
+        "meaning": "Sắp sửa…",
+        "note": null,
+        "examples": [
+          {"jp": "電車が発車しようとしている。", "vi": "Tàu đang chuẩn bị khởi hành."}
+        ]
+      },
+      {
+        "id": 143,
+        "pattern": "～あげく",
+        "reading": "あげく",
+        "level": "N2",
+        "meaning": "Sau một thời gian dài… (kết quả xấu)",
+        "note": null,
+        "examples": [
+          {"jp": "悩んだあげく、結局やめた。", "vi": "Sau một hồi đau đầu suy nghĩ, cuối cùng tôi đã từ bỏ."}
+        ]
+      },
+      {
+        "id": 144,
+        "pattern": "～末（に）",
+        "reading": "すえ（に）",
+        "level": "N2",
+        "meaning": "Sau một thời gian dài… (bao gồm cả kết quả tốt)",
+        "note": null,
+        "examples": [
+          {"jp": "長い話し合いの末に、結論が出た。", "vi": "Sau một cuộc thảo luận dài, kết luận đã được đưa ra."}
+        ]
+      },
+      {
+        "id": 145,
+        "pattern": "～きりだ",
+        "reading": "きりだ",
+        "level": "N2",
+        "meaning": "Sau khi… thì không có thay đổi gì nữa",
+        "note": null,
+        "examples": [
+          {"jp": "彼は部屋に入ったきり、出てこない。", "vi": "Anh ấy vào phòng rồi không ra nữa."}
+        ]
+      },
+      {
+        "id": 146,
+        "pattern": "～ずじまいだ",
+        "reading": "ずじまいだ",
+        "level": "N1",
+        "meaning": "Kết thúc mà không làm gì cả",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "結局、一度も会わずじまいだった。", "vi": "Cuối cùng, tôi đã không gặp được lần nào."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 32,
+    "category": "XXXIII. 否定・部分否定",
+    "category_vi": "Phủ định & Phủ định một phần",
+    "items": [
+      {
+        "id": 147,
+        "pattern": "～わけではない",
+        "reading": "わけではない",
+        "level": "N2",
+        "meaning": "Không hẳn là…",
+        "note": null,
+        "examples": [
+          {"jp": "嫌いなわけではないが、今は食べたくない。", "vi": "Không hẳn là tôi ghét, nhưng bây giờ tôi không muốn ăn."}
+        ]
+      },
+      {
+        "id": 148,
+        "pattern": "～どころか",
+        "reading": "どころか",
+        "level": "N2",
+        "meaning": "Hoàn toàn ngược lại với dự đoán",
+        "note": null,
+        "examples": [
+          {"jp": "週末は休むどころか、仕事が忙しかった。", "vi": "Cuối tuần không những không được nghỉ mà còn bận rộn với công việc."}
+        ]
+      },
+      {
+        "id": 149,
+        "pattern": "～かねる",
+        "reading": "かねる",
+        "level": "N2",
+        "meaning": "(Về mặt tâm lý) không thể…",
+        "note": null,
+        "examples": [
+          {"jp": "その提案には賛成しかねる。", "vi": "Tôi không thể đồng ý với đề xuất đó."}
+        ]
+      },
+      {
+        "id": 150,
+        "pattern": "～べくもない",
+        "reading": "べくもない",
+        "level": "N1",
+        "meaning": "Không thể… vì không có điều kiện",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼は優勝など望むべくもない。", "vi": "Anh ấy không thể nào mong vô địch được."}
+        ]
+      },
+      {
+        "id": 151,
+        "pattern": "～にはあたらない",
+        "reading": "にはあたらない",
+        "level": "N1",
+        "meaning": "Không cần phải… (không có gì to tát)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "驚くにはあたらない。", "vi": "Không có gì phải ngạc nhiên cả."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 33,
+    "category": "XXXIV-1. 伝聞・推量",
+    "category_vi": "Truyền đạt & Suy đoán 1",
+    "items": [
+      {
+        "id": 152,
+        "pattern": "～そうだ",
+        "reading": "そうだ",
+        "level": "N2",
+        "meaning": "Nghe nói… / Trông có vẻ…",
+        "note": null,
+        "examples": [
+          {"jp": "天気予報によると、明日は雨だそうだ。", "vi": "Theo dự báo thời tiết, nghe nói ngày mai trời mưa."}
+        ]
+      },
+      {
+        "id": 153,
+        "pattern": "～らしい",
+        "reading": "らしい",
+        "level": "N2",
+        "meaning": "Suy đoán dựa trên thông tin khách quan",
+        "note": null,
+        "examples": [
+          {"jp": "彼は最近忙しいらしい。", "vi": "Có vẻ dạo này anh ấy bận rộn."}
+        ]
+      },
+      {
+        "id": 154,
+        "pattern": "～ようだ",
+        "reading": "ようだ",
+        "level": "N2",
+        "meaning": "Suy đoán hoặc trạng thái chủ quan",
+        "note": null,
+        "examples": [
+          {"jp": "どうやら誤解しているようだ。", "vi": "Có vẻ như đã có sự hiểu lầm."}
+        ]
+      },
+      {
+        "id": 155,
+        "pattern": "～げだ",
+        "reading": "げだ",
+        "level": "N2",
+        "meaning": "Trông có vẻ… (cảm xúc)",
+        "note": null,
+        "examples": [
+          {"jp": "彼は悲しげな顔をしている。", "vi": "Anh ấy có vẻ mặt buồn."}
+        ]
+      },
+      {
+        "id": 156,
+        "pattern": "～かのようだ",
+        "reading": "かのようだ",
+        "level": "N1",
+        "meaning": "Cứ như thể là…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼はすべてを知っているかのように話す。", "vi": "Anh ấy nói chuyện cứ như thể biết mọi thứ vậy."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 34,
+    "category": "XXXIV-2. 伝聞・推量",
+    "category_vi": "Truyền đạt & Suy đoán 2",
+    "items": [
+      {
+        "id": 157,
+        "pattern": "～そうだ",
+        "reading": "そうだ",
+        "level": "N2",
+        "meaning": "Nghe nói… / Trông có vẻ…",
+        "note": null,
+        "examples": [
+          {"jp": "天気予報によると、明日は雨だそうだ。", "vi": "Theo dự báo thời tiết, nghe nói ngày mai trời mưa."}
+        ]
+      },
+      {
+        "id": 158,
+        "pattern": "～らしい",
+        "reading": "らしい",
+        "level": "N2",
+        "meaning": "Suy đoán dựa trên thông tin khách quan",
+        "note": null,
+        "examples": [
+          {"jp": "彼は最近忙しいらしい。", "vi": "Có vẻ dạo này anh ấy bận rộn."}
+        ]
+      },
+      {
+        "id": 159,
+        "pattern": "～ようだ",
+        "reading": "ようだ",
+        "level": "N2",
+        "meaning": "Suy đoán hoặc trạng thái chủ quan",
+        "note": null,
+        "examples": [
+          {"jp": "どうやら誤解しているようだ。", "vi": "Có vẻ như đã có sự hiểu lầm."}
+        ]
+      },
+      {
+        "id": 160,
+        "pattern": "～げだ",
+        "reading": "げだ",
+        "level": "N2",
+        "meaning": "Trông có vẻ… (cảm xúc)",
+        "note": null,
+        "examples": [
+          {"jp": "彼は悲しげな顔をしている。", "vi": "Anh ấy có vẻ mặt buồn."}
+        ]
+      },
+      {
+        "id": 161,
+        "pattern": "～かのようだ",
+        "reading": "かのようだ",
+        "level": "N1",
+        "meaning": "Cứ như thể là…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼はすべてを知っているかのように話す。", "vi": "Anh ấy nói chuyện cứ như thể biết mọi thứ vậy."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 35,
+    "category": "XXXV. 心情の強調",
+    "category_vi": "Nhấn mạnh cảm xúc",
+    "items": [
+      {
+        "id": 162,
+        "pattern": "～てたまらない",
+        "reading": "てたまらない",
+        "level": "N2",
+        "meaning": "Không thể chịu đựng được vì quá…",
+        "note": null,
+        "examples": [
+          {"jp": "暑くてたまらない。", "vi": "Nóng đến mức không thể chịu nổi."}
+        ]
+      },
+      {
+        "id": 163,
+        "pattern": "～てならない",
+        "reading": "てならない",
+        "level": "N1",
+        "meaning": "Vô cùng… (tự nhiên cảm thấy như vậy)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "合格してうれしくてならない。", "vi": "Tôi vui đến mức không thể nào tả xiết vì đã đỗ."}
+        ]
+      },
+      {
+        "id": 164,
+        "pattern": "～を禁じ得ない",
+        "reading": "をきんじえない",
+        "level": "N1",
+        "meaning": "Không thể kìm nén được cảm xúc",
+        "note": "văn viết, quan trọng",
+        "examples": [
+          {"jp": "彼の話を聞いて、怒りを禁じ得ない。", "vi": "Nghe câu chuyện của anh ấy, tôi không thể kìm nén được cơn giận."}
+        ]
+      },
+      {
+        "id": 165,
+        "pattern": "～といったらない",
+        "reading": "といったらない",
+        "level": "N1",
+        "meaning": "Không thể diễn tả bằng lời…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "その時の驚きといったらなかった。", "vi": "Sự kinh ngạc lúc đó không thể nào diễn tả được."}
+        ]
+      },
+      {
+        "id": 166,
+        "pattern": "～極まりない",
+        "reading": "きわまりない",
+        "level": "N1",
+        "meaning": "Vô cùng… (nhấn mạnh)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "失礼極まりない態度だ。", "vi": "Thái độ vô cùng thất lễ."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 36,
+    "category": "XXXVI. 強制",
+    "category_vi": "Cưỡng chế, Bắt buộc",
+    "items": [
+      {
+        "id": 167,
+        "pattern": "～なければならない",
+        "reading": "なければならない",
+        "level": "N2",
+        "meaning": "Có nghĩa vụ phải…",
+        "note": null,
+        "examples": [
+          {"jp": "学生は勉強しなければならない。", "vi": "Học sinh phải học tập."}
+        ]
+      },
+      {
+        "id": 168,
+        "pattern": "～ずにはいられない",
+        "reading": "ずにはいられない",
+        "level": "N1",
+        "meaning": "Không thể không… (thôi thúc)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼の話を聞いて、笑わずにはいられなかった。", "vi": "Nghe câu chuyện của anh ấy, tôi không thể không bật cười."}
+        ]
+      },
+      {
+        "id": 169,
+        "pattern": "～ざるを得ない",
+        "reading": "ざるをえない",
+        "level": "N1",
+        "meaning": "(Không muốn nhưng) buộc phải làm…",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "状況が悪く、計画の変更を余儀なくされた（＝変更せざるを得ない）。", "vi": "Tình hình xấu đi, buộc phải thay đổi kế hoạch."}
+        ]
+      },
+      {
+        "id": 170,
+        "pattern": "～べし",
+        "reading": "べし",
+        "level": "N1",
+        "meaning": "Nên… (nghĩa vụ mạnh, cổ)",
+        "note": "cổ ngữ, nhấn mạnh",
+        "examples": [
+          {"jp": "為すべきことを為せ。", "vi": "Hãy làm những gì cần phải làm."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 37,
+    "category": "XXXVII. 誘い・勧め・注意・禁止",
+    "category_vi": "Mời gọi, Khuyên bảo, Chú ý, Cấm đoán",
+    "items": [
+      {
+        "id": 171,
+        "pattern": "～たほうがいい",
+        "reading": "たほうがいい",
+        "level": "N2",
+        "meaning": "Khuyên nên…",
+        "note": null,
+        "examples": [
+          {"jp": "体のために、野菜を食べたほうがいい。", "vi": "Vì sức khỏe, bạn nên ăn nhiều rau."}
+        ]
+      },
+      {
+        "id": 172,
+        "pattern": "～ものだ",
+        "reading": "ものだ",
+        "level": "N2",
+        "meaning": "Bài học chung, lời khuyên",
+        "note": null,
+        "examples": [
+          {"jp": "若いうちに苦労はしておくものだ。", "vi": "Khi còn trẻ nên chịu khó một chút."}
+        ]
+      },
+      {
+        "id": 173,
+        "pattern": "～ことだ",
+        "reading": "ことだ",
+        "level": "N2",
+        "meaning": "Khuyên nên làm…",
+        "note": null,
+        "examples": [
+          {"jp": "健康でいたければ、毎日運動することだ。", "vi": "Nếu muốn khỏe mạnh thì hãy tập thể dục mỗi ngày."}
+        ]
+      },
+      {
+        "id": 174,
+        "pattern": "～こと！",
+        "reading": "こと！",
+        "level": "N2",
+        "meaning": "Hãy làm… (mệnh lệnh, chú ý)",
+        "note": null,
+        "examples": [
+          {"jp": "宿題は必ず提出すること。", "vi": "Nhất định phải nộp bài tập về nhà."}
+        ]
+      },
+      {
+        "id": 175,
+        "pattern": "～ないものか",
+        "reading": "ないものか",
+        "level": "N1",
+        "meaning": "Không thể… được sao (nguyện vọng vòng vo)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "何とかこの問題を解決できないものか。", "vi": "Không biết có cách nào giải quyết vấn đề này không."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 38,
+    "category": "XXXVIII. 感嘆・願望",
+    "category_vi": "Cảm thán & Nguyện vọng",
+    "items": [
+      {
+        "id": 176,
+        "pattern": "～ものだ",
+        "reading": "ものだ",
+        "level": "N2",
+        "meaning": "Cảm thấy… sâu sắc",
+        "note": null,
+        "examples": [
+          {"jp": "昔はよくここで遊んだものだ。", "vi": "Ngày xưa tôi thường hay chơi ở đây."}
+        ]
+      },
+      {
+        "id": 177,
+        "pattern": "～たいものだ",
+        "reading": "たいものだ",
+        "level": "N2",
+        "meaning": "Thực sự rất muốn…",
+        "note": null,
+        "examples": [
+          {"jp": "一度でいいから、宇宙へ行ってみたいものだ。", "vi": "Chỉ một lần thôi cũng được, tôi rất muốn thử đi lên vũ trụ."}
+        ]
+      },
+      {
+        "id": 178,
+        "pattern": "～てたまらない",
+        "reading": "てたまらない",
+        "level": "N2",
+        "meaning": "Không thể chịu đựng được vì quá…",
+        "note": null,
+        "examples": [
+          {"jp": "会いたくてたまらない。", "vi": "Tôi nhớ (muốn gặp) đến mức không chịu nổi."}
+        ]
+      },
+      {
+        "id": 179,
+        "pattern": "～ことだ",
+        "reading": "ことだ",
+        "level": "N1",
+        "meaning": "Thật là… (cảm thán)",
+        "note": "quan trọng, cảm thán",
+        "examples": [
+          {"jp": "なんという幸運なことだろう。", "vi": "Thật là một điều may mắn biết bao!"}
+        ]
+      },
+      {
+        "id": 180,
+        "pattern": "～んばかりだ",
+        "reading": "んばかりだ",
+        "level": "N1",
+        "meaning": "Cứ như thể sắp… (biểu lộ cảm xúc)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "喜びせんばかりに飛び跳ねた。", "vi": "Nhảy cẫng lên như thể hiện niềm vui sướng tột độ."}
+        ]
+      }
+    ]
+  },
+  {
+    "category_id": 39,
+    "category": "XXXIX. 主張・断定",
+    "category_vi": "Chủ trương & Khẳng định",
+    "items": [
+      {
+        "id": 181,
+        "pattern": "～ものだ",
+        "reading": "ものだ",
+        "level": "N2",
+        "meaning": "Đương nhiên là… (bản chất)",
+        "note": null,
+        "examples": [
+          {"jp": "人は誰でも失敗するものだ。", "vi": "Con người ai cũng có lúc thất bại."}
+        ]
+      },
+      {
+        "id": 182,
+        "pattern": "～わけではない",
+        "reading": "わけではない",
+        "level": "N2",
+        "meaning": "Không hẳn là… (phủ định một phần để khẳng định)",
+        "note": null,
+        "examples": [
+          {"jp": "怒っていない。ただ疲れているだけだ。", "vi": "Tôi không giận. Chỉ là tôi đang mệt thôi."}
+        ]
+      },
+      {
+        "id": 183,
+        "pattern": "～に決まっている",
+        "reading": "にきまっている",
+        "level": "N2",
+        "meaning": "Chắc chắn là…",
+        "note": null,
+        "examples": [
+          {"jp": "そんなこと、嘘に決まっている。", "vi": "Chuyện đó chắc chắn là xạo rồi."}
+        ]
+      },
+      {
+        "id": 184,
+        "pattern": "～に違いない",
+        "reading": "にちがいない",
+        "level": "N2",
+        "meaning": "Chắc chắn là… (tin tưởng)",
+        "note": null,
+        "examples": [
+          {"jp": "彼は疲れているに違いない。", "vi": "Chắc chắn anh ấy đang rất mệt."}
+        ]
+      },
+      {
+        "id": 185,
+        "pattern": "～といえども",
+        "reading": "といえども",
+        "level": "N1",
+        "meaning": "Dù cho có là… đi nữa (nhượng bộ để khẳng định)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "どんな偉人といえども、ミスをすることもある。", "vi": "Dù là vĩ nhân vĩ đại đến đâu, đôi khi cũng mắc sai lầm."}
+        ]
+      },
+      {
+        "id": 186,
+        "pattern": "～ずにはおかない",
+        "reading": "ずにはおかない",
+        "level": "N1",
+        "meaning": "Chắc chắn sẽ làm… (ý chí mạnh mẽ)",
+        "note": "quan trọng",
+        "examples": [
+          {"jp": "彼はこの成功を無駄にはせずにおかないだろう。", "vi": "Anh ấy sẽ không để thành công này trở nên vô ích đâu."}
+        ]
+      }
+    ]
+  }
+]

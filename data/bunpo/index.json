@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "category_id": 1,
+      "category": "I. 動作の対象",
+      "category_vi": "Đối tượng hành động",
+      "file": "I_doutai_taishou.json",
+      "count": 7
+    }
+  ]
+}

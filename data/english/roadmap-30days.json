@@ -1,0 +1,1312 @@
+{
+ "title": "Lộ trình học tiếng Anh 30 ngày",
+ "subtitle": "Dựa theo file lộ trình của bạn (11 chủ đề ngữ pháp). Bản đơn giản, mỗi ngày khoảng 1 tiếng.",
+ "daily_rhythm": [
+  {
+   "key": "theory",
+   "minutes": 15,
+   "title": "Lý thuyết",
+   "text": "Học lý thuyết, chép công thức và mẹo vào sổ."
+  },
+  {
+   "key": "exercise",
+   "minutes": 30,
+   "title": "Bài tập",
+   "text": "Làm bài tập của chủ đề."
+  },
+  {
+   "key": "review",
+   "minutes": 15,
+   "title": "Ôn nhanh",
+   "text": "Ôn nhanh chủ đề hôm trước, đọc lại sổ lỗi sai."
+  }
+ ],
+ "topics": [
+  {
+   "id": 1,
+   "title": "12 thì (tập trung 5 thì quan trọng nhất)"
+  },
+  {
+   "id": 2,
+   "title": "Câu bị động"
+  },
+  {
+   "id": 3,
+   "title": "Câu điều kiện và mẹo nhớ"
+  },
+  {
+   "id": 4,
+   "title": "Wish"
+  },
+  {
+   "id": 5,
+   "title": "Câu trực tiếp, gián tiếp"
+  },
+  {
+   "id": 6,
+   "title": "So sánh"
+  },
+  {
+   "id": 7,
+   "title": "So, such, enough"
+  },
+  {
+   "id": 8,
+   "title": "Who, whom, which"
+  },
+  {
+   "id": 9,
+   "title": "Whose, where"
+  },
+  {
+   "id": 10,
+   "title": "That, when"
+  },
+  {
+   "id": 11,
+   "title": "Though, although, even though, in spite of, despite"
+  }
+ ],
+ "error_notebook": {
+  "description": "Mỗi câu sai chép thành 3 phần.",
+  "fields": [
+   "Câu gốc bạn làm sai",
+   "Đáp án đúng",
+   "Lý do sai (một dòng)"
+  ]
+ },
+ "days": [
+  {
+   "day": 1,
+   "type": "lesson",
+   "topic": 1,
+   "title": "12 thì (tập trung 5 thì quan trọng nhất)",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Thì",
+      "Công thức",
+      "Dấu hiệu"
+     ],
+     "rows": [
+      [
+       "Hiện tại đơn",
+       "S + V(s/es)",
+       "every day, usually, always"
+      ],
+      [
+       "Hiện tại tiếp diễn",
+       "S + am/is/are + V-ing",
+       "now, at the moment, Look!"
+      ],
+      [
+       "Quá khứ đơn",
+       "S + V2/ed",
+       "yesterday, last year, ago"
+      ],
+      [
+       "Hiện tại hoàn thành",
+       "S + have/has + V3",
+       "since, for, already, just, yet"
+      ],
+      [
+       "Tương lai đơn",
+       "S + will + V",
+       "tomorrow, next week, I think"
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "since + mốc thời gian (since 2020), for + khoảng thời gian (for 3 years). Cả hai đi với hiện tại hoàn thành."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "She ___ (go) to school every day.",
+     "answers": [
+      [
+       "goes"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Look! It ___ (rain).",
+     "answers": [
+      [
+       "is raining",
+       "'s raining"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "I ___ (live) here since 2020.",
+     "answers": [
+      [
+       "have lived",
+       "'ve lived"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "They ___ (visit) Hue last year.",
+     "answers": [
+      [
+       "visited"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "I think it ___ (rain) tomorrow.",
+     "answers": [
+      [
+       "will rain",
+       "'ll rain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "type": "lesson",
+   "topic": 2,
+   "title": "Câu bị động",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Công thức chung: S + be + V3 (be chia theo thì của câu chủ động)."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Thì",
+      "Chủ động",
+      "Bị động"
+     ],
+     "rows": [
+      [
+       "Hiện tại đơn",
+       "They make it",
+       "It is made"
+      ],
+      [
+       "Quá khứ đơn",
+       "They made it",
+       "It was made"
+      ],
+      [
+       "Hiện tại tiếp diễn",
+       "They are making it",
+       "It is being made"
+      ],
+      [
+       "Hiện tại hoàn thành",
+       "They have made it",
+       "It has been made"
+      ],
+      [
+       "Tương lai đơn",
+       "They will make it",
+       "It will be made"
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "tân ngữ của câu chủ động lên làm chủ ngữ; động từ chính luôn ở dạng V3; thêm by + tác nhân nếu cần nhấn mạnh."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang bị động",
+     "q": "They built this house in 1990.",
+     "answers": [
+      "This house was built in 1990."
+     ]
+    },
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang bị động",
+     "q": "People speak English all over the world.",
+     "answers": [
+      "English is spoken all over the world."
+     ]
+    },
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang bị động",
+     "q": "They are repairing the road.",
+     "answers": [
+      "The road is being repaired."
+     ]
+    },
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang bị động",
+     "q": "Someone has stolen my bike.",
+     "answers": [
+      "My bike has been stolen."
+     ]
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "type": "lesson",
+   "topic": 3,
+   "title": "Câu điều kiện và mẹo nhớ",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Loại",
+      "Dùng khi",
+      "If",
+      "Mệnh đề chính"
+     ],
+     "rows": [
+      [
+       "0",
+       "Sự thật, quy luật",
+       "hiện tại đơn",
+       "hiện tại đơn"
+      ],
+      [
+       "1",
+       "Có thể xảy ra ở tương lai",
+       "hiện tại đơn",
+       "will + V"
+      ],
+      [
+       "2",
+       "Không có thật ở hiện tại",
+       "quá khứ đơn (be → were)",
+       "would + V"
+      ],
+      [
+       "3",
+       "Không có thật ở quá khứ",
+       "had + V3",
+       "would have + V3"
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "Mẹo nhớ: cứ mỗi loại thì \"lùi\" một bậc: loại 1 dùng hiện tại, loại 2 lùi thành quá khứ, loại 3 lùi thêm thành quá khứ hoàn thành. Vế sau luôn có \"will / would / would have\" đi theo."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "If it ___ (rain) tomorrow, we ___ (stay) home.",
+     "answers": [
+      [
+       "rains"
+      ],
+      [
+       "will stay",
+       "'ll stay"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "If I ___ (be) you, I ___ (study) harder.",
+     "answers": [
+      [
+       "were"
+      ],
+      [
+       "would study",
+       "'d study"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "If she ___ (study) harder, she would have passed.",
+     "answers": [
+      [
+       "had studied"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "If you heat ice, it ___ (melt).",
+     "answers": [
+      [
+       "melts"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "type": "lesson",
+   "topic": 4,
+   "title": "Wish",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Ước về",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Hiện tại",
+       "wish + quá khứ đơn (be → were)",
+       "I wish I had more time."
+      ],
+      [
+       "Quá khứ",
+       "wish + had + V3",
+       "I wish I had studied."
+      ],
+      [
+       "Tương lai / phàn nàn",
+       "wish + would + V",
+       "I wish it would stop raining."
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "wish giống câu điều kiện loại 2 và 3: ước điều trái với sự thật thì lùi thì. If only dùng giống wish, nhưng nhấn mạnh hơn."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "I wish I ___ (have) more time.",
+     "answers": [
+      [
+       "had"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "I wish I ___ (not/eat) so much yesterday.",
+     "answers": [
+      [
+       "hadn't eaten",
+       "had not eaten"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "I wish it ___ (stop) raining.",
+     "answers": [
+      [
+       "would stop"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "If only he ___ (be) here now.",
+     "answers": [
+      [
+       "were"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "type": "lesson",
+   "topic": 5,
+   "title": "Câu trực tiếp, gián tiếp",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Lùi thì"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Trực tiếp",
+      "Gián tiếp"
+     ],
+     "rows": [
+      [
+       "hiện tại đơn",
+       "quá khứ đơn"
+      ],
+      [
+       "hiện tại tiếp diễn",
+       "quá khứ tiếp diễn"
+      ],
+      [
+       "quá khứ đơn / hiện tại hoàn thành",
+       "quá khứ hoàn thành"
+      ],
+      [
+       "will / can / may",
+       "would / could / might"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Đổi trạng từ thời gian và nơi chốn"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Trực tiếp",
+      "Gián tiếp"
+     ],
+     "rows": [
+      [
+       "now",
+       "then"
+      ],
+      [
+       "today",
+       "that day"
+      ],
+      [
+       "tonight",
+       "that night"
+      ],
+      [
+       "yesterday",
+       "the day before / the previous day"
+      ],
+      [
+       "tomorrow",
+       "the next day / the following day"
+      ],
+      [
+       "ago",
+       "before"
+      ],
+      [
+       "this / these",
+       "that / those"
+      ],
+      [
+       "here",
+       "there"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Đổi cả đại từ: I → he/she, my → his/her, we → they..."
+    },
+    {
+     "type": "heading",
+     "text": "4 dạng đặc biệt"
+    },
+    {
+     "type": "caution",
+     "text": "Mục này là cách hiểu thường gặp trong file gốc của bạn, chưa chắc khớp tài liệu của bạn. Hãy đối chiếu rồi sửa lại trong roadmap-30days.json."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Câu hỏi Yes/No: asked + if/whether + S + V (lùi thì, không đảo ngữ).",
+      "Câu hỏi Wh-: asked + từ hỏi + S + V (lùi thì, không đảo ngữ).",
+      "Câu mệnh lệnh, yêu cầu: told/asked + O + to V (phủ định: not to V).",
+      "Động từ tường thuật đặc biệt: suggest, promise, apologize, advise, warn... mỗi động từ có khuôn riêng."
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang câu gián tiếp",
+     "q": "\"I am tired,\" she said.",
+     "answers": [
+      "She said (that) she was tired."
+     ]
+    },
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang câu gián tiếp",
+     "q": "\"Where do you live?\" he asked me.",
+     "answers": [
+      "He asked me where I lived."
+     ]
+    },
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang câu gián tiếp",
+     "q": "\"Do you like coffee?\" she asked.",
+     "answers": [
+      "She asked if/whether I liked coffee."
+     ]
+    },
+    {
+     "type": "transform",
+     "instruction": "Chuyển sang câu gián tiếp",
+     "q": "\"Close the door,\" the teacher said to us.",
+     "answers": [
+      "The teacher told us to close the door."
+     ]
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "type": "lesson",
+   "topic": 6,
+   "title": "So sánh",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Dạng",
+      "Cấu trúc"
+     ],
+     "rows": [
+      [
+       "Bằng",
+       "as + adj + as"
+      ],
+      [
+       "Hơn (tính từ ngắn)",
+       "adj-er + than"
+      ],
+      [
+       "Hơn (tính từ dài)",
+       "more + adj + than"
+      ],
+      [
+       "Nhất (ngắn)",
+       "the + adj-est"
+      ],
+      [
+       "Nhất (dài)",
+       "the most + adj"
+      ],
+      [
+       "So sánh kép",
+       "the + so sánh hơn, the + so sánh hơn"
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "tính từ 1 âm tiết thì thêm -er/-est; từ 3 âm tiết trở lên thì dùng more/most. Bất quy tắc: good → better → best, bad → worse → worst, far → farther/further."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "This book is ___ (interesting) than that one.",
+     "answers": [
+      [
+       "more interesting"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "She is the ___ (tall) girl in class.",
+     "answers": [
+      [
+       "tallest"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "He runs as ___ (fast) as his brother.",
+     "answers": [
+      [
+       "fast"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "The more you practice, the ___ (good) you become.",
+     "answers": [
+      [
+       "better"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "type": "lesson",
+   "topic": 7,
+   "title": "So, such, enough",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Cấu trúc",
+      "Công thức"
+     ],
+     "rows": [
+      [
+       "so",
+       "so + adj/adv + that + S + V"
+      ],
+      [
+       "such",
+       "such + (a/an) + adj + N + that + S + V"
+      ],
+      [
+       "enough",
+       "adj/adv + enough + to V; enough + N + to V"
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "so đi với tính từ/trạng từ, such đi với cụm danh từ. Enough đứng sau tính từ nhưng đứng trước danh từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "It was ___ a hot day that we stayed home.",
+     "answers": [
+      [
+       "such"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "The soup is ___ salty that I can't eat it.",
+     "answers": [
+      [
+       "so"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "He isn't old ___ to drive.",
+     "answers": [
+      [
+       "enough"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "She is ___ a kind girl.",
+     "answers": [
+      [
+       "such"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "type": "lesson",
+   "topic": 8,
+   "title": "Who, whom, which",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Từ",
+      "Thay cho",
+      "Vai trò"
+     ],
+     "rows": [
+      [
+       "who",
+       "người",
+       "chủ ngữ"
+      ],
+      [
+       "whom",
+       "người",
+       "tân ngữ"
+      ],
+      [
+       "which",
+       "vật",
+       "chủ ngữ hoặc tân ngữ"
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "sau giới từ chỉ dùng whom/which (to whom, in which). Khi là tân ngữ, có thể bỏ đại từ quan hệ trong mệnh đề xác định."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "The man ___ lives next door is a doctor.",
+     "answers": [
+      [
+       "who",
+       "that"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "The girl ___ I met yesterday is my cousin.",
+     "answers": [
+      [
+       "whom",
+       "who",
+       "that",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "The book ___ is on the table is mine.",
+     "answers": [
+      [
+       "which",
+       "that"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "The teacher to ___ I spoke was kind.",
+     "answers": [
+      [
+       "whom"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "type": "lesson",
+   "topic": 9,
+   "title": "Whose, where",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "whose + danh từ: chỉ sở hữu (người hoặc vật). Ví dụ: The boy whose bike was stolen is crying.",
+      "where: thay cho nơi chốn. Ví dụ: This is the town where I was born."
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "sau whose luôn là một danh từ. Sau where là một mệnh đề đầy đủ có chủ ngữ và động từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "The boy ___ bike was stolen is crying.",
+     "answers": [
+      [
+       "whose"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "This is the town ___ I was born.",
+     "answers": [
+      [
+       "where"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "I know a woman ___ son is a pilot.",
+     "answers": [
+      [
+       "whose"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "The restaurant ___ we had dinner was great.",
+     "answers": [
+      [
+       "where"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "type": "lesson",
+   "topic": 10,
+   "title": "That, when",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "that: thay cho người hoặc vật, dùng trong mệnh đề xác định. Bắt buộc dùng that sau: all, everything, nothing, the only, so sánh nhất.",
+      "when: thay cho thời gian. Ví dụ: I remember the day when we first met."
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "that không dùng sau dấu phẩy và không đứng sau giới từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "Everything ___ he said was true.",
+     "answers": [
+      [
+       "that"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "I remember the day ___ we first met.",
+     "answers": [
+      [
+       "when",
+       "that"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "He is the only person ___ can help me.",
+     "answers": [
+      [
+       "that"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "She is the best teacher ___ I have ever had.",
+     "answers": [
+      [
+       "that"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "type": "lesson",
+   "topic": 11,
+   "title": "Though, although, even though, in spite of, despite",
+   "summary": "Học lý thuyết, chép công thức và mẹo vào sổ, rồi làm bài tập của chủ đề.",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Từ",
+      "Theo sau",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "although / though / even though",
+       "mệnh đề (S + V)",
+       "Although it rained, we went out."
+      ],
+      [
+       "in spite of / despite",
+       "danh từ hoặc V-ing",
+       "Despite the rain, we went out."
+      ],
+      [
+       "in spite of / despite the fact that",
+       "mệnh đề",
+       "Despite the fact that it rained, we went out."
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "text": "even though mạnh hơn although. Though còn có thể đứng cuối câu (He was tired. He kept working, though)."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "fill",
+     "q": "___ it was raining, we went out.",
+     "answers": [
+      [
+       "Although",
+       "Though",
+       "Even though"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "___ the rain, we went out.",
+     "answers": [
+      [
+       "In spite of",
+       "Despite"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Despite ___ (be) tired, he kept working.",
+     "answers": [
+      [
+       "being"
+      ]
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "She passed the exam ___ she hadn't studied much.",
+     "answers": [
+      [
+       "even though",
+       "although",
+       "though"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "type": "review",
+   "title": "Ôn 11 chủ đề (1/3): chủ đề 1-4",
+   "summary": "Ôn 11 chủ đề (mỗi ngày khoảng 4 chủ đề) và làm bài tổng hợp.",
+   "topics": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "quiz_size": 16
+  },
+  {
+   "day": 13,
+   "type": "review",
+   "title": "Ôn 11 chủ đề (2/3): chủ đề 5-8",
+   "summary": "Ôn 11 chủ đề (mỗi ngày khoảng 4 chủ đề) và làm bài tổng hợp.",
+   "topics": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "quiz_size": 16
+  },
+  {
+   "day": 14,
+   "type": "review",
+   "title": "Ôn 11 chủ đề (3/3): chủ đề 9-11 và bài tổng hợp",
+   "summary": "Ôn các chủ đề còn lại, sau đó làm bài tổng hợp cả 11 chủ đề.",
+   "topics": [
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 12,
+   "mixed_all": true
+  },
+  {
+   "day": 15,
+   "type": "practice",
+   "title": "Luyện nhóm thì và bị động (1/2)",
+   "summary": "Luyện nhóm thì và bị động.",
+   "topics": [
+    1,
+    2
+   ],
+   "quiz_size": 8
+  },
+  {
+   "day": 16,
+   "type": "practice",
+   "title": "Luyện nhóm thì và bị động (2/2)",
+   "summary": "Luyện nhóm thì và bị động.",
+   "topics": [
+    1,
+    2
+   ],
+   "quiz_size": 9
+  },
+  {
+   "day": 17,
+   "type": "practice",
+   "title": "Luyện nhóm điều kiện, wish, câu gián tiếp (1/2)",
+   "summary": "Luyện nhóm điều kiện, wish, câu gián tiếp.",
+   "topics": [
+    3,
+    4,
+    5
+   ],
+   "quiz_size": 12
+  },
+  {
+   "day": 18,
+   "type": "practice",
+   "title": "Luyện nhóm điều kiện, wish, câu gián tiếp (2/2)",
+   "summary": "Luyện nhóm điều kiện, wish, câu gián tiếp.",
+   "topics": [
+    3,
+    4,
+    5
+   ],
+   "quiz_size": 12
+  },
+  {
+   "day": 19,
+   "type": "practice",
+   "title": "Luyện nhóm so sánh, so/such/enough, mệnh đề quan hệ (1/2)",
+   "summary": "Luyện nhóm so sánh, so/such/enough, mệnh đề quan hệ.",
+   "topics": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "quiz_size": 18
+  },
+  {
+   "day": 20,
+   "type": "practice",
+   "title": "Luyện nhóm so sánh, so/such/enough, mệnh đề quan hệ (2/2)",
+   "summary": "Luyện nhóm so sánh, so/such/enough, mệnh đề quan hệ.",
+   "topics": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "quiz_size": 18
+  },
+  {
+   "day": 21,
+   "type": "practice",
+   "title": "Luyện liên từ nhượng bộ và đề tổng hợp",
+   "summary": "Luyện liên từ nhượng bộ (though, although, despite...) rồi làm đề tổng hợp.",
+   "topics": [
+    11
+   ],
+   "quiz_size": 10,
+   "mixed_all": true
+  },
+  {
+   "day": 22,
+   "type": "mixed",
+   "title": "Đề tổng hợp 1/4",
+   "summary": "Mỗi ngày một đề tổng hợp 30-40 câu, chấm và chép lại câu sai vào sổ lỗi sai.",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 35
+  },
+  {
+   "day": 23,
+   "type": "mixed",
+   "title": "Đề tổng hợp 2/4",
+   "summary": "Mỗi ngày một đề tổng hợp 30-40 câu, chấm và chép lại câu sai vào sổ lỗi sai.",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 35
+  },
+  {
+   "day": 24,
+   "type": "mixed",
+   "title": "Đề tổng hợp 3/4",
+   "summary": "Mỗi ngày một đề tổng hợp 30-40 câu, chấm và chép lại câu sai vào sổ lỗi sai.",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 35
+  },
+  {
+   "day": 25,
+   "type": "mixed",
+   "title": "Đề tổng hợp 4/4",
+   "summary": "Mỗi ngày một đề tổng hợp 30-40 câu, chấm và chép lại câu sai vào sổ lỗi sai.",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 35
+  },
+  {
+   "day": 26,
+   "type": "weak",
+   "title": "Ôn chủ đề sai nhiều nhất (1/3)",
+   "summary": "Chỉ ôn các chủ đề sai nhiều nhất (app tự chọn dựa trên kết quả làm bài và sổ lỗi sai của bạn).",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 20
+  },
+  {
+   "day": 27,
+   "type": "weak",
+   "title": "Ôn chủ đề sai nhiều nhất (2/3)",
+   "summary": "Chỉ ôn các chủ đề sai nhiều nhất (app tự chọn dựa trên kết quả làm bài và sổ lỗi sai của bạn).",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 20
+  },
+  {
+   "day": 28,
+   "type": "weak",
+   "title": "Ôn chủ đề sai nhiều nhất (3/3)",
+   "summary": "Chỉ ôn các chủ đề sai nhiều nhất (app tự chọn dựa trên kết quả làm bài và sổ lỗi sai của bạn).",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 20
+  },
+  {
+   "day": 29,
+   "type": "exam",
+   "title": "Đề kiểm tra tổng",
+   "summary": "Đề kiểm tra tổng, bấm giờ như thi thật.",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "quiz_size": 40,
+   "timed_minutes": 40
+  },
+  {
+   "day": 30,
+   "type": "reflect",
+   "title": "Xem lại sổ lỗi sai, đánh giá chủ đề đã chắc",
+   "summary": "Xem lại sổ lỗi sai, đánh giá chủ đề nào đã chắc.",
+   "topics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ ]
+}

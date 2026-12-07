@@ -1,0 +1,18 @@
+/sw.js
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/app.js
+  Cache-Control: no-cache
+/bunpo.js
+  Cache-Control: no-cache
+/pairs.js
+  Cache-Control: no-cache
+/irregular.js
+  Cache-Control: no-cache
+/roadmap.js
+  Cache-Control: no-cache
+/style.css
+  Cache-Control: no-cache
+/data/*
+  Cache-Control: no-cache

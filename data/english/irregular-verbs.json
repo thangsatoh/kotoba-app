@@ -1,0 +1,2980 @@
+[
+ {
+  "id": 1,
+  "base": "abide",
+  "past": "abode/abided",
+  "pp": "abode/abided",
+  "meaning": "lưu trú, chịu đựng",
+  "pattern": "ABB",
+  "example": "He could not abide the noise.",
+  "example_meaning": "Anh ấy không chịu nổi tiếng ồn."
+ },
+ {
+  "id": 2,
+  "base": "arise",
+  "past": "arose",
+  "pp": "arisen",
+  "meaning": "phát sinh",
+  "pattern": "ABC",
+  "example": "A problem arose during the meeting.",
+  "example_meaning": "Một vấn đề đã nảy sinh trong cuộc họp."
+ },
+ {
+  "id": 3,
+  "base": "awake",
+  "past": "awoke",
+  "pp": "awoken",
+  "meaning": "đánh thức, thức giấc",
+  "pattern": "ABC",
+  "example": "She awoke at dawn.",
+  "example_meaning": "Cô ấy thức giấc lúc bình minh."
+ },
+ {
+  "id": 4,
+  "base": "backslide",
+  "past": "backslid",
+  "pp": "backslidden/backslid",
+  "meaning": "tái phạm",
+  "pattern": "ABC",
+  "example": "He backslid into his old habits.",
+  "example_meaning": "Anh ấy tái phạm thói quen cũ."
+ },
+ {
+  "id": 5,
+  "base": "be",
+  "past": "was/were",
+  "pp": "been",
+  "meaning": "thì, là, ở",
+  "pattern": "ABC",
+  "example": "I have been to Japan twice.",
+  "example_meaning": "Tôi đã từng đến Nhật hai lần."
+ },
+ {
+  "id": 6,
+  "base": "bear",
+  "past": "bore",
+  "pp": "borne/born",
+  "meaning": "mang, chịu đựng, sinh",
+  "pattern": "ABC",
+  "example": "She bore the pain bravely.",
+  "example_meaning": "Cô ấy chịu đau một cách dũng cảm."
+ },
+ {
+  "id": 7,
+  "base": "beat",
+  "past": "beat",
+  "pp": "beaten/beat",
+  "meaning": "đánh, đập",
+  "pattern": "AAB",
+  "example": "Our team beat them 3-1.",
+  "example_meaning": "Đội chúng tôi đã đánh bại họ 3-1."
+ },
+ {
+  "id": 8,
+  "base": "become",
+  "past": "became",
+  "pp": "become",
+  "meaning": "trở nên",
+  "pattern": "ABA",
+  "example": "He became a doctor in 2015.",
+  "example_meaning": "Anh ấy trở thành bác sĩ năm 2015."
+ },
+ {
+  "id": 9,
+  "base": "befall",
+  "past": "befell",
+  "pp": "befallen",
+  "meaning": "xảy đến",
+  "pattern": "ABC",
+  "example": "A terrible fate befell the village.",
+  "example_meaning": "Một số phận bi thảm đã xảy đến với ngôi làng."
+ },
+ {
+  "id": 10,
+  "base": "begin",
+  "past": "began",
+  "pp": "begun",
+  "meaning": "bắt đầu",
+  "pattern": "ABC",
+  "example": "The movie began at eight.",
+  "example_meaning": "Bộ phim bắt đầu lúc 8 giờ."
+ },
+ {
+  "id": 11,
+  "base": "behold",
+  "past": "beheld",
+  "pp": "beheld",
+  "meaning": "ngắm nhìn",
+  "pattern": "ABB",
+  "example": "They beheld a beautiful sunset.",
+  "example_meaning": "Họ ngắm nhìn một hoàng hôn tuyệt đẹp."
+ },
+ {
+  "id": 12,
+  "base": "bend",
+  "past": "bent",
+  "pp": "bent",
+  "meaning": "bẻ cong",
+  "pattern": "ABB",
+  "example": "He bent down to tie his shoes.",
+  "example_meaning": "Anh ấy cúi xuống buộc dây giày."
+ },
+ {
+  "id": 13,
+  "base": "bereave",
+  "past": "bereaved/bereft",
+  "pp": "bereaved/bereft",
+  "meaning": "làm mất người thân",
+  "pattern": "ABB"
+ },
+ {
+  "id": 14,
+  "base": "beset",
+  "past": "beset",
+  "pp": "beset",
+  "meaning": "bao quanh",
+  "pattern": "AAA",
+  "example": "The project has been beset by problems.",
+  "example_meaning": "Dự án bị bủa vây bởi nhiều vấn đề."
+ },
+ {
+  "id": 15,
+  "base": "bespeak",
+  "past": "bespoke",
+  "pp": "bespoken",
+  "meaning": "chứng tỏ",
+  "pattern": "ABC",
+  "example": "His smile bespoke confidence.",
+  "example_meaning": "Nụ cười của anh ấy cho thấy sự tự tin."
+ },
+ {
+  "id": 16,
+  "base": "bestride",
+  "past": "bestrode",
+  "pp": "bestridden",
+  "meaning": "cưỡi, đứng dạng chân qua",
+  "pattern": "ABC"
+ },
+ {
+  "id": 17,
+  "base": "bet",
+  "past": "bet/betted",
+  "pp": "bet/betted",
+  "meaning": "đánh cược",
+  "pattern": "AAA",
+  "example": "I bet ten dollars on that horse.",
+  "example_meaning": "Tôi đã cược mười đô vào con ngựa đó."
+ },
+ {
+  "id": 18,
+  "base": "bid",
+  "past": "bid",
+  "pp": "bid",
+  "meaning": "trả giá, đấu thầu",
+  "pattern": "AAA",
+  "example": "He bid $500 for the painting.",
+  "example_meaning": "Anh ấy trả giá 500 đô cho bức tranh."
+ },
+ {
+  "id": 19,
+  "base": "bind",
+  "past": "bound",
+  "pp": "bound",
+  "meaning": "buộc, trói",
+  "pattern": "ABB",
+  "example": "They bound his hands with a rope.",
+  "example_meaning": "Họ trói tay anh ta bằng sợi dây."
+ },
+ {
+  "id": 20,
+  "base": "bite",
+  "past": "bit",
+  "pp": "bitten",
+  "meaning": "cắn",
+  "pattern": "ABC",
+  "example": "The dog bit the postman.",
+  "example_meaning": "Con chó đã cắn người đưa thư."
+ },
+ {
+  "id": 21,
+  "base": "bleed",
+  "past": "bled",
+  "pp": "bled",
+  "meaning": "chảy máu",
+  "pattern": "ABB",
+  "example": "His finger bled for a few minutes.",
+  "example_meaning": "Ngón tay anh ấy chảy máu vài phút."
+ },
+ {
+  "id": 22,
+  "base": "blow",
+  "past": "blew",
+  "pp": "blown",
+  "meaning": "thổi",
+  "pattern": "ABC",
+  "example": "The wind blew the hat away.",
+  "example_meaning": "Gió đã thổi bay chiếc mũ."
+ },
+ {
+  "id": 23,
+  "base": "break",
+  "past": "broke",
+  "pp": "broken",
+  "meaning": "đập vỡ",
+  "pattern": "ABC",
+  "example": "She has broken her phone again.",
+  "example_meaning": "Cô ấy lại làm vỡ điện thoại rồi."
+ },
+ {
+  "id": 24,
+  "base": "breastfeed",
+  "past": "breastfed",
+  "pp": "breastfed",
+  "meaning": "cho bú",
+  "pattern": "ABB"
+ },
+ {
+  "id": 25,
+  "base": "breed",
+  "past": "bred",
+  "pp": "bred",
+  "meaning": "nuôi, dạy dỗ",
+  "pattern": "ABB",
+  "example": "The farmer bred cattle for years.",
+  "example_meaning": "Người nông dân đã nuôi gia súc nhiều năm."
+ },
+ {
+  "id": 26,
+  "base": "bring",
+  "past": "brought",
+  "pp": "brought",
+  "meaning": "mang đến",
+  "pattern": "ABB",
+  "example": "She brought a cake to the party.",
+  "example_meaning": "Cô ấy mang một chiếc bánh đến bữa tiệc."
+ },
+ {
+  "id": 27,
+  "base": "broadcast",
+  "past": "broadcast",
+  "pp": "broadcast",
+  "meaning": "phát thanh",
+  "pattern": "AAA",
+  "example": "The match was broadcast live.",
+  "example_meaning": "Trận đấu được phát sóng trực tiếp."
+ },
+ {
+  "id": 28,
+  "base": "browbeat",
+  "past": "browbeat",
+  "pp": "browbeaten/browbeat",
+  "meaning": "hăm dọa",
+  "pattern": "AAB",
+  "example": "He was browbeaten into signing the contract.",
+  "example_meaning": "Anh ấy bị ép ký hợp đồng."
+ },
+ {
+  "id": 29,
+  "base": "build",
+  "past": "built",
+  "pp": "built",
+  "meaning": "xây dựng",
+  "pattern": "ABB",
+  "example": "They built a bridge over the river.",
+  "example_meaning": "Họ đã xây một cây cầu bắc qua sông."
+ },
+ {
+  "id": 30,
+  "base": "burn",
+  "past": "burnt/burned",
+  "pp": "burnt/burned",
+  "meaning": "đốt, cháy",
+  "pattern": "ABB",
+  "example": "She burnt the toast.",
+  "example_meaning": "Cô ấy làm cháy bánh mì nướng."
+ },
+ {
+  "id": 31,
+  "base": "burst",
+  "past": "burst",
+  "pp": "burst",
+  "meaning": "nổ tung, vỡ òa",
+  "pattern": "AAA",
+  "example": "The balloon burst with a loud bang.",
+  "example_meaning": "Quả bóng bay nổ đánh bùm một tiếng."
+ },
+ {
+  "id": 32,
+  "base": "bust",
+  "past": "busted/bust",
+  "pp": "busted/bust",
+  "meaning": "làm hỏng, bắt giữ",
+  "pattern": "ABB",
+  "example": "He busted his phone screen.",
+  "example_meaning": "Anh ấy làm hỏng màn hình điện thoại."
+ },
+ {
+  "id": 33,
+  "base": "buy",
+  "past": "bought",
+  "pp": "bought",
+  "meaning": "mua",
+  "pattern": "ABB",
+  "example": "I bought a new bike yesterday.",
+  "example_meaning": "Hôm qua tôi đã mua một chiếc xe đạp mới."
+ },
+ {
+  "id": 34,
+  "base": "cast",
+  "past": "cast",
+  "pp": "cast",
+  "meaning": "ném, tung",
+  "pattern": "AAA",
+  "example": "He cast a stone into the lake.",
+  "example_meaning": "Anh ấy ném một viên đá xuống hồ."
+ },
+ {
+  "id": 35,
+  "base": "catch",
+  "past": "caught",
+  "pp": "caught",
+  "meaning": "bắt, chụp",
+  "pattern": "ABB",
+  "example": "She caught the ball with one hand.",
+  "example_meaning": "Cô ấy bắt bóng bằng một tay."
+ },
+ {
+  "id": 36,
+  "base": "chide",
+  "past": "chid/chided",
+  "pp": "chid/chidden/chided",
+  "meaning": "mắng, chửi",
+  "pattern": "ABB",
+  "example": "The teacher chided him for being late.",
+  "example_meaning": "Thầy giáo mắng anh ấy vì đi trễ."
+ },
+ {
+  "id": 37,
+  "base": "choose",
+  "past": "chose",
+  "pp": "chosen",
+  "meaning": "chọn, lựa",
+  "pattern": "ABC",
+  "example": "Which one have you chosen?",
+  "example_meaning": "Bạn đã chọn cái nào?"
+ },
+ {
+  "id": 38,
+  "base": "cleave",
+  "past": "clove/cleft/cleaved",
+  "pp": "cloven/cleft/cleaved",
+  "meaning": "chẻ, tách hai",
+  "pattern": "ABC",
+  "example": "The axe cleaved the log in two.",
+  "example_meaning": "Chiếc rìu chẻ khúc gỗ làm đôi."
+ },
+ {
+  "id": 39,
+  "base": "cling",
+  "past": "clung",
+  "pp": "clung",
+  "meaning": "bám vào, dính vào",
+  "pattern": "ABB",
+  "example": "The child clung to his mother.",
+  "example_meaning": "Đứa trẻ bám chặt lấy mẹ."
+ },
+ {
+  "id": 40,
+  "base": "clothe",
+  "past": "clothed/clad",
+  "pp": "clothed/clad",
+  "meaning": "che phủ",
+  "pattern": "ABB",
+  "example": "She clothed the children in warm coats.",
+  "example_meaning": "Cô ấy mặc áo ấm cho lũ trẻ."
+ },
+ {
+  "id": 41,
+  "base": "come",
+  "past": "came",
+  "pp": "come",
+  "meaning": "đến, đi đến",
+  "pattern": "ABA",
+  "example": "He has come home late every day this week.",
+  "example_meaning": "Tuần này ngày nào anh ấy cũng về nhà muộn."
+ },
+ {
+  "id": 42,
+  "base": "cost",
+  "past": "cost",
+  "pp": "cost",
+  "meaning": "có giá là",
+  "pattern": "AAA",
+  "example": "The ticket cost fifty dollars.",
+  "example_meaning": "Chiếc vé có giá năm mươi đô."
+ },
+ {
+  "id": 43,
+  "base": "creep",
+  "past": "crept",
+  "pp": "crept",
+  "meaning": "bò, trườn, lẻn",
+  "pattern": "ABB",
+  "example": "The cat crept toward the bird.",
+  "example_meaning": "Con mèo rón rén tiến về phía con chim."
+ },
+ {
+  "id": 44,
+  "base": "crossbreed",
+  "past": "crossbred",
+  "pp": "crossbred",
+  "meaning": "lai giống",
+  "pattern": "ABB"
+ },
+ {
+  "id": 45,
+  "base": "crow",
+  "past": "crew/crowed",
+  "pp": "crowed",
+  "meaning": "gáy (gà)",
+  "pattern": "ABC",
+  "example": "The rooster crowed at dawn.",
+  "example_meaning": "Con gà trống gáy lúc bình minh."
+ },
+ {
+  "id": 46,
+  "base": "cut",
+  "past": "cut",
+  "pp": "cut",
+  "meaning": "cắt, chặt",
+  "pattern": "AAA",
+  "example": "She cut the cake into six pieces.",
+  "example_meaning": "Cô ấy cắt chiếc bánh thành sáu miếng."
+ },
+ {
+  "id": 47,
+  "base": "deal",
+  "past": "dealt",
+  "pp": "dealt",
+  "meaning": "giao thiệp, xử lý",
+  "pattern": "ABB",
+  "example": "We dealt with the problem quickly.",
+  "example_meaning": "Chúng tôi xử lý vấn đề rất nhanh."
+ },
+ {
+  "id": 48,
+  "base": "dig",
+  "past": "dug",
+  "pp": "dug",
+  "meaning": "đào",
+  "pattern": "ABB",
+  "example": "They dug a hole in the garden.",
+  "example_meaning": "Họ đào một cái hố trong vườn."
+ },
+ {
+  "id": 49,
+  "base": "disprove",
+  "past": "disproved",
+  "pp": "disproved/disproven",
+  "meaning": "bác bỏ",
+  "pattern": "ABB"
+ },
+ {
+  "id": 50,
+  "base": "dive",
+  "past": "dove/dived",
+  "pp": "dived",
+  "meaning": "lặn, lao xuống",
+  "pattern": "ABC",
+  "example": "He dived into the pool.",
+  "example_meaning": "Anh ấy lao xuống hồ bơi."
+ },
+ {
+  "id": 51,
+  "base": "do",
+  "past": "did",
+  "pp": "done",
+  "meaning": "làm",
+  "pattern": "ABC",
+  "example": "I have done my homework.",
+  "example_meaning": "Tôi đã làm xong bài tập."
+ },
+ {
+  "id": 52,
+  "base": "draw",
+  "past": "drew",
+  "pp": "drawn",
+  "meaning": "vẽ, kéo",
+  "pattern": "ABC",
+  "example": "She drew a picture of her family.",
+  "example_meaning": "Cô ấy vẽ một bức tranh về gia đình."
+ },
+ {
+  "id": 53,
+  "base": "dream",
+  "past": "dreamt/dreamed",
+  "pp": "dreamt/dreamed",
+  "meaning": "mơ thấy",
+  "pattern": "ABB",
+  "example": "I dreamt about my grandmother last night.",
+  "example_meaning": "Đêm qua tôi mơ thấy bà."
+ },
+ {
+  "id": 54,
+  "base": "drink",
+  "past": "drank",
+  "pp": "drunk",
+  "meaning": "uống",
+  "pattern": "ABC",
+  "example": "He drank two glasses of water.",
+  "example_meaning": "Anh ấy uống hai ly nước."
+ },
+ {
+  "id": 55,
+  "base": "drive",
+  "past": "drove",
+  "pp": "driven",
+  "meaning": "lái xe",
+  "pattern": "ABC",
+  "example": "She drove to work this morning.",
+  "example_meaning": "Sáng nay cô ấy lái xe đi làm."
+ },
+ {
+  "id": 56,
+  "base": "dwell",
+  "past": "dwelt",
+  "pp": "dwelt",
+  "meaning": "trú ngụ, ở",
+  "pattern": "ABB",
+  "example": "They dwelt in a small village.",
+  "example_meaning": "Họ sống trong một ngôi làng nhỏ."
+ },
+ {
+  "id": 57,
+  "base": "eat",
+  "past": "ate",
+  "pp": "eaten",
+  "meaning": "ăn",
+  "pattern": "ABC",
+  "example": "I have already eaten lunch.",
+  "example_meaning": "Tôi đã ăn trưa rồi."
+ },
+ {
+  "id": 58,
+  "base": "fall",
+  "past": "fell",
+  "pp": "fallen",
+  "meaning": "ngã, rơi",
+  "pattern": "ABC",
+  "example": "The leaves fell from the tree.",
+  "example_meaning": "Lá rơi khỏi cây."
+ },
+ {
+  "id": 59,
+  "base": "feed",
+  "past": "fed",
+  "pp": "fed",
+  "meaning": "cho ăn, nuôi",
+  "pattern": "ABB",
+  "example": "She fed the baby with a spoon.",
+  "example_meaning": "Cô ấy cho em bé ăn bằng thìa."
+ },
+ {
+  "id": 60,
+  "base": "feel",
+  "past": "felt",
+  "pp": "felt",
+  "meaning": "cảm thấy",
+  "pattern": "ABB",
+  "example": "I felt tired after the trip.",
+  "example_meaning": "Tôi thấy mệt sau chuyến đi."
+ },
+ {
+  "id": 61,
+  "base": "fight",
+  "past": "fought",
+  "pp": "fought",
+  "meaning": "chiến đấu",
+  "pattern": "ABB",
+  "example": "The two brothers fought over a toy.",
+  "example_meaning": "Hai anh em đánh nhau vì một món đồ chơi."
+ },
+ {
+  "id": 62,
+  "base": "find",
+  "past": "found",
+  "pp": "found",
+  "meaning": "tìm thấy",
+  "pattern": "ABB",
+  "example": "I found my keys under the sofa.",
+  "example_meaning": "Tôi tìm thấy chìa khóa dưới ghế sofa."
+ },
+ {
+  "id": 63,
+  "base": "fit",
+  "past": "fit/fitted",
+  "pp": "fit/fitted",
+  "meaning": "vừa vặn",
+  "pattern": "AAA"
+ },
+ {
+  "id": 64,
+  "base": "flee",
+  "past": "fled",
+  "pp": "fled",
+  "meaning": "chạy trốn",
+  "pattern": "ABB",
+  "example": "The family fled from the flood.",
+  "example_meaning": "Gia đình đã chạy trốn khỏi trận lũ."
+ },
+ {
+  "id": 65,
+  "base": "fling",
+  "past": "flung",
+  "pp": "flung",
+  "meaning": "tung, quăng",
+  "pattern": "ABB",
+  "example": "He flung the door open.",
+  "example_meaning": "Anh ấy giật tung cửa ra."
+ },
+ {
+  "id": 66,
+  "base": "fly",
+  "past": "flew",
+  "pp": "flown",
+  "meaning": "bay",
+  "pattern": "ABC",
+  "example": "We flew to Tokyo last week.",
+  "example_meaning": "Tuần trước chúng tôi bay đến Tokyo."
+ },
+ {
+  "id": 67,
+  "base": "forbear",
+  "past": "forbore",
+  "pp": "forborne",
+  "meaning": "nhịn",
+  "pattern": "ABC",
+  "example": "She forbore to comment.",
+  "example_meaning": "Cô ấy nhịn không bình luận."
+ },
+ {
+  "id": 68,
+  "base": "forbid",
+  "past": "forbade/forbad",
+  "pp": "forbidden",
+  "meaning": "cấm đoán",
+  "pattern": "ABC",
+  "example": "Her parents forbade her to go out late.",
+  "example_meaning": "Bố mẹ cấm cô ấy ra ngoài muộn."
+ },
+ {
+  "id": 69,
+  "base": "forecast",
+  "past": "forecast/forecasted",
+  "pp": "forecast/forecasted",
+  "meaning": "tiên đoán, dự báo",
+  "pattern": "AAA",
+  "example": "The weather bureau forecast heavy rain.",
+  "example_meaning": "Đài khí tượng dự báo mưa lớn."
+ },
+ {
+  "id": 70,
+  "base": "foresee",
+  "past": "foresaw",
+  "pp": "foreseen",
+  "meaning": "thấy trước",
+  "pattern": "ABC",
+  "example": "Nobody foresaw the crisis.",
+  "example_meaning": "Không ai lường trước cuộc khủng hoảng."
+ },
+ {
+  "id": 71,
+  "base": "foretell",
+  "past": "foretold",
+  "pp": "foretold",
+  "meaning": "đoán trước",
+  "pattern": "ABB",
+  "example": "The fortune teller foretold his success.",
+  "example_meaning": "Thầy bói đã đoán trước thành công của anh ấy."
+ },
+ {
+  "id": 72,
+  "base": "forget",
+  "past": "forgot",
+  "pp": "forgotten",
+  "meaning": "quên",
+  "pattern": "ABC",
+  "example": "I forgot my umbrella at home.",
+  "example_meaning": "Tôi quên ô ở nhà."
+ },
+ {
+  "id": 73,
+  "base": "forgive",
+  "past": "forgave",
+  "pp": "forgiven",
+  "meaning": "tha thứ",
+  "pattern": "ABC",
+  "example": "She has forgiven him.",
+  "example_meaning": "Cô ấy đã tha thứ cho anh ấy."
+ },
+ {
+  "id": 74,
+  "base": "forgo",
+  "past": "forwent",
+  "pp": "forgone",
+  "meaning": "từ bỏ",
+  "pattern": "ABC"
+ },
+ {
+  "id": 75,
+  "base": "forsake",
+  "past": "forsook",
+  "pp": "forsaken",
+  "meaning": "ruồng bỏ",
+  "pattern": "ABC",
+  "example": "He forsook his old friends.",
+  "example_meaning": "Anh ta ruồng bỏ những người bạn cũ."
+ },
+ {
+  "id": 76,
+  "base": "forswear",
+  "past": "forswore",
+  "pp": "forsworn",
+  "meaning": "thề từ bỏ",
+  "pattern": "ABC"
+ },
+ {
+  "id": 77,
+  "base": "freeze",
+  "past": "froze",
+  "pp": "frozen",
+  "meaning": "(làm) đông lại",
+  "pattern": "ABC",
+  "example": "The lake froze in January.",
+  "example_meaning": "Hồ đóng băng vào tháng Một."
+ },
+ {
+  "id": 78,
+  "base": "gainsay",
+  "past": "gainsaid",
+  "pp": "gainsaid",
+  "meaning": "phủ nhận",
+  "pattern": "ABB"
+ },
+ {
+  "id": 79,
+  "base": "get",
+  "past": "got",
+  "pp": "got/gotten",
+  "meaning": "có được",
+  "pattern": "ABB",
+  "example": "She got a job at a bank.",
+  "example_meaning": "Cô ấy có được việc làm ở ngân hàng."
+ },
+ {
+  "id": 80,
+  "base": "gild",
+  "past": "gilt/gilded",
+  "pp": "gilt/gilded",
+  "meaning": "mạ vàng",
+  "pattern": "ABB",
+  "example": "They gilded the frame with gold leaf.",
+  "example_meaning": "Họ mạ vàng khung tranh bằng lá vàng."
+ },
+ {
+  "id": 81,
+  "base": "gird",
+  "past": "girt/girded",
+  "pp": "girt/girded",
+  "meaning": "đeo vào",
+  "pattern": "ABB",
+  "example": "He girded a sword at his waist.",
+  "example_meaning": "Anh ấy đeo thanh kiếm bên hông."
+ },
+ {
+  "id": 82,
+  "base": "give",
+  "past": "gave",
+  "pp": "given",
+  "meaning": "cho",
+  "pattern": "ABC",
+  "example": "He gave me a book for my birthday.",
+  "example_meaning": "Anh ấy tặng tôi một cuốn sách nhân dịp sinh nhật."
+ },
+ {
+  "id": 83,
+  "base": "go",
+  "past": "went",
+  "pp": "gone",
+  "meaning": "đi",
+  "pattern": "ABC",
+  "example": "They went to the beach yesterday.",
+  "example_meaning": "Hôm qua họ đã đi biển."
+ },
+ {
+  "id": 84,
+  "base": "grind",
+  "past": "ground",
+  "pp": "ground",
+  "meaning": "nghiền, xay",
+  "pattern": "ABB",
+  "example": "She ground the coffee beans.",
+  "example_meaning": "Cô ấy xay hạt cà phê."
+ },
+ {
+  "id": 85,
+  "base": "grow",
+  "past": "grew",
+  "pp": "grown",
+  "meaning": "mọc, trồng",
+  "pattern": "ABC",
+  "example": "The kids have grown so much.",
+  "example_meaning": "Bọn trẻ đã lớn lên rất nhiều."
+ },
+ {
+  "id": 86,
+  "base": "hand-feed",
+  "past": "hand-fed",
+  "pp": "hand-fed",
+  "meaning": "cho ăn bằng tay",
+  "pattern": "ABB"
+ },
+ {
+  "id": 87,
+  "base": "handwrite",
+  "past": "handwrote",
+  "pp": "handwritten",
+  "meaning": "viết tay",
+  "pattern": "ABC"
+ },
+ {
+  "id": 88,
+  "base": "hang",
+  "past": "hung",
+  "pp": "hung",
+  "meaning": "móc lên, treo lên",
+  "pattern": "ABB",
+  "example": "He hung the picture on the wall.",
+  "example_meaning": "Anh ấy treo bức tranh lên tường."
+ },
+ {
+  "id": 89,
+  "base": "have",
+  "past": "had",
+  "pp": "had",
+  "meaning": "có",
+  "pattern": "ABB",
+  "example": "We had dinner at seven.",
+  "example_meaning": "Chúng tôi ăn tối lúc 7 giờ."
+ },
+ {
+  "id": 90,
+  "base": "hear",
+  "past": "heard",
+  "pp": "heard",
+  "meaning": "nghe",
+  "pattern": "ABB",
+  "example": "I heard a strange noise.",
+  "example_meaning": "Tôi nghe thấy một tiếng động lạ."
+ },
+ {
+  "id": 91,
+  "base": "heave",
+  "past": "hove/heaved",
+  "pp": "hove/heaved",
+  "meaning": "trục lên",
+  "pattern": "ABB",
+  "example": "They heaved the box onto the truck.",
+  "example_meaning": "Họ nhấc mạnh chiếc hộp lên xe tải."
+ },
+ {
+  "id": 92,
+  "base": "hew",
+  "past": "hewed",
+  "pp": "hewn/hewed",
+  "meaning": "chặt, đốn",
+  "pattern": "ABC",
+  "example": "He hewed a path through the forest.",
+  "example_meaning": "Anh ấy đốn một lối đi xuyên rừng."
+ },
+ {
+  "id": 93,
+  "base": "hide",
+  "past": "hid",
+  "pp": "hidden",
+  "meaning": "giấu, trốn, nấp",
+  "pattern": "ABC",
+  "example": "The children hid behind the door.",
+  "example_meaning": "Bọn trẻ trốn sau cánh cửa."
+ },
+ {
+  "id": 94,
+  "base": "hit",
+  "past": "hit",
+  "pp": "hit",
+  "meaning": "đụng, đánh trúng",
+  "pattern": "AAA",
+  "example": "The ball hit the window.",
+  "example_meaning": "Quả bóng đập trúng cửa sổ."
+ },
+ {
+  "id": 95,
+  "base": "hold",
+  "past": "held",
+  "pp": "held",
+  "meaning": "cầm, nắm giữ",
+  "pattern": "ABB",
+  "example": "She held her baby tightly.",
+  "example_meaning": "Cô ấy ôm chặt con."
+ },
+ {
+  "id": 96,
+  "base": "hurt",
+  "past": "hurt",
+  "pp": "hurt",
+  "meaning": "làm đau",
+  "pattern": "AAA",
+  "example": "He hurt his knee while running.",
+  "example_meaning": "Anh ấy bị đau đầu gối khi chạy."
+ },
+ {
+  "id": 97,
+  "base": "inlay",
+  "past": "inlaid",
+  "pp": "inlaid",
+  "meaning": "cẩn, khảm",
+  "pattern": "ABB",
+  "example": "The table was inlaid with silver.",
+  "example_meaning": "Chiếc bàn được khảm bạc."
+ },
+ {
+  "id": 98,
+  "base": "input",
+  "past": "input",
+  "pp": "input",
+  "meaning": "đưa vào (máy điện toán)",
+  "pattern": "AAA",
+  "example": "She input the data into the system.",
+  "example_meaning": "Cô ấy nhập dữ liệu vào hệ thống."
+ },
+ {
+  "id": 99,
+  "base": "inset",
+  "past": "inset",
+  "pp": "inset",
+  "meaning": "dát, ghép",
+  "pattern": "AAA",
+  "example": "A small map was inset into the corner of the page.",
+  "example_meaning": "Một bản đồ nhỏ được ghép vào góc trang."
+ },
+ {
+  "id": 100,
+  "base": "interweave",
+  "past": "interwove",
+  "pp": "interwoven",
+  "meaning": "đan xen",
+  "pattern": "ABC"
+ },
+ {
+  "id": 101,
+  "base": "keep",
+  "past": "kept",
+  "pp": "kept",
+  "meaning": "giữ",
+  "pattern": "ABB",
+  "example": "He kept the letter for years.",
+  "example_meaning": "Anh ấy giữ bức thư suốt nhiều năm."
+ },
+ {
+  "id": 102,
+  "base": "kneel",
+  "past": "knelt/kneeled",
+  "pp": "knelt/kneeled",
+  "meaning": "quỳ",
+  "pattern": "ABB",
+  "example": "She knelt down to pray.",
+  "example_meaning": "Cô ấy quỳ xuống cầu nguyện."
+ },
+ {
+  "id": 103,
+  "base": "knit",
+  "past": "knit/knitted",
+  "pp": "knit/knitted",
+  "meaning": "đan",
+  "pattern": "AAA",
+  "example": "My grandmother knitted me a scarf.",
+  "example_meaning": "Bà đan cho tôi một chiếc khăn."
+ },
+ {
+  "id": 104,
+  "base": "know",
+  "past": "knew",
+  "pp": "known",
+  "meaning": "biết, quen biết",
+  "pattern": "ABC",
+  "example": "I have known him since 2010.",
+  "example_meaning": "Tôi quen anh ấy từ năm 2010."
+ },
+ {
+  "id": 105,
+  "base": "lay",
+  "past": "laid",
+  "pp": "laid",
+  "meaning": "đặt, để",
+  "pattern": "ABB",
+  "example": "She laid the baby in the crib.",
+  "example_meaning": "Cô ấy đặt em bé vào nôi."
+ },
+ {
+  "id": 106,
+  "base": "lead",
+  "past": "led",
+  "pp": "led",
+  "meaning": "dẫn dắt, lãnh đạo",
+  "pattern": "ABB",
+  "example": "She led the team to victory.",
+  "example_meaning": "Cô ấy dẫn dắt đội đến chiến thắng."
+ },
+ {
+  "id": 107,
+  "base": "lean",
+  "past": "leant/leaned",
+  "pp": "leant/leaned",
+  "meaning": "dựa, tựa",
+  "pattern": "ABB",
+  "example": "He leant against the wall.",
+  "example_meaning": "Anh ấy dựa vào tường."
+ },
+ {
+  "id": 108,
+  "base": "leap",
+  "past": "leapt/leaped",
+  "pp": "leapt/leaped",
+  "meaning": "nhảy, nhảy qua",
+  "pattern": "ABB",
+  "example": "The cat leapt onto the table.",
+  "example_meaning": "Con mèo nhảy lên bàn."
+ },
+ {
+  "id": 109,
+  "base": "learn",
+  "past": "learnt/learned",
+  "pp": "learnt/learned",
+  "meaning": "học, được biết",
+  "pattern": "ABB",
+  "example": "I learnt a lot from this course.",
+  "example_meaning": "Tôi học được nhiều điều từ khóa học này."
+ },
+ {
+  "id": 110,
+  "base": "leave",
+  "past": "left",
+  "pp": "left",
+  "meaning": "ra đi, để lại",
+  "pattern": "ABB",
+  "example": "They left the party early.",
+  "example_meaning": "Họ rời bữa tiệc sớm."
+ },
+ {
+  "id": 111,
+  "base": "lend",
+  "past": "lent",
+  "pp": "lent",
+  "meaning": "cho mượn",
+  "pattern": "ABB",
+  "example": "He lent me his bike.",
+  "example_meaning": "Anh ấy cho tôi mượn xe đạp."
+ },
+ {
+  "id": 112,
+  "base": "let",
+  "past": "let",
+  "pp": "let",
+  "meaning": "cho phép, để cho",
+  "pattern": "AAA",
+  "example": "She let me use her laptop.",
+  "example_meaning": "Cô ấy cho tôi dùng laptop của cô ấy."
+ },
+ {
+  "id": 113,
+  "base": "lie",
+  "past": "lay",
+  "pp": "lain",
+  "meaning": "nằm",
+  "pattern": "ABC",
+  "example": "He lay on the sofa all afternoon.",
+  "example_meaning": "Anh ấy nằm trên sofa cả buổi chiều."
+ },
+ {
+  "id": 114,
+  "base": "light",
+  "past": "lit/lighted",
+  "pp": "lit/lighted",
+  "meaning": "thắp sáng",
+  "pattern": "ABB",
+  "example": "She lit a candle.",
+  "example_meaning": "Cô ấy thắp một ngọn nến."
+ },
+ {
+  "id": 115,
+  "base": "lose",
+  "past": "lost",
+  "pp": "lost",
+  "meaning": "làm mất, mất",
+  "pattern": "ABB",
+  "example": "I lost my wallet on the bus.",
+  "example_meaning": "Tôi làm mất ví trên xe buýt."
+ },
+ {
+  "id": 116,
+  "base": "make",
+  "past": "made",
+  "pp": "made",
+  "meaning": "chế tạo, sản xuất",
+  "pattern": "ABB",
+  "example": "He made a wooden chair.",
+  "example_meaning": "Anh ấy làm một chiếc ghế gỗ."
+ },
+ {
+  "id": 117,
+  "base": "mean",
+  "past": "meant",
+  "pp": "meant",
+  "meaning": "có nghĩa là",
+  "pattern": "ABB",
+  "example": "That sign meant we had to stop.",
+  "example_meaning": "Biển báo đó có nghĩa là chúng tôi phải dừng lại."
+ },
+ {
+  "id": 118,
+  "base": "meet",
+  "past": "met",
+  "pp": "met",
+  "meaning": "gặp mặt",
+  "pattern": "ABB",
+  "example": "We met at a conference in Hanoi.",
+  "example_meaning": "Chúng tôi gặp nhau tại một hội nghị ở Hà Nội."
+ },
+ {
+  "id": 119,
+  "base": "miscast",
+  "past": "miscast",
+  "pp": "miscast",
+  "meaning": "chọn sai vai",
+  "pattern": "AAA"
+ },
+ {
+  "id": 120,
+  "base": "misdo",
+  "past": "misdid",
+  "pp": "misdone",
+  "meaning": "làm sai",
+  "pattern": "ABC"
+ },
+ {
+  "id": 121,
+  "base": "mishear",
+  "past": "misheard",
+  "pp": "misheard",
+  "meaning": "nghe nhầm",
+  "pattern": "ABB"
+ },
+ {
+  "id": 122,
+  "base": "mislay",
+  "past": "mislaid",
+  "pp": "mislaid",
+  "meaning": "để lạc mất",
+  "pattern": "ABB",
+  "example": "I have mislaid my glasses.",
+  "example_meaning": "Tôi để lạc mất kính rồi."
+ },
+ {
+  "id": 123,
+  "base": "mislead",
+  "past": "misled",
+  "pp": "misled",
+  "meaning": "làm lạc đường",
+  "pattern": "ABB",
+  "example": "The old map misled us.",
+  "example_meaning": "Tấm bản đồ cũ đã dẫn chúng tôi đi lạc."
+ },
+ {
+  "id": 124,
+  "base": "misread",
+  "past": "misread",
+  "pp": "misread",
+  "meaning": "đọc sai",
+  "pattern": "AAA",
+  "example": "I misread the instructions.",
+  "example_meaning": "Tôi đọc sai hướng dẫn."
+ },
+ {
+  "id": 125,
+  "base": "misspell",
+  "past": "misspelt",
+  "pp": "misspelt",
+  "meaning": "viết sai chính tả",
+  "pattern": "ABB",
+  "example": "He misspelt my name.",
+  "example_meaning": "Anh ấy viết sai tên tôi."
+ },
+ {
+  "id": 126,
+  "base": "misspend",
+  "past": "misspent",
+  "pp": "misspent",
+  "meaning": "tiêu phí",
+  "pattern": "ABB"
+ },
+ {
+  "id": 127,
+  "base": "mistake",
+  "past": "mistook",
+  "pp": "mistaken",
+  "meaning": "phạm lỗi, lầm lẫn",
+  "pattern": "ABC",
+  "example": "She mistook me for my sister.",
+  "example_meaning": "Cô ấy nhầm tôi với chị tôi."
+ },
+ {
+  "id": 128,
+  "base": "misunderstand",
+  "past": "misunderstood",
+  "pp": "misunderstood",
+  "meaning": "hiểu lầm",
+  "pattern": "ABB",
+  "example": "You have misunderstood me.",
+  "example_meaning": "Bạn đã hiểu lầm tôi."
+ },
+ {
+  "id": 129,
+  "base": "mow",
+  "past": "mowed",
+  "pp": "mown/mowed",
+  "meaning": "cắt cỏ",
+  "pattern": "ABC",
+  "example": "He mowed the lawn on Sunday.",
+  "example_meaning": "Anh ấy cắt cỏ vào Chủ nhật."
+ },
+ {
+  "id": 130,
+  "base": "offset",
+  "past": "offset",
+  "pp": "offset",
+  "meaning": "bù đắp",
+  "pattern": "AAA"
+ },
+ {
+  "id": 131,
+  "base": "outbid",
+  "past": "outbid",
+  "pp": "outbid",
+  "meaning": "trả hơn giá",
+  "pattern": "AAA",
+  "example": "She outbid everyone at the auction.",
+  "example_meaning": "Cô ấy trả giá cao hơn mọi người trong buổi đấu giá."
+ },
+ {
+  "id": 132,
+  "base": "outdo",
+  "past": "outdid",
+  "pp": "outdone",
+  "meaning": "làm giỏi hơn",
+  "pattern": "ABC",
+  "example": "She outdid herself at the concert.",
+  "example_meaning": "Cô ấy đã vượt qua chính mình trong buổi hòa nhạc."
+ },
+ {
+  "id": 133,
+  "base": "outfight",
+  "past": "outfought",
+  "pp": "outfought",
+  "meaning": "chiến đấu giỏi hơn",
+  "pattern": "ABB"
+ },
+ {
+  "id": 134,
+  "base": "outgrow",
+  "past": "outgrew",
+  "pp": "outgrown",
+  "meaning": "lớn nhanh hơn",
+  "pattern": "ABC",
+  "example": "He has outgrown his old shoes.",
+  "example_meaning": "Cậu bé đã lớn quá cỡ đôi giày cũ."
+ },
+ {
+  "id": 135,
+  "base": "output",
+  "past": "output",
+  "pp": "output",
+  "meaning": "cho ra (dữ kiện)",
+  "pattern": "AAA",
+  "example": "The factory output 500 units a day.",
+  "example_meaning": "Nhà máy sản xuất ra 500 sản phẩm mỗi ngày."
+ },
+ {
+  "id": 136,
+  "base": "outrun",
+  "past": "outran",
+  "pp": "outrun",
+  "meaning": "chạy nhanh hơn, vượt giá",
+  "pattern": "ABA",
+  "example": "He outran the other runners.",
+  "example_meaning": "Anh ấy chạy nhanh hơn các vận động viên khác."
+ },
+ {
+  "id": 137,
+  "base": "outsell",
+  "past": "outsold",
+  "pp": "outsold",
+  "meaning": "bán nhanh hơn",
+  "pattern": "ABB",
+  "example": "This phone outsold all its rivals.",
+  "example_meaning": "Chiếc điện thoại này bán chạy hơn mọi đối thủ."
+ },
+ {
+  "id": 138,
+  "base": "outshine",
+  "past": "outshone",
+  "pp": "outshone",
+  "meaning": "sáng hơn, vượt trội",
+  "pattern": "ABB"
+ },
+ {
+  "id": 139,
+  "base": "outshoot",
+  "past": "outshot",
+  "pp": "outshot",
+  "meaning": "bắn giỏi hơn",
+  "pattern": "ABB"
+ },
+ {
+  "id": 140,
+  "base": "overbid",
+  "past": "overbid",
+  "pp": "overbid",
+  "meaning": "trả giá quá cao",
+  "pattern": "AAA"
+ },
+ {
+  "id": 141,
+  "base": "overbuild",
+  "past": "overbuilt",
+  "pp": "overbuilt",
+  "meaning": "xây quá mức",
+  "pattern": "ABB"
+ },
+ {
+  "id": 142,
+  "base": "overcome",
+  "past": "overcame",
+  "pp": "overcome",
+  "meaning": "khắc phục",
+  "pattern": "ABA",
+  "example": "She overcame many difficulties.",
+  "example_meaning": "Cô ấy đã vượt qua nhiều khó khăn."
+ },
+ {
+  "id": 143,
+  "base": "overdo",
+  "past": "overdid",
+  "pp": "overdone",
+  "meaning": "làm quá",
+  "pattern": "ABC"
+ },
+ {
+  "id": 144,
+  "base": "overeat",
+  "past": "overate",
+  "pp": "overeaten",
+  "meaning": "ăn quá nhiều",
+  "pattern": "ABC",
+  "example": "I overate at the party.",
+  "example_meaning": "Tôi đã ăn quá nhiều ở bữa tiệc."
+ },
+ {
+  "id": 145,
+  "base": "overfeed",
+  "past": "overfed",
+  "pp": "overfed",
+  "meaning": "cho ăn quá nhiều",
+  "pattern": "ABB"
+ },
+ {
+  "id": 146,
+  "base": "overfly",
+  "past": "overflew",
+  "pp": "overflown",
+  "meaning": "bay qua",
+  "pattern": "ABC",
+  "example": "The plane overflew the mountains.",
+  "example_meaning": "Chiếc máy bay bay qua những ngọn núi."
+ },
+ {
+  "id": 147,
+  "base": "overhang",
+  "past": "overhung",
+  "pp": "overhung",
+  "meaning": "nhô lên trên, treo lơ lửng",
+  "pattern": "ABB",
+  "example": "The branches overhung the road.",
+  "example_meaning": "Những cành cây nhô ra phía trên con đường."
+ },
+ {
+  "id": 148,
+  "base": "overhear",
+  "past": "overheard",
+  "pp": "overheard",
+  "meaning": "nghe trộm",
+  "pattern": "ABB",
+  "example": "I overheard their conversation.",
+  "example_meaning": "Tôi nghe lỏm được cuộc trò chuyện của họ."
+ },
+ {
+  "id": 149,
+  "base": "overlay",
+  "past": "overlaid",
+  "pp": "overlaid",
+  "meaning": "phủ lên",
+  "pattern": "ABB",
+  "example": "The wall was overlaid with gold.",
+  "example_meaning": "Bức tường được phủ một lớp vàng."
+ },
+ {
+  "id": 150,
+  "base": "overpay",
+  "past": "overpaid",
+  "pp": "overpaid",
+  "meaning": "trả quá tiền",
+  "pattern": "ABB",
+  "example": "I think we overpaid for this house.",
+  "example_meaning": "Tôi nghĩ chúng ta đã trả quá tiền cho căn nhà này."
+ },
+ {
+  "id": 151,
+  "base": "override",
+  "past": "overrode",
+  "pp": "overridden",
+  "meaning": "lạm quyền",
+  "pattern": "ABC",
+  "example": "The manager overrode my decision.",
+  "example_meaning": "Quản lý đã bác bỏ quyết định của tôi."
+ },
+ {
+  "id": 152,
+  "base": "overrun",
+  "past": "overran",
+  "pp": "overrun",
+  "meaning": "tràn ngập",
+  "pattern": "ABA",
+  "example": "Weeds have overrun the garden.",
+  "example_meaning": "Cỏ dại đã tràn ngập khu vườn."
+ },
+ {
+  "id": 153,
+  "base": "oversee",
+  "past": "oversaw",
+  "pp": "overseen",
+  "meaning": "trông nom",
+  "pattern": "ABC",
+  "example": "She oversaw the whole project.",
+  "example_meaning": "Cô ấy giám sát toàn bộ dự án."
+ },
+ {
+  "id": 154,
+  "base": "oversell",
+  "past": "oversold",
+  "pp": "oversold",
+  "meaning": "bán quá mức",
+  "pattern": "ABB",
+  "example": "The airline oversold the flight.",
+  "example_meaning": "Hãng hàng không đã bán vé vượt quá số ghế của chuyến bay."
+ },
+ {
+  "id": 155,
+  "base": "overshoot",
+  "past": "overshot",
+  "pp": "overshot",
+  "meaning": "đi quá đích",
+  "pattern": "ABB",
+  "example": "The car overshot the junction.",
+  "example_meaning": "Chiếc xe chạy quá ngã tư."
+ },
+ {
+  "id": 156,
+  "base": "oversleep",
+  "past": "overslept",
+  "pp": "overslept",
+  "meaning": "ngủ quên",
+  "pattern": "ABB",
+  "example": "I overslept and missed the bus.",
+  "example_meaning": "Tôi ngủ quên và lỡ chuyến xe buýt."
+ },
+ {
+  "id": 157,
+  "base": "overspend",
+  "past": "overspent",
+  "pp": "overspent",
+  "meaning": "tiêu quá mức",
+  "pattern": "ABB"
+ },
+ {
+  "id": 158,
+  "base": "overtake",
+  "past": "overtook",
+  "pp": "overtaken",
+  "meaning": "đuổi bắt kịp",
+  "pattern": "ABC",
+  "example": "The truck overtook us on the highway.",
+  "example_meaning": "Chiếc xe tải vượt qua chúng tôi trên đường cao tốc."
+ },
+ {
+  "id": 159,
+  "base": "overthrow",
+  "past": "overthrew",
+  "pp": "overthrown",
+  "meaning": "lật đổ",
+  "pattern": "ABC",
+  "example": "The army overthrew the government.",
+  "example_meaning": "Quân đội đã lật đổ chính phủ."
+ },
+ {
+  "id": 160,
+  "base": "partake",
+  "past": "partook",
+  "pp": "partaken",
+  "meaning": "tham gia, dùng chung",
+  "pattern": "ABC"
+ },
+ {
+  "id": 161,
+  "base": "pay",
+  "past": "paid",
+  "pp": "paid",
+  "meaning": "trả (tiền)",
+  "pattern": "ABB",
+  "example": "I paid the bill by card.",
+  "example_meaning": "Tôi trả hóa đơn bằng thẻ."
+ },
+ {
+  "id": 162,
+  "base": "plead",
+  "past": "pleaded/pled",
+  "pp": "pleaded/pled",
+  "meaning": "biện hộ, nài xin",
+  "pattern": "ABB"
+ },
+ {
+  "id": 163,
+  "base": "precast",
+  "past": "precast",
+  "pp": "precast",
+  "meaning": "đúc sẵn",
+  "pattern": "AAA"
+ },
+ {
+  "id": 164,
+  "base": "preset",
+  "past": "preset",
+  "pp": "preset",
+  "meaning": "cài đặt trước",
+  "pattern": "AAA"
+ },
+ {
+  "id": 165,
+  "base": "proofread",
+  "past": "proofread",
+  "pp": "proofread",
+  "meaning": "đọc soát lỗi",
+  "pattern": "AAA"
+ },
+ {
+  "id": 166,
+  "base": "prove",
+  "past": "proved",
+  "pp": "proven/proved",
+  "meaning": "chứng minh",
+  "pattern": "ABC",
+  "example": "The results proved her theory.",
+  "example_meaning": "Kết quả đã chứng minh lý thuyết của cô ấy."
+ },
+ {
+  "id": 167,
+  "base": "put",
+  "past": "put",
+  "pp": "put",
+  "meaning": "đặt, để",
+  "pattern": "AAA",
+  "example": "She put the keys on the table.",
+  "example_meaning": "Cô ấy đặt chìa khóa lên bàn."
+ },
+ {
+  "id": 168,
+  "base": "quit",
+  "past": "quit/quitted",
+  "pp": "quit/quitted",
+  "meaning": "bỏ",
+  "pattern": "AAA",
+  "example": "He quit his job last month.",
+  "example_meaning": "Anh ấy nghỉ việc tháng trước."
+ },
+ {
+  "id": 169,
+  "base": "read",
+  "past": "read",
+  "pp": "read",
+  "meaning": "đọc",
+  "pattern": "AAA",
+  "example": "I read this book last summer.",
+  "example_meaning": "Tôi đã đọc cuốn sách này hè năm ngoái."
+ },
+ {
+  "id": 170,
+  "base": "rebind",
+  "past": "rebound",
+  "pp": "rebound",
+  "meaning": "đóng lại, buộc lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 171,
+  "base": "rebroadcast",
+  "past": "rebroadcast",
+  "pp": "rebroadcast",
+  "meaning": "phát sóng lại",
+  "pattern": "AAA"
+ },
+ {
+  "id": 172,
+  "base": "rebuild",
+  "past": "rebuilt",
+  "pp": "rebuilt",
+  "meaning": "xây dựng lại",
+  "pattern": "ABB",
+  "example": "They rebuilt the house after the fire.",
+  "example_meaning": "Họ xây lại ngôi nhà sau vụ cháy."
+ },
+ {
+  "id": 173,
+  "base": "recast",
+  "past": "recast",
+  "pp": "recast",
+  "meaning": "đúc lại, đổi vai",
+  "pattern": "AAA"
+ },
+ {
+  "id": 174,
+  "base": "recut",
+  "past": "recut",
+  "pp": "recut",
+  "meaning": "cắt lại",
+  "pattern": "AAA"
+ },
+ {
+  "id": 175,
+  "base": "redo",
+  "past": "redid",
+  "pp": "redone",
+  "meaning": "làm lại",
+  "pattern": "ABC",
+  "example": "I had to redo the whole report.",
+  "example_meaning": "Tôi phải làm lại toàn bộ báo cáo."
+ },
+ {
+  "id": 176,
+  "base": "redraw",
+  "past": "redrew",
+  "pp": "redrawn",
+  "meaning": "vẽ lại",
+  "pattern": "ABC"
+ },
+ {
+  "id": 177,
+  "base": "refit",
+  "past": "refit/refitted",
+  "pp": "refit/refitted",
+  "meaning": "lắp lại",
+  "pattern": "AAA"
+ },
+ {
+  "id": 178,
+  "base": "regrow",
+  "past": "regrew",
+  "pp": "regrown",
+  "meaning": "mọc lại",
+  "pattern": "ABC"
+ },
+ {
+  "id": 179,
+  "base": "rehang",
+  "past": "rehung",
+  "pp": "rehung",
+  "meaning": "treo lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 180,
+  "base": "rehear",
+  "past": "reheard",
+  "pp": "reheard",
+  "meaning": "nghe lại (xét xử lại)",
+  "pattern": "ABB"
+ },
+ {
+  "id": 181,
+  "base": "relearn",
+  "past": "relearned/relearnt",
+  "pp": "relearned/relearnt",
+  "meaning": "học lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 182,
+  "base": "relight",
+  "past": "relit/relighted",
+  "pp": "relit/relighted",
+  "meaning": "thắp lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 183,
+  "base": "remake",
+  "past": "remade",
+  "pp": "remade",
+  "meaning": "làm lại, chế tạo lại",
+  "pattern": "ABB",
+  "example": "They remade the film in 2020.",
+  "example_meaning": "Họ làm lại bộ phim vào năm 2020."
+ },
+ {
+  "id": 184,
+  "base": "rend",
+  "past": "rent",
+  "pp": "rent",
+  "meaning": "toạc ra, xé",
+  "pattern": "ABB",
+  "example": "The cloth was rent in two.",
+  "example_meaning": "Tấm vải bị xé làm đôi."
+ },
+ {
+  "id": 185,
+  "base": "repay",
+  "past": "repaid",
+  "pp": "repaid",
+  "meaning": "hoàn tiền lại",
+  "pattern": "ABB",
+  "example": "He repaid the loan in two years.",
+  "example_meaning": "Anh ấy trả hết khoản vay trong hai năm."
+ },
+ {
+  "id": 186,
+  "base": "reread",
+  "past": "reread",
+  "pp": "reread",
+  "meaning": "đọc lại",
+  "pattern": "AAA"
+ },
+ {
+  "id": 187,
+  "base": "rerun",
+  "past": "reran",
+  "pp": "rerun",
+  "meaning": "chiếu lại, chạy lại",
+  "pattern": "ABA"
+ },
+ {
+  "id": 188,
+  "base": "resell",
+  "past": "resold",
+  "pp": "resold",
+  "meaning": "bán lại",
+  "pattern": "ABB",
+  "example": "She resold the tickets online.",
+  "example_meaning": "Cô ấy bán lại vé trên mạng."
+ },
+ {
+  "id": 189,
+  "base": "resend",
+  "past": "resent",
+  "pp": "resent",
+  "meaning": "gửi lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 190,
+  "base": "reset",
+  "past": "reset",
+  "pp": "reset",
+  "meaning": "đặt lại",
+  "pattern": "AAA"
+ },
+ {
+  "id": 191,
+  "base": "resew",
+  "past": "resewed",
+  "pp": "resewn/resewed",
+  "meaning": "may lại",
+  "pattern": "ABC"
+ },
+ {
+  "id": 192,
+  "base": "retake",
+  "past": "retook",
+  "pp": "retaken",
+  "meaning": "chiếm lại, tái chiếm",
+  "pattern": "ABC",
+  "example": "The army retook the city.",
+  "example_meaning": "Quân đội đã chiếm lại thành phố."
+ },
+ {
+  "id": 193,
+  "base": "reteach",
+  "past": "retaught",
+  "pp": "retaught",
+  "meaning": "dạy lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 194,
+  "base": "retell",
+  "past": "retold",
+  "pp": "retold",
+  "meaning": "kể lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 195,
+  "base": "rethink",
+  "past": "rethought",
+  "pp": "rethought",
+  "meaning": "nghĩ lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 196,
+  "base": "reweave",
+  "past": "rewove",
+  "pp": "rewoven",
+  "meaning": "dệt lại",
+  "pattern": "ABC"
+ },
+ {
+  "id": 197,
+  "base": "rewin",
+  "past": "rewon",
+  "pp": "rewon",
+  "meaning": "thắng lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 198,
+  "base": "rewind",
+  "past": "rewound",
+  "pp": "rewound",
+  "meaning": "tua lại",
+  "pattern": "ABB"
+ },
+ {
+  "id": 199,
+  "base": "rewrite",
+  "past": "rewrote",
+  "pp": "rewritten",
+  "meaning": "viết lại",
+  "pattern": "ABC",
+  "example": "He rewrote the essay twice.",
+  "example_meaning": "Anh ấy viết lại bài luận hai lần."
+ },
+ {
+  "id": 200,
+  "base": "rid",
+  "past": "rid",
+  "pp": "rid",
+  "meaning": "giải thoát",
+  "pattern": "AAA",
+  "example": "We have rid the house of mice.",
+  "example_meaning": "Chúng tôi đã diệt sạch chuột trong nhà."
+ },
+ {
+  "id": 201,
+  "base": "ride",
+  "past": "rode",
+  "pp": "ridden",
+  "meaning": "cưỡi (ngựa, xe)",
+  "pattern": "ABC",
+  "example": "I rode a horse for the first time.",
+  "example_meaning": "Lần đầu tiên tôi cưỡi ngựa."
+ },
+ {
+  "id": 202,
+  "base": "ring",
+  "past": "rang",
+  "pp": "rung",
+  "meaning": "rung chuông",
+  "pattern": "ABC",
+  "example": "The bell rang at noon.",
+  "example_meaning": "Chuông reo vào buổi trưa."
+ },
+ {
+  "id": 203,
+  "base": "rise",
+  "past": "rose",
+  "pp": "risen",
+  "meaning": "đứng dậy, mọc",
+  "pattern": "ABC",
+  "example": "The sun rose at six.",
+  "example_meaning": "Mặt trời mọc lúc 6 giờ."
+ },
+ {
+  "id": 204,
+  "base": "run",
+  "past": "ran",
+  "pp": "run",
+  "meaning": "chạy",
+  "pattern": "ABA",
+  "example": "She ran five kilometers this morning.",
+  "example_meaning": "Sáng nay cô ấy chạy năm cây số."
+ },
+ {
+  "id": 205,
+  "base": "saw",
+  "past": "sawed",
+  "pp": "sawn",
+  "meaning": "cưa",
+  "pattern": "ABC",
+  "example": "He sawed the branch off.",
+  "example_meaning": "Anh ấy cưa cành cây ra."
+ },
+ {
+  "id": 206,
+  "base": "say",
+  "past": "said",
+  "pp": "said",
+  "meaning": "nói",
+  "pattern": "ABB",
+  "example": "She said she was tired.",
+  "example_meaning": "Cô ấy nói rằng cô ấy mệt."
+ },
+ {
+  "id": 207,
+  "base": "see",
+  "past": "saw",
+  "pp": "seen",
+  "meaning": "nhìn thấy",
+  "pattern": "ABC",
+  "example": "I saw him at the station.",
+  "example_meaning": "Tôi thấy anh ấy ở nhà ga."
+ },
+ {
+  "id": 208,
+  "base": "seek",
+  "past": "sought",
+  "pp": "sought",
+  "meaning": "tìm kiếm",
+  "pattern": "ABB",
+  "example": "They sought help from the police.",
+  "example_meaning": "Họ tìm sự giúp đỡ từ cảnh sát."
+ },
+ {
+  "id": 209,
+  "base": "sell",
+  "past": "sold",
+  "pp": "sold",
+  "meaning": "bán",
+  "pattern": "ABB",
+  "example": "He sold his car last week.",
+  "example_meaning": "Tuần trước anh ấy bán xe."
+ },
+ {
+  "id": 210,
+  "base": "send",
+  "past": "sent",
+  "pp": "sent",
+  "meaning": "gửi",
+  "pattern": "ABB",
+  "example": "I sent her an email yesterday.",
+  "example_meaning": "Hôm qua tôi gửi email cho cô ấy."
+ },
+ {
+  "id": 211,
+  "base": "set",
+  "past": "set",
+  "pp": "set",
+  "meaning": "đặt, thiết lập",
+  "pattern": "AAA",
+  "example": "He set an alarm for six.",
+  "example_meaning": "Anh ấy đặt báo thức lúc 6 giờ."
+ },
+ {
+  "id": 212,
+  "base": "sew",
+  "past": "sewed",
+  "pp": "sewn/sewed",
+  "meaning": "may vá",
+  "pattern": "ABC",
+  "example": "She sewed a button on my shirt.",
+  "example_meaning": "Cô ấy khâu một chiếc cúc lên áo tôi."
+ },
+ {
+  "id": 213,
+  "base": "shake",
+  "past": "shook",
+  "pp": "shaken",
+  "meaning": "lay, lắc",
+  "pattern": "ABC",
+  "example": "He shook his head.",
+  "example_meaning": "Anh ấy lắc đầu."
+ },
+ {
+  "id": 214,
+  "base": "shear",
+  "past": "sheared",
+  "pp": "shorn",
+  "meaning": "xén lông (cừu)",
+  "pattern": "ABC",
+  "example": "The farmer sheared the sheep.",
+  "example_meaning": "Người nông dân xén lông cừu."
+ },
+ {
+  "id": 215,
+  "base": "shed",
+  "past": "shed",
+  "pp": "shed",
+  "meaning": "rơi, rụng",
+  "pattern": "AAA",
+  "example": "The tree shed its leaves in autumn.",
+  "example_meaning": "Cây rụng lá vào mùa thu."
+ },
+ {
+  "id": 216,
+  "base": "shine",
+  "past": "shone",
+  "pp": "shone",
+  "meaning": "chiếu sáng",
+  "pattern": "ABB",
+  "example": "The sun shone all day.",
+  "example_meaning": "Mặt trời chiếu sáng suốt ngày."
+ },
+ {
+  "id": 217,
+  "base": "shoot",
+  "past": "shot",
+  "pp": "shot",
+  "meaning": "bắn",
+  "pattern": "ABB",
+  "example": "The hunter shot a deer.",
+  "example_meaning": "Người thợ săn bắn một con nai."
+ },
+ {
+  "id": 218,
+  "base": "show",
+  "past": "showed",
+  "pp": "shown/showed",
+  "meaning": "cho xem",
+  "pattern": "ABC",
+  "example": "She showed me her photos.",
+  "example_meaning": "Cô ấy cho tôi xem ảnh của cô ấy."
+ },
+ {
+  "id": 219,
+  "base": "shrink",
+  "past": "shrank",
+  "pp": "shrunk",
+  "meaning": "co rút",
+  "pattern": "ABC",
+  "example": "My sweater shrank in the wash.",
+  "example_meaning": "Áo len của tôi bị co lại sau khi giặt."
+ },
+ {
+  "id": 220,
+  "base": "shut",
+  "past": "shut",
+  "pp": "shut",
+  "meaning": "đóng lại",
+  "pattern": "AAA",
+  "example": "He shut the door quietly.",
+  "example_meaning": "Anh ấy đóng cửa nhẹ nhàng."
+ },
+ {
+  "id": 221,
+  "base": "sing",
+  "past": "sang",
+  "pp": "sung",
+  "meaning": "ca hát",
+  "pattern": "ABC",
+  "example": "She sang a song at the party.",
+  "example_meaning": "Cô ấy hát một bài trong bữa tiệc."
+ },
+ {
+  "id": 222,
+  "base": "sink",
+  "past": "sank",
+  "pp": "sunk",
+  "meaning": "chìm, lặn",
+  "pattern": "ABC",
+  "example": "The boat sank in the storm.",
+  "example_meaning": "Con thuyền chìm trong cơn bão."
+ },
+ {
+  "id": 223,
+  "base": "sit",
+  "past": "sat",
+  "pp": "sat",
+  "meaning": "ngồi",
+  "pattern": "ABB",
+  "example": "We sat by the window.",
+  "example_meaning": "Chúng tôi ngồi cạnh cửa sổ."
+ },
+ {
+  "id": 224,
+  "base": "slay",
+  "past": "slew",
+  "pp": "slain",
+  "meaning": "sát hại, giết hại",
+  "pattern": "ABC",
+  "example": "The knight slew the dragon.",
+  "example_meaning": "Hiệp sĩ đã giết con rồng."
+ },
+ {
+  "id": 225,
+  "base": "sleep",
+  "past": "slept",
+  "pp": "slept",
+  "meaning": "ngủ",
+  "pattern": "ABB",
+  "example": "I slept for eight hours.",
+  "example_meaning": "Tôi ngủ tám tiếng."
+ },
+ {
+  "id": 226,
+  "base": "slide",
+  "past": "slid",
+  "pp": "slid",
+  "meaning": "trượt, lướt",
+  "pattern": "ABB",
+  "example": "He slid on the wet floor.",
+  "example_meaning": "Anh ấy trượt trên sàn ướt."
+ },
+ {
+  "id": 227,
+  "base": "sling",
+  "past": "slung",
+  "pp": "slung",
+  "meaning": "ném mạnh",
+  "pattern": "ABB",
+  "example": "She slung her bag over her shoulder.",
+  "example_meaning": "Cô ấy quăng chiếc túi lên vai."
+ },
+ {
+  "id": 228,
+  "base": "slink",
+  "past": "slunk",
+  "pp": "slunk",
+  "meaning": "lẻn đi",
+  "pattern": "ABB",
+  "example": "The thief slunk away in the dark.",
+  "example_meaning": "Tên trộm lẻn đi trong bóng tối."
+ },
+ {
+  "id": 229,
+  "base": "slit",
+  "past": "slit",
+  "pp": "slit",
+  "meaning": "rạch",
+  "pattern": "AAA"
+ },
+ {
+  "id": 230,
+  "base": "smell",
+  "past": "smelt/smelled",
+  "pp": "smelt/smelled",
+  "meaning": "ngửi",
+  "pattern": "ABB",
+  "example": "I smelt something burning.",
+  "example_meaning": "Tôi ngửi thấy mùi gì đó cháy."
+ },
+ {
+  "id": 231,
+  "base": "smite",
+  "past": "smote",
+  "pp": "smitten",
+  "meaning": "đập mạnh",
+  "pattern": "ABC",
+  "example": "The warrior smote the shield with his axe.",
+  "example_meaning": "Chiến binh đập mạnh vào tấm khiên bằng chiếc rìu."
+ },
+ {
+  "id": 232,
+  "base": "sow",
+  "past": "sowed",
+  "pp": "sown/sowed",
+  "meaning": "gieo, rải",
+  "pattern": "ABC",
+  "example": "Farmers sowed the seeds in spring.",
+  "example_meaning": "Nông dân gieo hạt vào mùa xuân."
+ },
+ {
+  "id": 233,
+  "base": "speak",
+  "past": "spoke",
+  "pp": "spoken",
+  "meaning": "nói, phát biểu",
+  "pattern": "ABC",
+  "example": "She spoke at the conference.",
+  "example_meaning": "Cô ấy phát biểu tại hội nghị."
+ },
+ {
+  "id": 234,
+  "base": "speed",
+  "past": "sped/speeded",
+  "pp": "sped/speeded",
+  "meaning": "chạy vụt",
+  "pattern": "ABB",
+  "example": "The car sped down the highway.",
+  "example_meaning": "Chiếc xe phóng vụt trên đường cao tốc."
+ },
+ {
+  "id": 235,
+  "base": "spell",
+  "past": "spelt/spelled",
+  "pp": "spelt/spelled",
+  "meaning": "đánh vần",
+  "pattern": "ABB",
+  "example": "He spelt his name for me.",
+  "example_meaning": "Anh ấy đánh vần tên mình cho tôi nghe."
+ },
+ {
+  "id": 236,
+  "base": "spend",
+  "past": "spent",
+  "pp": "spent",
+  "meaning": "tiêu xài, dành thời gian",
+  "pattern": "ABB",
+  "example": "I spent two hours on this task.",
+  "example_meaning": "Tôi dành hai giờ cho công việc này."
+ },
+ {
+  "id": 237,
+  "base": "spill",
+  "past": "spilt/spilled",
+  "pp": "spilt/spilled",
+  "meaning": "tràn, đổ ra",
+  "pattern": "ABB",
+  "example": "She spilt coffee on her desk.",
+  "example_meaning": "Cô ấy làm đổ cà phê lên bàn."
+ },
+ {
+  "id": 238,
+  "base": "spin",
+  "past": "spun/span",
+  "pp": "spun",
+  "meaning": "quay sợi",
+  "pattern": "ABB",
+  "example": "She spun the wool into thread.",
+  "example_meaning": "Cô ấy se len thành sợi."
+ },
+ {
+  "id": 239,
+  "base": "spit",
+  "past": "spat",
+  "pp": "spat",
+  "meaning": "khạc nhổ",
+  "pattern": "ABB",
+  "example": "He spat on the ground.",
+  "example_meaning": "Anh ta nhổ xuống đất."
+ },
+ {
+  "id": 240,
+  "base": "split",
+  "past": "split",
+  "pp": "split",
+  "meaning": "chẻ, nứt",
+  "pattern": "AAA",
+  "example": "The wood split in two.",
+  "example_meaning": "Khúc gỗ nứt làm đôi."
+ },
+ {
+  "id": 241,
+  "base": "spoil",
+  "past": "spoilt/spoiled",
+  "pp": "spoilt/spoiled",
+  "meaning": "làm hỏng",
+  "pattern": "ABB",
+  "example": "The rain spoilt our picnic.",
+  "example_meaning": "Cơn mưa đã phá hỏng buổi dã ngoại của chúng tôi."
+ },
+ {
+  "id": 242,
+  "base": "spoon-feed",
+  "past": "spoon-fed",
+  "pp": "spoon-fed",
+  "meaning": "đút cho ăn",
+  "pattern": "ABB"
+ },
+ {
+  "id": 243,
+  "base": "spread",
+  "past": "spread",
+  "pp": "spread",
+  "meaning": "lan truyền",
+  "pattern": "AAA",
+  "example": "The news spread quickly.",
+  "example_meaning": "Tin tức lan truyền nhanh chóng."
+ },
+ {
+  "id": 244,
+  "base": "spring",
+  "past": "sprang",
+  "pp": "sprung",
+  "meaning": "nhảy",
+  "pattern": "ABC",
+  "example": "The cat sprang off the sofa.",
+  "example_meaning": "Con mèo nhảy phóc xuống khỏi ghế sofa."
+ },
+ {
+  "id": 245,
+  "base": "stand",
+  "past": "stood",
+  "pp": "stood",
+  "meaning": "đứng",
+  "pattern": "ABB",
+  "example": "He stood in line for an hour.",
+  "example_meaning": "Anh ấy đứng xếp hàng một tiếng."
+ },
+ {
+  "id": 246,
+  "base": "steal",
+  "past": "stole",
+  "pp": "stolen",
+  "meaning": "đánh cắp",
+  "pattern": "ABC",
+  "example": "Someone has stolen my bike.",
+  "example_meaning": "Ai đó đã lấy cắp xe đạp của tôi."
+ },
+ {
+  "id": 247,
+  "base": "stick",
+  "past": "stuck",
+  "pp": "stuck",
+  "meaning": "ghim vào, đính",
+  "pattern": "ABB",
+  "example": "She stuck a stamp on the envelope.",
+  "example_meaning": "Cô ấy dán tem lên phong bì."
+ },
+ {
+  "id": 248,
+  "base": "sting",
+  "past": "stung",
+  "pp": "stung",
+  "meaning": "châm, chích, đốt",
+  "pattern": "ABB",
+  "example": "A bee stung him on the arm.",
+  "example_meaning": "Một con ong đã chích vào tay anh ấy."
+ },
+ {
+  "id": 249,
+  "base": "stink",
+  "past": "stank/stunk",
+  "pp": "stunk",
+  "meaning": "bốc mùi hôi",
+  "pattern": "ABC",
+  "example": "The garbage stank in the heat.",
+  "example_meaning": "Thùng rác bốc mùi hôi dưới trời nóng."
+ },
+ {
+  "id": 250,
+  "base": "strew",
+  "past": "strewed",
+  "pp": "strewn/strewed",
+  "meaning": "rải, rắc",
+  "pattern": "ABC"
+ },
+ {
+  "id": 251,
+  "base": "stride",
+  "past": "strode",
+  "pp": "stridden",
+  "meaning": "bước sải",
+  "pattern": "ABC",
+  "example": "He strode into the room.",
+  "example_meaning": "Anh ấy sải bước vào phòng."
+ },
+ {
+  "id": 252,
+  "base": "strike",
+  "past": "struck",
+  "pp": "struck",
+  "meaning": "đánh đập",
+  "pattern": "ABB",
+  "example": "The ball struck him on the head.",
+  "example_meaning": "Quả bóng đập trúng đầu anh ấy."
+ },
+ {
+  "id": 253,
+  "base": "string",
+  "past": "strung",
+  "pp": "strung",
+  "meaning": "gắn dây vào",
+  "pattern": "ABB",
+  "example": "He strung the guitar with new strings.",
+  "example_meaning": "Anh ấy lắp dây mới cho cây đàn guitar."
+ },
+ {
+  "id": 254,
+  "base": "strive",
+  "past": "strove",
+  "pp": "striven",
+  "meaning": "cố sức",
+  "pattern": "ABC",
+  "example": "She strove to improve her English.",
+  "example_meaning": "Cô ấy nỗ lực cải thiện tiếng Anh."
+ },
+ {
+  "id": 255,
+  "base": "sublet",
+  "past": "sublet",
+  "pp": "sublet",
+  "meaning": "cho thuê lại",
+  "pattern": "AAA"
+ },
+ {
+  "id": 256,
+  "base": "sunburn",
+  "past": "sunburned/sunburnt",
+  "pp": "sunburned/sunburnt",
+  "meaning": "cháy nắng",
+  "pattern": "ABB"
+ },
+ {
+  "id": 257,
+  "base": "swear",
+  "past": "swore",
+  "pp": "sworn",
+  "meaning": "tuyên thệ, thề",
+  "pattern": "ABC",
+  "example": "He swore to tell the truth.",
+  "example_meaning": "Anh ấy thề sẽ nói sự thật."
+ },
+ {
+  "id": 258,
+  "base": "sweep",
+  "past": "swept",
+  "pp": "swept",
+  "meaning": "quét",
+  "pattern": "ABB",
+  "example": "She swept the floor this morning.",
+  "example_meaning": "Sáng nay cô ấy quét nhà."
+ },
+ {
+  "id": 259,
+  "base": "swell",
+  "past": "swelled",
+  "pp": "swollen/swelled",
+  "meaning": "phồng, sưng",
+  "pattern": "ABC",
+  "example": "His ankle swelled after the fall.",
+  "example_meaning": "Mắt cá chân anh ấy sưng lên sau cú ngã."
+ },
+ {
+  "id": 260,
+  "base": "swim",
+  "past": "swam",
+  "pp": "swum",
+  "meaning": "bơi lội",
+  "pattern": "ABC",
+  "example": "We swam in the lake.",
+  "example_meaning": "Chúng tôi bơi trong hồ."
+ },
+ {
+  "id": 261,
+  "base": "swing",
+  "past": "swung",
+  "pp": "swung",
+  "meaning": "đong đưa",
+  "pattern": "ABB",
+  "example": "The children swung on the rope.",
+  "example_meaning": "Lũ trẻ đu đưa trên sợi dây."
+ },
+ {
+  "id": 262,
+  "base": "take",
+  "past": "took",
+  "pp": "taken",
+  "meaning": "cầm, lấy",
+  "pattern": "ABC",
+  "example": "She took a photo of the sunset.",
+  "example_meaning": "Cô ấy chụp ảnh hoàng hôn."
+ },
+ {
+  "id": 263,
+  "base": "teach",
+  "past": "taught",
+  "pp": "taught",
+  "meaning": "dạy, giảng dạy",
+  "pattern": "ABB",
+  "example": "He taught English for ten years.",
+  "example_meaning": "Ông ấy dạy tiếng Anh mười năm."
+ },
+ {
+  "id": 264,
+  "base": "tear",
+  "past": "tore",
+  "pp": "torn",
+  "meaning": "xé, rách",
+  "pattern": "ABC",
+  "example": "I tore my jeans on a nail.",
+  "example_meaning": "Tôi làm rách quần jean vì cái đinh."
+ },
+ {
+  "id": 265,
+  "base": "telecast",
+  "past": "telecast",
+  "pp": "telecast",
+  "meaning": "truyền hình",
+  "pattern": "AAA"
+ },
+ {
+  "id": 266,
+  "base": "tell",
+  "past": "told",
+  "pp": "told",
+  "meaning": "kể, bảo",
+  "pattern": "ABB",
+  "example": "She told me a funny story.",
+  "example_meaning": "Cô ấy kể cho tôi một câu chuyện vui."
+ },
+ {
+  "id": 267,
+  "base": "test-drive",
+  "past": "test-drove",
+  "pp": "test-driven",
+  "meaning": "lái thử",
+  "pattern": "ABC"
+ },
+ {
+  "id": 268,
+  "base": "think",
+  "past": "thought",
+  "pp": "thought",
+  "meaning": "suy nghĩ",
+  "pattern": "ABB",
+  "example": "I thought you were at home.",
+  "example_meaning": "Tôi tưởng bạn ở nhà."
+ },
+ {
+  "id": 269,
+  "base": "throw",
+  "past": "threw",
+  "pp": "thrown",
+  "meaning": "ném, liệng",
+  "pattern": "ABC",
+  "example": "He threw the ball over the fence.",
+  "example_meaning": "Anh ấy ném quả bóng qua hàng rào."
+ },
+ {
+  "id": 270,
+  "base": "thrust",
+  "past": "thrust",
+  "pp": "thrust",
+  "meaning": "thọc, nhấn",
+  "pattern": "AAA",
+  "example": "She thrust the letter into my hand.",
+  "example_meaning": "Cô ấy nhét bức thư vào tay tôi."
+ },
+ {
+  "id": 271,
+  "base": "tread",
+  "past": "trod",
+  "pp": "trodden/trod",
+  "meaning": "giẫm, đạp",
+  "pattern": "ABC",
+  "example": "He trod on my foot.",
+  "example_meaning": "Anh ấy giẫm lên chân tôi."
+ },
+ {
+  "id": 272,
+  "base": "typecast",
+  "past": "typecast",
+  "pp": "typecast",
+  "meaning": "gán vai cố định",
+  "pattern": "AAA"
+ },
+ {
+  "id": 273,
+  "base": "typeset",
+  "past": "typeset",
+  "pp": "typeset",
+  "meaning": "sắp chữ",
+  "pattern": "AAA"
+ },
+ {
+  "id": 274,
+  "base": "typewrite",
+  "past": "typewrote",
+  "pp": "typewritten",
+  "meaning": "đánh máy",
+  "pattern": "ABC"
+ },
+ {
+  "id": 275,
+  "base": "unbend",
+  "past": "unbent",
+  "pp": "unbent",
+  "meaning": "làm thẳng lại",
+  "pattern": "ABB",
+  "example": "He unbent the metal wire.",
+  "example_meaning": "Anh ấy làm thẳng sợi dây kim loại."
+ },
+ {
+  "id": 276,
+  "base": "unbind",
+  "past": "unbound",
+  "pp": "unbound",
+  "meaning": "cởi trói",
+  "pattern": "ABB"
+ },
+ {
+  "id": 277,
+  "base": "underbid",
+  "past": "underbid",
+  "pp": "underbid",
+  "meaning": "trả giá thấp hơn",
+  "pattern": "AAA"
+ },
+ {
+  "id": 278,
+  "base": "undercut",
+  "past": "undercut",
+  "pp": "undercut",
+  "meaning": "ra giá rẻ hơn",
+  "pattern": "AAA",
+  "example": "They undercut their rivals' prices.",
+  "example_meaning": "Họ ra giá rẻ hơn đối thủ."
+ },
+ {
+  "id": 279,
+  "base": "underfeed",
+  "past": "underfed",
+  "pp": "underfed",
+  "meaning": "cho ăn thiếu",
+  "pattern": "ABB"
+ },
+ {
+  "id": 280,
+  "base": "undergo",
+  "past": "underwent",
+  "pp": "undergone",
+  "meaning": "kinh qua",
+  "pattern": "ABC",
+  "example": "She underwent surgery last year.",
+  "example_meaning": "Năm ngoái cô ấy trải qua một ca phẫu thuật."
+ },
+ {
+  "id": 281,
+  "base": "underlie",
+  "past": "underlay",
+  "pp": "underlain",
+  "meaning": "nằm dưới",
+  "pattern": "ABC",
+  "example": "Fear underlay his decision.",
+  "example_meaning": "Nỗi sợ nằm sau quyết định của anh ấy."
+ },
+ {
+  "id": 282,
+  "base": "underpay",
+  "past": "underpaid",
+  "pp": "underpaid",
+  "meaning": "trả lương thấp",
+  "pattern": "ABB",
+  "example": "Many workers are underpaid.",
+  "example_meaning": "Nhiều công nhân bị trả lương thấp."
+ },
+ {
+  "id": 283,
+  "base": "undersell",
+  "past": "undersold",
+  "pp": "undersold",
+  "meaning": "bán rẻ hơn",
+  "pattern": "ABB",
+  "example": "The shop undersold its competitors.",
+  "example_meaning": "Cửa hàng bán rẻ hơn các đối thủ."
+ },
+ {
+  "id": 284,
+  "base": "understand",
+  "past": "understood",
+  "pp": "understood",
+  "meaning": "hiểu",
+  "pattern": "ABB",
+  "example": "I understood the lesson.",
+  "example_meaning": "Tôi đã hiểu bài học."
+ },
+ {
+  "id": 285,
+  "base": "undertake",
+  "past": "undertook",
+  "pp": "undertaken",
+  "meaning": "đảm nhận",
+  "pattern": "ABC",
+  "example": "He undertook the repair himself.",
+  "example_meaning": "Anh ấy tự đảm nhận việc sửa chữa."
+ },
+ {
+  "id": 286,
+  "base": "underwrite",
+  "past": "underwrote",
+  "pp": "underwritten",
+  "meaning": "bảo hiểm",
+  "pattern": "ABC",
+  "example": "The insurer underwrote the policy.",
+  "example_meaning": "Công ty bảo hiểm đã nhận bảo hiểm hợp đồng này."
+ },
+ {
+  "id": 287,
+  "base": "undo",
+  "past": "undid",
+  "pp": "undone",
+  "meaning": "tháo ra",
+  "pattern": "ABC",
+  "example": "She undid the knot.",
+  "example_meaning": "Cô ấy tháo nút thắt."
+ },
+ {
+  "id": 288,
+  "base": "unfreeze",
+  "past": "unfroze",
+  "pp": "unfrozen",
+  "meaning": "làm tan đông",
+  "pattern": "ABC",
+  "example": "I unfroze the chicken for dinner.",
+  "example_meaning": "Tôi rã đông con gà cho bữa tối."
+ },
+ {
+  "id": 289,
+  "base": "unhang",
+  "past": "unhung",
+  "pp": "unhung",
+  "meaning": "gỡ xuống",
+  "pattern": "ABB"
+ },
+ {
+  "id": 290,
+  "base": "unlearn",
+  "past": "unlearned/unlearnt",
+  "pp": "unlearned/unlearnt",
+  "meaning": "bỏ thói quen cũ",
+  "pattern": "ABB"
+ },
+ {
+  "id": 291,
+  "base": "unmake",
+  "past": "unmade",
+  "pp": "unmade",
+  "meaning": "hủy bỏ",
+  "pattern": "ABB"
+ },
+ {
+  "id": 292,
+  "base": "unspin",
+  "past": "unspun",
+  "pp": "unspun",
+  "meaning": "tháo xoắn",
+  "pattern": "ABB"
+ },
+ {
+  "id": 293,
+  "base": "unstick",
+  "past": "unstuck",
+  "pp": "unstuck",
+  "meaning": "gỡ dính",
+  "pattern": "ABB"
+ },
+ {
+  "id": 294,
+  "base": "unweave",
+  "past": "unwove",
+  "pp": "unwoven",
+  "meaning": "tháo dệt",
+  "pattern": "ABC"
+ },
+ {
+  "id": 295,
+  "base": "unwind",
+  "past": "unwound",
+  "pp": "unwound",
+  "meaning": "tháo ra",
+  "pattern": "ABB",
+  "example": "She unwound the rope from the post.",
+  "example_meaning": "Cô ấy tháo sợi dây khỏi cột."
+ },
+ {
+  "id": 296,
+  "base": "uphold",
+  "past": "upheld",
+  "pp": "upheld",
+  "meaning": "ủng hộ",
+  "pattern": "ABB",
+  "example": "The court upheld the decision.",
+  "example_meaning": "Tòa án giữ nguyên quyết định."
+ },
+ {
+  "id": 297,
+  "base": "upset",
+  "past": "upset",
+  "pp": "upset",
+  "meaning": "đánh đổ, làm buồn",
+  "pattern": "AAA",
+  "example": "He upset a glass of water.",
+  "example_meaning": "Anh ấy làm đổ một ly nước."
+ },
+ {
+  "id": 298,
+  "base": "wake",
+  "past": "woke/waked",
+  "pp": "woken/waked",
+  "meaning": "thức giấc",
+  "pattern": "ABC",
+  "example": "She woke at six every day.",
+  "example_meaning": "Ngày nào cô ấy cũng thức dậy lúc 6 giờ."
+ },
+ {
+  "id": 299,
+  "base": "waylay",
+  "past": "waylaid",
+  "pp": "waylaid",
+  "meaning": "mai phục",
+  "pattern": "ABB",
+  "example": "Robbers waylaid the travelers.",
+  "example_meaning": "Bọn cướp mai phục những người lữ hành."
+ },
+ {
+  "id": 300,
+  "base": "wear",
+  "past": "wore",
+  "pp": "worn",
+  "meaning": "mặc, đội",
+  "pattern": "ABC",
+  "example": "She wore a red dress.",
+  "example_meaning": "Cô ấy mặc một chiếc váy đỏ."
+ },
+ {
+  "id": 301,
+  "base": "weave",
+  "past": "wove",
+  "pp": "woven",
+  "meaning": "dệt",
+  "pattern": "ABC",
+  "example": "They wove baskets from bamboo.",
+  "example_meaning": "Họ đan giỏ từ tre."
+ },
+ {
+  "id": 302,
+  "base": "wed",
+  "past": "wed/wedded",
+  "pp": "wed/wedded",
+  "meaning": "kết hôn",
+  "pattern": "AAA",
+  "example": "They wed in June.",
+  "example_meaning": "Họ kết hôn vào tháng Sáu."
+ },
+ {
+  "id": 303,
+  "base": "weep",
+  "past": "wept",
+  "pp": "wept",
+  "meaning": "khóc",
+  "pattern": "ABB",
+  "example": "She wept with joy.",
+  "example_meaning": "Cô ấy khóc vì vui sướng."
+ },
+ {
+  "id": 304,
+  "base": "wet",
+  "past": "wet/wetted",
+  "pp": "wet/wetted",
+  "meaning": "làm ướt",
+  "pattern": "AAA",
+  "example": "The rain wet my clothes.",
+  "example_meaning": "Cơn mưa làm ướt quần áo tôi."
+ },
+ {
+  "id": 305,
+  "base": "win",
+  "past": "won",
+  "pp": "won",
+  "meaning": "chiến thắng",
+  "pattern": "ABB",
+  "example": "Our team won the match.",
+  "example_meaning": "Đội chúng tôi thắng trận đấu."
+ },
+ {
+  "id": 306,
+  "base": "wind",
+  "past": "wound",
+  "pp": "wound",
+  "meaning": "quấn, vặn",
+  "pattern": "ABB",
+  "example": "She wound the scarf around her neck.",
+  "example_meaning": "Cô ấy quấn chiếc khăn quanh cổ."
+ },
+ {
+  "id": 307,
+  "base": "withdraw",
+  "past": "withdrew",
+  "pp": "withdrawn",
+  "meaning": "rút lui, rút tiền",
+  "pattern": "ABC",
+  "example": "He withdrew money from the ATM.",
+  "example_meaning": "Anh ấy rút tiền ở cây ATM."
+ },
+ {
+  "id": 308,
+  "base": "withhold",
+  "past": "withheld",
+  "pp": "withheld",
+  "meaning": "từ khước",
+  "pattern": "ABB",
+  "example": "The company withheld his salary.",
+  "example_meaning": "Công ty đã giữ lại tiền lương của anh ấy."
+ },
+ {
+  "id": 309,
+  "base": "withstand",
+  "past": "withstood",
+  "pp": "withstood",
+  "meaning": "cầm cự",
+  "pattern": "ABB",
+  "example": "The building withstood the earthquake.",
+  "example_meaning": "Tòa nhà chịu được trận động đất."
+ },
+ {
+  "id": 310,
+  "base": "work",
+  "past": "worked/wrought",
+  "pp": "worked/wrought",
+  "meaning": "rèn (sắt), nhào nặn đất",
+  "pattern": "ABB",
+  "example": "The blacksmith wrought the iron into a gate.",
+  "example_meaning": "Người thợ rèn rèn sắt thành một cánh cổng."
+ },
+ {
+  "id": 311,
+  "base": "wring",
+  "past": "wrung",
+  "pp": "wrung",
+  "meaning": "vặn, siết chặt",
+  "pattern": "ABB",
+  "example": "She wrung the water out of the towel.",
+  "example_meaning": "Cô ấy vắt nước ra khỏi chiếc khăn."
+ },
+ {
+  "id": 312,
+  "base": "write",
+  "past": "wrote",
+  "pp": "written",
+  "meaning": "viết",
+  "pattern": "ABC",
+  "example": "He wrote a letter to his mother.",
+  "example_meaning": "Anh ấy viết thư cho mẹ."
+ }
+]

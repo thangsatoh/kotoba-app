@@ -1,0 +1,11 @@
+{
+  "_ghi_chu": "Khai báo các file dữ liệu tiếng Anh. Muốn thêm loại dữ liệu mới thì thêm một mục ở đây.",
+  "irregular_verbs": {
+    "file": "irregular-verbs.json",
+    "title": "Động từ bất quy tắc"
+  },
+  "roadmap": {
+    "file": "roadmap-30days.json",
+    "title": "Lộ trình 30 ngày"
+  }
+}
