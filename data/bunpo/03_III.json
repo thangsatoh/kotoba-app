@@ -1,0 +1,81 @@
+{
+ "category_id": 3,
+ "category": "III. 手段・媒介",
+ "category_vi": "Phương tiện & Trung gian",
+ "items": [
+  {
+   "id": 12,
+   "pattern": "～によって・～による",
+   "reading": "によって・による",
+   "level": "N2",
+   "meaning": "bằng cách…, do…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "バスによって学校へ行く。",
+     "vi": "Đi học bằng xe buýt."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "pattern": "～によって",
+   "reading": "によって",
+   "level": "N2",
+   "meaning": "tùy vào… (sự khác biệt)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "人によって考え方が違う。",
+     "vi": "Cách suy nghĩ khác nhau tùy vào mỗi người."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "pattern": "～によると・～によれば",
+   "reading": "によると・によれば",
+   "level": "N2",
+   "meaning": "theo như (nguồn thông tin)…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "天気予報によれば、明日は雨らしい。",
+     "vi": "Theo dự báo thời tiết, có vẻ ngày mai trời sẽ mưa."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "pattern": "～を通じて・～を通して",
+   "reading": "をつうじて・をとおして",
+   "level": "N2",
+   "meaning": "thông qua…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "友人を通じて彼と知り合った。",
+     "vi": "Tôi quen anh ấy thông qua một người bạn."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "pattern": "～をもって",
+   "reading": "をもって",
+   "level": "N1",
+   "meaning": "bằng…, tại thời điểm…",
+   "note": "văn viết, trang trọng",
+   "examples": [
+    {
+     "jp": "本日をもって閉会いたします。",
+     "vi": "Hôm nay chúng tôi xin bế mạc."
+    },
+    {
+     "jp": "優れた技術をもって製品を作る。",
+     "vi": "Làm ra sản phẩm bằng kỹ thuật ưu việt."
+    }
+   ]
+  }
+ ]
+}

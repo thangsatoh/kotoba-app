@@ -1,0 +1,63 @@
+{
+ "category_id": 26,
+ "category": "XXVII. 逆接仮定条件",
+ "category_vi": "Điều kiện giả định ngược",
+ "items": [
+  {
+   "id": 124,
+   "pattern": "～としても",
+   "reading": "としても",
+   "level": "N2",
+   "meaning": "Dù cho có giả định… thì kết quả vẫn không đổi",
+   "note": null,
+   "examples": [
+    {
+     "jp": "たとえ失敗したとしても、後悔はしない。",
+     "vi": "Dù có thất bại đi nữa, tôi cũng không hối hận."
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "pattern": "～にせよ / ～にしろ",
+   "reading": "にせよ / にしろ",
+   "level": "N2",
+   "meaning": "Dù là… (đưa ra ví dụ để nhượng bộ)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "行くにせよ行かないにせよ、連絡は必要だ。",
+     "vi": "Dù đi hay không đi, cũng cần phải liên lạc."
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "pattern": "～ものなら",
+   "reading": "ものなら",
+   "level": "N2",
+   "meaning": "Nếu có thể… (giả định mạnh)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "帰れるものなら、今すぐ国へ帰りたい。",
+     "vi": "Nếu có thể về được, tôi muốn về nước ngay bây giờ."
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "pattern": "～（よ）うが / ～（よ）うと",
+   "reading": "（よ）うが / ～（よ）うと",
+   "level": "N1",
+   "meaning": "Dù cho… đi nữa (dù trong hoàn cảnh nào, kết quả vẫn vậy)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "誰が何と言おうが、私は諦めない。",
+     "vi": "Dù ai nói gì đi nữa, tôi cũng sẽ không bỏ cuộc."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "category_id": 23,
+ "category": "XXVII. 原因・理由 その２",
+ "category_vi": "Nguyên nhân & Lý do 2",
+ "items": [
+  {
+   "id": 110,
+   "pattern": "～あまり",
+   "reading": "あまり",
+   "level": "N2",
+   "meaning": "Vì quá… (cảm xúc/trạng thái quá mạnh)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "緊張のあまり、声が出なくなった。",
+     "vi": "Vì quá căng thẳng, tôi không thể nói thành lời."
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "pattern": "～あまりの～に",
+   "reading": "あまりの～に",
+   "level": "N2",
+   "meaning": "Vì… quá mức",
+   "note": null,
+   "examples": [
+    {
+     "jp": "あまりの驚きに、言葉もなかった。",
+     "vi": "Vì quá kinh ngạc, tôi không nói nên lời."
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "pattern": "～ことだし",
+   "reading": "ことだし",
+   "level": "N2",
+   "meaning": "Vì lý do là… (còn lý do khác nữa)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "天気も良いことだし、散歩に行こう。",
+     "vi": "Thời tiết cũng đẹp, đi dạo thôi."
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "pattern": "～あまり",
+   "reading": "あまり",
+   "level": "N1",
+   "meaning": "Vì đã… quá mức, dẫn đến kết quả",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "働きすぎたあまり、病気になった。",
+     "vi": "Vì làm việc quá sức nên tôi bị bệnh."
+    }
+   ]
+  }
+ ]
+}

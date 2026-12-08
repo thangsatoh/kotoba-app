@@ -1,0 +1,63 @@
+{
+ "category_id": 8,
+ "category": "VIII. 進行",
+ "category_vi": "Tiến triển",
+ "items": [
+  {
+   "id": 43,
+   "pattern": "～一方だ",
+   "reading": "いっぽうだ",
+   "level": "N2",
+   "meaning": "Đang ngày càng thay đổi theo chiều hướng xấu",
+   "note": null,
+   "examples": [
+    {
+     "jp": "最近、物価は上がる一方だ。",
+     "vi": "Gần đây, vật giá ngày càng tăng."
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "pattern": "～ばかりだ",
+   "reading": "ばかりだ",
+   "level": "N2",
+   "meaning": "Đang ngày càng thay đổi theo chiều hướng xấu",
+   "note": null,
+   "examples": [
+    {
+     "jp": "台風の影響で、被害は広がるばかりだ。",
+     "vi": "Do ảnh hưởng của bão, thiệt hại ngày càng lan rộng."
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "pattern": "～つつある",
+   "reading": "つつある",
+   "level": "N2",
+   "meaning": "Đang dần thay đổi",
+   "note": null,
+   "examples": [
+    {
+     "jp": "景気は少しずつ回復しつつある。",
+     "vi": "Kinh tế đang dần hồi phục từng chút một."
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "pattern": "～を余儀なくされる",
+   "reading": "をよぎなくされる",
+   "level": "N1",
+   "meaning": "Buộc phải làm gì đó (không mong muốn)",
+   "note": "quan trọng, văn viết",
+   "examples": [
+    {
+     "jp": "悪天候のため、試合の中止を余儀なくされた。",
+     "vi": "Do thời tiết xấu, buộc phải hủy bỏ trận đấu."
+    }
+   ]
+  }
+ ]
+}

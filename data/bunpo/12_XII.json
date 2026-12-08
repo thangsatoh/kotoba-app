@@ -1,0 +1,49 @@
+{
+ "category_id": 12,
+ "category": "XII. 非限定",
+ "category_vi": "Không giới hạn",
+ "items": [
+  {
+   "id": 63,
+   "pattern": "～ばかりでなく・～ばかりか",
+   "reading": "ばかりでなく・ばかりか",
+   "level": "N2",
+   "meaning": "Không chỉ… mà còn…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は日本語ばかりでなく、英語も話せる。",
+     "vi": "Anh ấy không chỉ nói tiếng Nhật mà còn nói được tiếng Anh."
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "pattern": "～に限らず",
+   "reading": "にかぎらず",
+   "level": "N2",
+   "meaning": "Không chỉ… mà còn phạm vi rộng hơn",
+   "note": null,
+   "examples": [
+    {
+     "jp": "このアニメは子供に限らず、大人にも人気がある。",
+     "vi": "Bộ phim hoạt hình này không chỉ trẻ em mà người lớn cũng yêu thích."
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "pattern": "～のみならず",
+   "reading": "のみならず",
+   "level": "N1",
+   "meaning": "Không chỉ…",
+   "note": "văn viết, quan trọng",
+   "examples": [
+    {
+     "jp": "それは本人みならず、家族にとっても重大な問題だ。",
+     "vi": "Đó không chỉ là vấn đề của bản thân mà còn của cả gia đình."
+    }
+   ]
+  }
+ ]
+}

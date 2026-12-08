@@ -1,0 +1,63 @@
+{
+ "category_id": 24,
+ "category": "XXVIII. 原因・理由 その３",
+ "category_vi": "Nguyên nhân & Lý do 3",
+ "items": [
+  {
+   "id": 114,
+   "pattern": "～につき",
+   "reading": "につき",
+   "level": "N2",
+   "meaning": "Vì… (văn viết, biển báo)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "休憩中につき、入室禁止。",
+     "vi": "Đang trong giờ nghỉ nên cấm vào."
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "pattern": "～ゆえ（に）",
+   "reading": "ゆえ（に）",
+   "level": "N1",
+   "meaning": "Vì…",
+   "note": "văn viết, quan trọng",
+   "examples": [
+    {
+     "jp": "志半ばにして、病ゆえに亡くなった。",
+     "vi": "Ông ấy đã qua đời vì bệnh khi còn đang dang dở ước nguyện."
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "pattern": "～ものがある",
+   "reading": "ものがある",
+   "level": "N1",
+   "meaning": "Có cảm giác rằng… rất mạnh",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼の話には、心を打たれるものがある。",
+     "vi": "Câu chuyện của anh ấy có một sức lay động lòng người rất lớn."
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "pattern": "～て・～で",
+   "reading": "て・で",
+   "level": "N2",
+   "meaning": "Với lý do là…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "驚いて声が出ない。",
+     "vi": "Tôi kinh ngạc đến mức không thốt nên lời."
+    }
+   ]
+  }
+ ]
+}

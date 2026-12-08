@@ -1,0 +1,63 @@
+{
+ "category_id": 27,
+ "category": "XXVIII. 不可能・可能・困難・容易",
+ "category_vi": "Không thể, Có thể, Khó, Dễ",
+ "items": [
+  {
+   "id": 128,
+   "pattern": "～かねる",
+   "reading": "かねる",
+   "level": "N2",
+   "meaning": "(Về mặt tâm lý) không thể… (từ chối lịch sự)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "その質問にはお答えかねます。",
+     "vi": "Tôi không thể trả lời câu hỏi đó."
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "pattern": "～がたい",
+   "reading": "がたい",
+   "level": "N2",
+   "meaning": "Khó có thể… (khó tin, khó hiểu)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "それは信じがたい事実だ。",
+     "vi": "Đó là một sự thật khó tin."
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "pattern": "～得る / ～得ない",
+   "reading": "える / えない",
+   "level": "N1",
+   "meaning": "Có thể… / Không thể…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "それは起こり得る話だ。",
+     "vi": "Đó là một câu chuyện có thể xảy ra."
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "pattern": "～べくもない",
+   "reading": "べくもない",
+   "level": "N1",
+   "meaning": "(Không có điều kiện nên) không thể…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼は優勝など望むべくもない。",
+     "vi": "Anh ấy không thể nào mong vô địch được."
+    }
+   ]
+  }
+ ]
+}

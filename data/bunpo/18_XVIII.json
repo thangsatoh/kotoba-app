@@ -1,0 +1,63 @@
+{
+ "category_id": 18,
+ "category": "XVIII. 基準",
+ "category_vi": "Tiêu chuẩn",
+ "items": [
+  {
+   "id": 90,
+   "pattern": "～に基づき / ～に基づく",
+   "reading": "にもとづき / にもとづく",
+   "level": "N2",
+   "meaning": "Dựa trên cơ sở…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "事実に基づき、報告書を書く。",
+     "vi": "Viết báo cáo dựa trên sự thật."
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "pattern": "～をもとに / ～をもとにした",
+   "reading": "をもとに / をもとにした",
+   "level": "N2",
+   "meaning": "Lấy… làm nguyên liệu/cơ sở",
+   "note": null,
+   "examples": [
+    {
+     "jp": "このドラマは実話をもとにしている。",
+     "vi": "Bộ phim này dựa trên một câu chuyện có thật."
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "pattern": "～に沿って / ～に沿う",
+   "reading": "にそって / にそう",
+   "level": "N2",
+   "meaning": "Theo đúng… (kế hoạch, hướng dẫn)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "マニュアルに沿って作業を進める。",
+     "vi": "Tiến hành công việc theo đúng hướng dẫn."
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "pattern": "～に即して",
+   "reading": "にそくして",
+   "level": "N1",
+   "meaning": "Tuân theo, phù hợp với…",
+   "note": "quan trọng, văn viết",
+   "examples": [
+    {
+     "jp": "現実の状況に即して判断する。",
+     "vi": "Đánh giá phù hợp với tình hình thực tế."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "category_id": 21,
+ "category": "XXI. 例示",
+ "category_vi": "Ví dụ điển hình",
+ "items": [
+  {
+   "id": 102,
+   "pattern": "～をはじめ",
+   "reading": "をはじめ",
+   "level": "N2",
+   "meaning": "…là đại diện, còn có những cái khác",
+   "note": null,
+   "examples": [
+    {
+     "jp": "日本をはじめ、多くのアジア諸国が参加した。",
+     "vi": "Nhiều quốc gia châu Á đã tham gia, tiêu biểu là Nhật Bản."
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "pattern": "～といった",
+   "reading": "といった",
+   "level": "N2",
+   "meaning": "Những thứ như là…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "寿司や天ぷらといった日本料理が好きです。",
+     "vi": "Tôi thích những món ăn Nhật Bản như sushi và tempura."
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "pattern": "～なり～なり",
+   "reading": "なり～なり",
+   "level": "N1",
+   "meaning": "A hoặc B (như một lựa chọn)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "電話なりメールなりで連絡してください。",
+     "vi": "Hãy liên lạc bằng điện thoại hoặc email."
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "pattern": "～であれ～であれ",
+   "reading": "であれ～であれ",
+   "level": "N1",
+   "meaning": "Dù là A hay B (cả hai đều giống nhau)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "理由が何であれ、遅刻は認めない。",
+     "vi": "Dù lý do là gì đi nữa, tôi cũng không chấp nhận việc đi muộn."
+    }
+   ]
+  }
+ ]
+}

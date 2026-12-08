@@ -1,17 +1,137 @@
 {
-  "_ghi_chu": "Liệt kê các file từ vựng. Thêm file mới = thêm một dòng vào 'files'. Muốn tạm ẩn một file: thêm \"enabled\": false.",
+  "_ghi_chu": "Liệt kê các file từ vựng theo ĐÚNG thứ tự này (thứ tự ảnh hưởng khóa tiến độ của các từ trùng giữa các chủ đề, nên đừng đổi chỗ các dòng đã có). Thêm file mới = thêm dòng vào CUỐI danh sách. Tạm ẩn một file: thêm \"enabled\": false.",
   "files": [
     {
-      "file": "G1-1.json",
-      "title": "G1-1 · Từ vựng"
+      "file": "ja/G1-1.json",
+      "title": "G1-1 (144)"
     },
     {
-      "file": "G1-Td-thD.json",
-      "title": "G1 · Tự/Tha động"
+      "file": "ja/G1-Td-thD.json",
+      "title": "G1-Td-thD (576)"
     },
     {
-      "file": "G1-doiNghia.json",
-      "title": "G1 · Trái nghĩa"
+      "file": "ja/G1-doiNghia.json",
+      "title": "G1 - doiNghia (119)"
+    },
+    {
+      "file": "ja/G-na.json",
+      "title": "G - na (479)"
+    },
+    {
+      "file": "ja/G-i.json",
+      "title": "G- i (257)"
+    },
+    {
+      "file": "ja/G1-2.json",
+      "title": "G1-2 (160)"
+    },
+    {
+      "file": "ja/G1-3.json",
+      "title": "G1-3 (168)"
+    },
+    {
+      "file": "ja/G1-4.json",
+      "title": "G1-4 (126)"
+    },
+    {
+      "file": "ja/G2-1.json",
+      "title": "G2-1 (100)"
+    },
+    {
+      "file": "ja/G2-2.json",
+      "title": "G2-2 (100)"
+    },
+    {
+      "file": "ja/G2-3.json",
+      "title": "G2-3 (100)"
+    },
+    {
+      "file": "ja/G2-4.json",
+      "title": "G2-4 (105)"
+    },
+    {
+      "file": "ja/G2-5.json",
+      "title": "G2-5 (112)"
+    },
+    {
+      "file": "ja/G2-doiNghia.json",
+      "title": "G2 - doiNghia (318)"
+    },
+    {
+      "file": "ja/G2-Td-thD.json",
+      "title": "G2-Td-thD (523)"
+    },
+    {
+      "file": "ja/G3-1.json",
+      "title": "G3-1 (72)"
+    },
+    {
+      "file": "ja/G3-2.json",
+      "title": "G3-2 (72)"
+    },
+    {
+      "file": "ja/G3-3.json",
+      "title": "G3-3 (72)"
+    },
+    {
+      "file": "ja/G3-4.json",
+      "title": "G3-4 (72)"
+    },
+    {
+      "file": "ja/G3-5.json",
+      "title": "G3-5 (72)"
+    },
+    {
+      "file": "ja/G3-6.json",
+      "title": "G3-6 (72)"
+    },
+    {
+      "file": "ja/G3-7.json",
+      "title": "G3-7 (72)"
+    },
+    {
+      "file": "ja/G3-8.json",
+      "title": "G3-8 (72)"
+    },
+    {
+      "file": "ja/G3-9.json",
+      "title": "G3-9 (72)"
+    },
+    {
+      "file": "ja/G3-10.json",
+      "title": "G3-10 (72)"
+    },
+    {
+      "file": "ja/G3-11.json",
+      "title": "G3-11 (72)"
+    },
+    {
+      "file": "ja/G3-12.json",
+      "title": "G3-12 (72)"
+    },
+    {
+      "file": "ja/G3-13.json",
+      "title": "G3-13 (72)"
+    },
+    {
+      "file": "ja/G3-14.json",
+      "title": "G3-14 (67)"
+    },
+    {
+      "file": "ja/G3-15.json",
+      "title": "G3-15 (72)"
+    },
+    {
+      "file": "ja/G3-16.json",
+      "title": "G3-16 (72)"
+    },
+    {
+      "file": "en/en_oxford3000.json",
+      "title": "Oxford 3000 (EN) (3395)"
+    },
+    {
+      "file": "en/en-grammar.json",
+      "title": "Ngữ pháp tiếng Anh (EN) (70)"
     }
   ]
 }

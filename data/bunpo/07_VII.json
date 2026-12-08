@@ -1,0 +1,91 @@
+{
+ "category_id": 7,
+ "category": "VII. 時間的前後関係",
+ "category_vi": "Mối quan hệ trước sau về thời gian",
+ "items": [
+  {
+   "id": 37,
+   "pattern": "～てはじめて",
+   "reading": "てはじめて",
+   "level": "N2",
+   "meaning": "Sau khi…, lần đầu tiên mới…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "先生に指摘されてはじめて、自分の間違いに気づいた。",
+     "vi": "Sau khi được thầy chỉ ra, tôi mới nhận ra lỗi của mình."
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "pattern": "～上で・～上の",
+   "reading": "うえで・うえの",
+   "level": "N2",
+   "meaning": "Sau khi… (điều kiện quan trọng cho hành động sau)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "資料を確認した上で、返事をする。",
+     "vi": "Sau khi kiểm tra tài liệu xong, tôi sẽ trả lời."
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "pattern": "～て以来",
+   "reading": "ていらい",
+   "level": "N2",
+   "meaning": "Kể từ khi… đến giờ vẫn tiếp tục",
+   "note": null,
+   "examples": [
+    {
+     "jp": "日本に来て以来、ずっと忙しい。",
+     "vi": "Kể từ khi đến Nhật, tôi luôn bận rộn."
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "pattern": "～てからでないと・～てからでなければ",
+   "reading": "てからでないと・てからでなければ",
+   "level": "N2",
+   "meaning": "Nếu không… thì không thể làm gì sau đó",
+   "note": null,
+   "examples": [
+    {
+     "jp": "許可をもらってからでないと、何もできない。",
+     "vi": "Nếu không được phép thì không thể làm gì cả."
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "pattern": "～に先立って・～に先立つ",
+   "reading": "にさきだって・にさきだつ",
+   "level": "N2",
+   "meaning": "Trước khi làm gì đó (như chuẩn bị)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "開会に先立って、挨拶が行われた。",
+     "vi": "Trước khi khai mạc, một bài phát biểu đã được thực hiện."
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "pattern": "～てからというもの",
+   "reading": "てからというもの",
+   "level": "N1",
+   "meaning": "Kể từ khi…, trạng thái đó vẫn tiếp diễn",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "子供が生まれてからというもの、自分の時間がない。",
+     "vi": "Kể từ khi sinh con, tôi không còn thời gian cho bản thân."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "category_id": 31,
+ "category": "XXXII. 結末",
+ "category_vi": "Kết cục",
+ "items": [
+  {
+   "id": 142,
+   "pattern": "～（よ）うとする",
+   "reading": "（よ）うとする",
+   "level": "N2",
+   "meaning": "Sắp sửa…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "電車が発車しようとしている。",
+     "vi": "Tàu đang chuẩn bị khởi hành."
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "pattern": "～あげく",
+   "reading": "あげく",
+   "level": "N2",
+   "meaning": "Sau một thời gian dài… (kết quả xấu)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "悩んだあげく、結局やめた。",
+     "vi": "Sau một hồi đau đầu suy nghĩ, cuối cùng tôi đã từ bỏ."
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "pattern": "～末（に）",
+   "reading": "すえ（に）",
+   "level": "N2",
+   "meaning": "Sau một thời gian dài… (bao gồm cả kết quả tốt)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "長い話し合いの末に、結論が出た。",
+     "vi": "Sau một cuộc thảo luận dài, kết luận đã được đưa ra."
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "pattern": "～きりだ",
+   "reading": "きりだ",
+   "level": "N2",
+   "meaning": "Sau khi… thì không có thay đổi gì nữa",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は部屋に入ったきり、出てこない。",
+     "vi": "Anh ấy vào phòng rồi không ra nữa."
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "pattern": "～ずじまいだ",
+   "reading": "ずじまいだ",
+   "level": "N1",
+   "meaning": "Kết thúc mà không làm gì cả",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "結局、一度も会わずじまいだった。",
+     "vi": "Cuối cùng, tôi đã không gặp được lần nào."
+    }
+   ]
+  }
+ ]
+}

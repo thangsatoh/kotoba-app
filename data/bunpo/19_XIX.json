@@ -1,0 +1,63 @@
+{
+ "category_id": 19,
+ "category": "XIX. 関連や対応",
+ "category_vi": "Liên quan & Tương ứng",
+ "items": [
+  {
+   "id": 94,
+   "pattern": "～に応じて",
+   "reading": "におうじて",
+   "level": "N2",
+   "meaning": "Tùy theo…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "季節に応じて服を変える。",
+     "vi": "Thay đổi quần áo tùy theo mùa."
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "pattern": "～次第で",
+   "reading": "しだいで",
+   "level": "N2",
+   "meaning": "Kết quả thay đổi tùy vào…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "天気次第で、予定を変更する。",
+     "vi": "Thay đổi lịch trình tùy theo thời tiết."
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "pattern": "～につけて",
+   "reading": "につけて",
+   "level": "N2",
+   "meaning": "Mỗi khi… (cảm xúc dâng trào)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "写真を見るにつけて、昔を思い出す。",
+     "vi": "Mỗi khi nhìn ảnh, tôi lại nhớ về quá khứ."
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "pattern": "～いかんで",
+   "reading": "いかんで",
+   "level": "N1",
+   "meaning": "Tùy vào kết quả của…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "検査の結果いかんでは、手術が必要だ。",
+     "vi": "Tùy vào kết quả kiểm tra, có thể cần phẫu thuật."
+    }
+   ]
+  }
+ ]
+}

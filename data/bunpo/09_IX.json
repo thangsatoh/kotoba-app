@@ -1,0 +1,63 @@
+{
+ "category_id": 9,
+ "category": "IX. 相関関係",
+ "category_vi": "Mối quan hệ tương quan",
+ "items": [
+  {
+   "id": 47,
+   "pattern": "～ば～ほど・～ほど",
+   "reading": "ば～ほど・ほど",
+   "level": "N2",
+   "meaning": "Càng… thì càng…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "練習すればするほど、上手になる。",
+     "vi": "Càng luyện tập thì càng giỏi."
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "pattern": "～につれて",
+   "reading": "につれて",
+   "level": "N2",
+   "meaning": "Cùng với sự thay đổi, cái khác cũng thay đổi",
+   "note": null,
+   "examples": [
+    {
+     "jp": "年を取るにつれて、体力が落ちてくる。",
+     "vi": "Càng lớn tuổi, thể lực càng giảm."
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "pattern": "～にしたがって",
+   "reading": "にしたがって",
+   "level": "N2",
+   "meaning": "Cùng với sự thay đổi, cái khác cũng thay đổi",
+   "note": null,
+   "examples": [
+    {
+     "jp": "高くなるにしたがって、空気が薄くなる。",
+     "vi": "Càng lên cao, không khí càng loãng."
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "pattern": "～に伴って",
+   "reading": "にともなって",
+   "level": "N2",
+   "meaning": "Cùng với sự thay đổi, cái khác cũng thay đổi",
+   "note": null,
+   "examples": [
+    {
+     "jp": "人口の増加に伴って、ゴミ問題が深刻になる。",
+     "vi": "Cùng với sự gia tăng dân số, vấn đề rác thải ngày càng nghiêm trọng."
+    }
+   ]
+  }
+ ]
+}

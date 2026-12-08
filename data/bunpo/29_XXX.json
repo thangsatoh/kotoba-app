@@ -1,0 +1,49 @@
+{
+ "category_id": 29,
+ "category": "XXX. 様子",
+ "category_vi": "Dáng vẻ, Tình trạng",
+ "items": [
+  {
+   "id": 136,
+   "pattern": "～げだ",
+   "reading": "げだ",
+   "level": "N2",
+   "meaning": "Có vẻ như… (cảm xúc, trạng thái)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は悲しげに話した。",
+     "vi": "Anh ấy nói chuyện với vẻ mặt buồn bã."
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "pattern": "～（よ）うとする",
+   "reading": "（よ）うとする",
+   "level": "N2",
+   "meaning": "Sắp sửa…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "電車が発車しようとしている。",
+     "vi": "Tàu đang chuẩn bị khởi hành."
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "pattern": "～んばかりだ",
+   "reading": "んばかりだ",
+   "level": "N1",
+   "meaning": "Cứ như thể sắp… (nhấn mạnh trạng thái)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼は泣き出さんばかりの顔をしている。",
+     "vi": "Anh ấy làm vẻ mặt như sắp khóc đến nơi."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "category_id": 35,
+ "category": "XXXV. 心情の強調",
+ "category_vi": "Nhấn mạnh cảm xúc",
+ "items": [
+  {
+   "id": 162,
+   "pattern": "～てたまらない",
+   "reading": "てたまらない",
+   "level": "N2",
+   "meaning": "Không thể chịu đựng được vì quá…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "暑くてたまらない。",
+     "vi": "Nóng đến mức không thể chịu nổi."
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "pattern": "～てならない",
+   "reading": "てならない",
+   "level": "N1",
+   "meaning": "Vô cùng… (tự nhiên cảm thấy như vậy)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "合格してうれしくてならない。",
+     "vi": "Tôi vui đến mức không thể nào tả xiết vì đã đỗ."
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "pattern": "～を禁じ得ない",
+   "reading": "をきんじえない",
+   "level": "N1",
+   "meaning": "Không thể kìm nén được cảm xúc",
+   "note": "văn viết, quan trọng",
+   "examples": [
+    {
+     "jp": "彼の話を聞いて、怒りを禁じ得ない。",
+     "vi": "Nghe câu chuyện của anh ấy, tôi không thể kìm nén được cơn giận."
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "pattern": "～といったらない",
+   "reading": "といったらない",
+   "level": "N1",
+   "meaning": "Không thể diễn tả bằng lời…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "その時の驚きといったらなかった。",
+     "vi": "Sự kinh ngạc lúc đó không thể nào diễn tả được."
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "pattern": "～極まりない",
+   "reading": "きわまりない",
+   "level": "N1",
+   "meaning": "Vô cùng… (nhấn mạnh)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "失礼極まりない態度だ。",
+     "vi": "Thái độ vô cùng thất lễ."
+    }
+   ]
+  }
+ ]
+}

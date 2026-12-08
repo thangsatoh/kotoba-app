@@ -1,0 +1,63 @@
+{
+ "category_id": 13,
+ "category": "XIII. 付加",
+ "category_vi": "Bổ sung",
+ "items": [
+  {
+   "id": 66,
+   "pattern": "～うえ(に)",
+   "reading": "うえ(に)",
+   "level": "N2",
+   "meaning": "Thêm vào đó…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は頭がいい上に、性格も優しい。",
+     "vi": "Anh ấy không chỉ thông minh mà còn tốt bụng."
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "pattern": "～はもちろん・～はもとより",
+   "reading": "はもちろん・はもとより",
+   "level": "N2",
+   "meaning": "…là đương nhiên, còn có cái khác nữa",
+   "note": null,
+   "examples": [
+    {
+     "jp": "言葉はもちろん、習慣も学ぶ必要がある。",
+     "vi": "Ngôn ngữ là đương nhiên, còn cần học cả phong tục nữa."
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "pattern": "～に加えて",
+   "reading": "にくわえて",
+   "level": "N2",
+   "meaning": "Thêm vào…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "記録的な大雨に加えて、台風も近づいている。",
+     "vi": "Thêm vào trận mưa lớn kỷ lục, bão cũng đang đến gần."
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "pattern": "～はおろか",
+   "reading": "はおろか",
+   "level": "N1",
+   "meaning": "…là chuyện đương nhiên, thậm chí còn đến mức độ cực đoan hơn",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "忙しくて、休暇はおろか週末の休みもない。",
+     "vi": "Bận đến mức không có cả ngày nghỉ cuối tuần, nói gì đến kỳ nghỉ dài."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "category_id": 14,
+ "category": "XIV. 比較や最上級",
+ "category_vi": "So sánh & Cấp cao nhất",
+ "items": [
+  {
+   "id": 70,
+   "pattern": "～に比べて",
+   "reading": "にくらべて",
+   "level": "N2",
+   "meaning": "So với…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "去年に比べて、今年の冬は暖かい。",
+     "vi": "So với năm ngoái, mùa đông năm nay ấm hơn."
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "pattern": "～ほど～ない",
+   "reading": "ほど～ない",
+   "level": "N2",
+   "meaning": "Không gì bằng… (so sánh nhất)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "この仕事ほど、やりがいのあるものはない。",
+     "vi": "Không có công việc nào đáng làm bằng công việc này."
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "pattern": "～に限る",
+   "reading": "にかぎる",
+   "level": "N2",
+   "meaning": "…là tốt nhất",
+   "note": null,
+   "examples": [
+    {
+     "jp": "暑い日は、ビールに限る。",
+     "vi": "Ngày nóng thì bia là tuyệt nhất."
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "pattern": "～にもまして",
+   "reading": "にもまして",
+   "level": "N1",
+   "meaning": "Hơn cả…, còn hơn…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "以前にもまして、日本語が上手になった。",
+     "vi": "Tiếng Nhật của tôi đã giỏi hơn trước rất nhiều."
+    }
+   ]
+  }
+ ]
+}

@@ -1,12 +1,277 @@
 {
-  "version": 1,
   "categories": [
     {
       "category_id": 1,
       "category": "I. 動作の対象",
       "category_vi": "Đối tượng hành động",
-      "file": "I_doutai_taishou.json",
+      "file": "01_I.json",
       "count": 7
+    },
+    {
+      "category_id": 2,
+      "category": "II. 目的",
+      "category_vi": "Mục đích",
+      "file": "02_II.json",
+      "count": 4
+    },
+    {
+      "category_id": 3,
+      "category": "III. 手段・媒介",
+      "category_vi": "Phương tiện & Trung gian",
+      "file": "03_III.json",
+      "count": 5
+    },
+    {
+      "category_id": 4,
+      "category": "IV. 起点・終点・限界・範囲",
+      "category_vi": "Điểm bắt đầu・Kết thúc・Hạn mức・Phạm vi",
+      "file": "04_IV.json",
+      "count": 8
+    },
+    {
+      "category_id": 5,
+      "category": "V. 時点・場面",
+      "category_vi": "Thời điểm・Tình huống",
+      "file": "05_V.json",
+      "count": 5
+    },
+    {
+      "category_id": 6,
+      "category": "VI. 時間的同時性",
+      "category_vi": "Tính đồng thời",
+      "file": "06_VI.json",
+      "count": 7
+    },
+    {
+      "category_id": 7,
+      "category": "VII. 時間的前後関係",
+      "category_vi": "Mối quan hệ trước sau về thời gian",
+      "file": "07_VII.json",
+      "count": 6
+    },
+    {
+      "category_id": 8,
+      "category": "VIII. 進行",
+      "category_vi": "Tiến triển",
+      "file": "08_VIII.json",
+      "count": 4
+    },
+    {
+      "category_id": 9,
+      "category": "IX. 相関関係",
+      "category_vi": "Mối quan hệ tương quan",
+      "file": "09_IX.json",
+      "count": 4
+    },
+    {
+      "category_id": 10,
+      "category": "X. 付帯や非付帯",
+      "category_vi": "Kèm theo & Không kèm theo",
+      "file": "10_X.json",
+      "count": 5
+    },
+    {
+      "category_id": 11,
+      "category": "XI. 限定",
+      "category_vi": "Giới hạn",
+      "file": "11_XI.json",
+      "count": 7
+    },
+    {
+      "category_id": 12,
+      "category": "XII. 非限定",
+      "category_vi": "Không giới hạn",
+      "file": "12_XII.json",
+      "count": 3
+    },
+    {
+      "category_id": 13,
+      "category": "XIII. 付加",
+      "category_vi": "Bổ sung",
+      "file": "13_XIII.json",
+      "count": 4
+    },
+    {
+      "category_id": 14,
+      "category": "XIV. 比較や最上級",
+      "category_vi": "So sánh & Cấp cao nhất",
+      "file": "14_XIV.json",
+      "count": 4
+    },
+    {
+      "category_id": 15,
+      "category": "XV. 対比",
+      "category_vi": "Đối lập",
+      "file": "15_XV.json",
+      "count": 5
+    },
+    {
+      "category_id": 16,
+      "category": "XVI. 判断の立場",
+      "category_vi": "Lập trường đánh giá",
+      "file": "16_XVI.json",
+      "count": 6
+    },
+    {
+      "category_id": 17,
+      "category": "XVII. 評価の視点",
+      "category_vi": "Góc nhìn đánh giá",
+      "file": "17_XVII.json",
+      "count": 5
+    },
+    {
+      "category_id": 18,
+      "category": "XVIII. 基準",
+      "category_vi": "Tiêu chuẩn",
+      "file": "18_XVIII.json",
+      "count": 4
+    },
+    {
+      "category_id": 19,
+      "category": "XIX. 関連や対応",
+      "category_vi": "Liên quan & Tương ứng",
+      "file": "19_XIX.json",
+      "count": 4
+    },
+    {
+      "category_id": 20,
+      "category": "XX. 無関係や無視や例外",
+      "category_vi": "Không liên quan, Phớt lờ, Ngoại lệ",
+      "file": "20_XX.json",
+      "count": 4
+    },
+    {
+      "category_id": 21,
+      "category": "XXI. 例示",
+      "category_vi": "Ví dụ điển hình",
+      "file": "21_XXI.json",
+      "count": 4
+    },
+    {
+      "category_id": 22,
+      "category": "XXII. 強調その１",
+      "category_vi": "Nhấn mạnh 1",
+      "file": "22_XXII.json",
+      "count": 4
+    },
+    {
+      "category_id": 23,
+      "category": "XXVII. 原因・理由 その２",
+      "category_vi": "Nguyên nhân & Lý do 2",
+      "file": "23_XXVII.json",
+      "count": 4
+    },
+    {
+      "category_id": 24,
+      "category": "XXVIII. 原因・理由 その３",
+      "category_vi": "Nguyên nhân & Lý do 3",
+      "file": "24_XXVIII.json",
+      "count": 4
+    },
+    {
+      "category_id": 25,
+      "category": "XXIX. 仮定条件・確定条件",
+      "category_vi": "Điều kiện giả định & Điều kiện xác định",
+      "file": "25_XXIX.json",
+      "count": 6
+    },
+    {
+      "category_id": 26,
+      "category": "XXVII. 逆接仮定条件",
+      "category_vi": "Điều kiện giả định ngược",
+      "file": "26_XXVII.json",
+      "count": 4
+    },
+    {
+      "category_id": 27,
+      "category": "XXVIII. 不可能・可能・困難・容易",
+      "category_vi": "Không thể, Có thể, Khó, Dễ",
+      "file": "27_XXVIII.json",
+      "count": 4
+    },
+    {
+      "category_id": 28,
+      "category": "XXIX. 傾向・状態",
+      "category_vi": "Xu hướng & Trạng thái",
+      "file": "28_XXIX.json",
+      "count": 4
+    },
+    {
+      "category_id": 29,
+      "category": "XXX. 様子",
+      "category_vi": "Dáng vẻ, Tình trạng",
+      "file": "29_XXX.json",
+      "count": 3
+    },
+    {
+      "category_id": 30,
+      "category": "XXXI. 経過",
+      "category_vi": "Quá trình",
+      "file": "30_XXXI.json",
+      "count": 3
+    },
+    {
+      "category_id": 31,
+      "category": "XXXII. 結末",
+      "category_vi": "Kết cục",
+      "file": "31_XXXII.json",
+      "count": 5
+    },
+    {
+      "category_id": 32,
+      "category": "XXXIII. 否定・部分否定",
+      "category_vi": "Phủ định & Phủ định một phần",
+      "file": "32_XXXIII.json",
+      "count": 5
+    },
+    {
+      "category_id": 33,
+      "category": "XXXIV-1. 伝聞・推量",
+      "category_vi": "Truyền đạt & Suy đoán 1",
+      "file": "33_x.json",
+      "count": 5
+    },
+    {
+      "category_id": 34,
+      "category": "XXXIV-2. 伝聞・推量",
+      "category_vi": "Truyền đạt & Suy đoán 2",
+      "file": "34_x.json",
+      "count": 5
+    },
+    {
+      "category_id": 35,
+      "category": "XXXV. 心情の強調",
+      "category_vi": "Nhấn mạnh cảm xúc",
+      "file": "35_XXXV.json",
+      "count": 5
+    },
+    {
+      "category_id": 36,
+      "category": "XXXVI. 強制",
+      "category_vi": "Cưỡng chế, Bắt buộc",
+      "file": "36_XXXVI.json",
+      "count": 4
+    },
+    {
+      "category_id": 37,
+      "category": "XXXVII. 誘い・勧め・注意・禁止",
+      "category_vi": "Mời gọi, Khuyên bảo, Chú ý, Cấm đoán",
+      "file": "37_XXXVII.json",
+      "count": 5
+    },
+    {
+      "category_id": 38,
+      "category": "XXXVIII. 感嘆・願望",
+      "category_vi": "Cảm thán & Nguyện vọng",
+      "file": "38_XXXVIII.json",
+      "count": 5
+    },
+    {
+      "category_id": 39,
+      "category": "XXXIX. 主張・断定",
+      "category_vi": "Chủ trương & Khẳng định",
+      "file": "39_XXXIX.json",
+      "count": 6
     }
   ]
 }

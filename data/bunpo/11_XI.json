@@ -1,0 +1,105 @@
+{
+ "category_id": 11,
+ "category": "XI. 限定",
+ "category_vi": "Giới hạn",
+ "items": [
+  {
+   "id": 56,
+   "pattern": "～に限り",
+   "reading": "にかぎり",
+   "level": "N2",
+   "meaning": "Chỉ riêng… (đặc biệt)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "70歳以上の方に限り、入場無料です。",
+     "vi": "Chỉ những người từ 70 tuổi trở lên mới được miễn phí vào cửa."
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "pattern": "～に限って",
+   "reading": "にかぎって",
+   "level": "N2",
+   "meaning": "Chỉ trong trường hợp… (thường là điều xấu xảy ra)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "出かけようとすると、限って雨が降る。",
+     "vi": "Hễ chuẩn bị ra ngoài là y như rằng trời mưa."
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "pattern": "～かぎり（は）",
+   "reading": "かぎり（は）",
+   "level": "N2",
+   "meaning": "Chừng nào còn… thì…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "健康であるかぎり、仕事を続けたい。",
+     "vi": "Chừng nào còn khỏe mạnh, tôi muốn tiếp tục làm việc."
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "pattern": "～（で）さえ / ～（で）すら",
+   "reading": "（で）さえ / （で）すら",
+   "level": "N2",
+   "meaning": "Ngay cả một ví dụ cực đoan như…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼でさえ分からない問題を、私が解けるはずがない。",
+     "vi": "Ngay cả anh ấy còn không hiểu, tôi làm sao giải được."
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "pattern": "～こそ",
+   "reading": "こそ",
+   "level": "N2",
+   "meaning": "Chính là… (nhấn mạnh)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "これこそ私が探していた本だ。",
+     "vi": "Đây chính là cuốn sách tôi đang tìm."
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "pattern": "～（で）のみ",
+   "reading": "（で）のみ",
+   "level": "N1",
+   "meaning": "Chỉ… (giới hạn)",
+   "note": "văn viết",
+   "examples": [
+    {
+     "jp": "今日の会議は、役員のみ参加できる。",
+     "vi": "Cuộc họp hôm nay chỉ có ban giám đốc mới được tham gia."
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "pattern": "～をおいて",
+   "reading": "をおいて",
+   "level": "N1",
+   "meaning": "Ngoài… ra không còn ai/cái gì (tốt nhất, duy nhất)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "この役ができるのは、彼をおいて他にはいない。",
+     "vi": "Vai này ngoài anh ấy ra thì không ai làm được."
+    }
+   ]
+  }
+ ]
+}

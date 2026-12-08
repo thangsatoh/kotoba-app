@@ -1,0 +1,77 @@
+{
+ "category_id": 37,
+ "category": "XXXVII. 誘い・勧め・注意・禁止",
+ "category_vi": "Mời gọi, Khuyên bảo, Chú ý, Cấm đoán",
+ "items": [
+  {
+   "id": 171,
+   "pattern": "～たほうがいい",
+   "reading": "たほうがいい",
+   "level": "N2",
+   "meaning": "Khuyên nên…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "体のために、野菜を食べたほうがいい。",
+     "vi": "Vì sức khỏe, bạn nên ăn nhiều rau."
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "pattern": "～ものだ",
+   "reading": "ものだ",
+   "level": "N2",
+   "meaning": "Bài học chung, lời khuyên",
+   "note": null,
+   "examples": [
+    {
+     "jp": "若いうちに苦労はしておくものだ。",
+     "vi": "Khi còn trẻ nên chịu khó một chút."
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "pattern": "～ことだ",
+   "reading": "ことだ",
+   "level": "N2",
+   "meaning": "Khuyên nên làm…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "健康でいたければ、毎日運動することだ。",
+     "vi": "Nếu muốn khỏe mạnh thì hãy tập thể dục mỗi ngày."
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "pattern": "～こと！",
+   "reading": "こと！",
+   "level": "N2",
+   "meaning": "Hãy làm… (mệnh lệnh, chú ý)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "宿題は必ず提出すること。",
+     "vi": "Nhất định phải nộp bài tập về nhà."
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "pattern": "～ないものか",
+   "reading": "ないものか",
+   "level": "N1",
+   "meaning": "Không thể… được sao (nguyện vọng vòng vo)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "何とかこの問題を解決できないものか。",
+     "vi": "Không biết có cách nào giải quyết vấn đề này không."
+    }
+   ]
+  }
+ ]
+}

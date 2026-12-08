@@ -1,0 +1,71 @@
+{
+ "category_id": 2,
+ "category": "II. 目的",
+ "category_vi": "Mục đích",
+ "items": [
+  {
+   "id": 8,
+   "pattern": "～ように",
+   "reading": "ように",
+   "level": "N2",
+   "meaning": "để…, sao cho…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "忘れないようにメモをする。",
+     "vi": "Tôi ghi chú để không quên."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "pattern": "～上で",
+   "reading": "うえで",
+   "level": "N2",
+   "meaning": "để (làm bước chuẩn bị)…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "日本で働く上で、言葉は不可欠だ。",
+     "vi": "Để làm việc ở Nhật, ngôn ngữ là không thể thiếu."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "pattern": "～べく",
+   "reading": "べく",
+   "level": "N1",
+   "meaning": "nhằm mục đích…",
+   "note": "văn viết, quan trọng",
+   "examples": [
+    {
+     "jp": "彼は歌手になるべく毎日練習している。",
+     "vi": "Anh ấy luyện tập mỗi ngày nhằm trở thành ca sĩ."
+    },
+    {
+     "jp": "問題を解決すべく会議が開かれた。",
+     "vi": "Cuộc họp đã được tổ chức nhằm giải quyết vấn đề."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "pattern": "～んがため (に)・～んがための",
+   "reading": "んがために・んがための",
+   "level": "N1",
+   "meaning": "để (cố gắng đạt được)…",
+   "note": "văn viết, quan trọng",
+   "examples": [
+    {
+     "jp": "家族を守らんがため、必死に働いた。",
+     "vi": "Anh ấy làm việc chăm chỉ để bảo vệ gia đình."
+    },
+    {
+     "jp": "勝利せんがために戦った。",
+     "vi": "Chiến đấu để giành chiến thắng."
+    }
+   ]
+  }
+ ]
+}

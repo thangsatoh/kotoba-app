@@ -1,0 +1,77 @@
+{
+ "category_id": 15,
+ "category": "XV. 対比",
+ "category_vi": "Đối lập",
+ "items": [
+  {
+   "id": 74,
+   "pattern": "～どころか",
+   "reading": "どころか",
+   "level": "N2",
+   "meaning": "Hoàn toàn ngược lại với dự đoán",
+   "note": null,
+   "examples": [
+    {
+     "jp": "週末は休むどころか、仕事が忙しかった。",
+     "vi": "Cuối tuần không những không được nghỉ mà còn bận rộn với công việc."
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "pattern": "～一方（で）",
+   "reading": "いっぽう（で）",
+   "level": "N2",
+   "meaning": "Một mặt… mặt khác…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "一方で開発を進め、一方で環境を守る。",
+     "vi": "Một mặt thúc đẩy phát triển, mặt khác bảo vệ môi trường."
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "pattern": "～に対して",
+   "reading": "にたいして",
+   "level": "N2",
+   "meaning": "Đối lập A với B",
+   "note": null,
+   "examples": [
+    {
+     "jp": "昨日は雨だったのに対して、今日は晴天だ。",
+     "vi": "Hôm qua trời mưa, ngược lại hôm nay trời nắng đẹp."
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "pattern": "～反面",
+   "reading": "はんめん",
+   "level": "N2",
+   "meaning": "Mặt tốt đi đôi với mặt xấu",
+   "note": null,
+   "examples": [
+    {
+     "jp": "便利な反面、複雑で使いにくい。",
+     "vi": "Tiện lợi nhưng mặt khác lại phức tạp và khó sử dụng."
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "pattern": "～というより",
+   "reading": "というより",
+   "level": "N2",
+   "meaning": "Nói là A thì đúng hơn là B",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は優しいというより、おとなしい。",
+     "vi": "Anh ấy nói là hiền thì đúng hơn là trầm tính."
+    }
+   ]
+  }
+ ]
+}

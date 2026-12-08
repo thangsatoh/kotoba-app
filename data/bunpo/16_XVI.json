@@ -1,0 +1,91 @@
+{
+ "category_id": 16,
+ "category": "XVI. 判断の立場",
+ "category_vi": "Lập trường đánh giá",
+ "items": [
+  {
+   "id": 79,
+   "pattern": "～にとって",
+   "reading": "にとって",
+   "level": "N2",
+   "meaning": "Từ lập trường của…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "私にとって、この経験は一生の宝だ。",
+     "vi": "Đối với tôi, trải nghiệm này là báu vật cả đời."
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "pattern": "～として",
+   "reading": "として",
+   "level": "N2",
+   "meaning": "Với vai trò/tư cách là…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "留学生として日本に来た。",
+     "vi": "Tôi đến Nhật với tư cách là du học sinh."
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "pattern": "～にしたら・～にすれば",
+   "reading": "にしたら・にすれば",
+   "level": "N2",
+   "meaning": "Nếu đặt vào vị trí của người đó",
+   "note": null,
+   "examples": [
+    {
+     "jp": "親にしたら、子供の幸せが一番だ。",
+     "vi": "Đặt vào vị trí của cha mẹ, hạnh phúc của con cái là quan trọng nhất."
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "pattern": "～からいうと・～からいえば",
+   "reading": "からいうと・からいえば",
+   "level": "N2",
+   "meaning": "Đánh giá từ điểm đó",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼の成績からいうと、合格は難しい。",
+     "vi": "Xét từ thành tích của anh ấy, việc đỗ là khó."
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "pattern": "～から見ると・～から見れば",
+   "reading": "からみると・からみれば",
+   "level": "N2",
+   "meaning": "Quan sát một cách khách quan",
+   "note": null,
+   "examples": [
+    {
+     "jp": "外部から見ると、不思議な習慣だ。",
+     "vi": "Nhìn từ bên ngoài, đây là một phong tục kỳ lạ."
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "pattern": "～なりに・～なりの",
+   "reading": "なりに・なりの",
+   "level": "N1",
+   "meaning": "Theo cách phù hợp với bản thân/hoàn cảnh",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "私なりに努力したが、力不足だった。",
+     "vi": "Tôi đã cố gắng theo cách của mình, nhưng vẫn chưa đủ."
+    }
+   ]
+  }
+ ]
+}

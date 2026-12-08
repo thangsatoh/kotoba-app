@@ -1,0 +1,119 @@
+{
+ "category_id": 4,
+ "category": "IV. 起点・終点・限界・範囲",
+ "category_vi": "Điểm bắt đầu・Kết thúc・Hạn mức・Phạm vi",
+ "items": [
+  {
+   "id": 17,
+   "pattern": "～をはじめ（として）・～をはじめとする",
+   "reading": "をはじめ（として）・をはじめとする",
+   "level": "N2",
+   "meaning": "Trước tiên là… (đại diện tiêu biểu)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "この学校には、日本をはじめとして多くの国の学生がいる。",
+     "vi": "Trường này có sinh viên từ nhiều quốc gia, bắt đầu từ Nhật Bản."
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "pattern": "～からして",
+   "reading": "からして",
+   "level": "N2",
+   "meaning": "Ngay từ… (đã thấy có điểm đặc trưng)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "服装からして、彼らしくない。",
+     "vi": "Ngay từ cách ăn mặc đã thấy không giống anh ấy."
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "pattern": "～から～にかけて",
+   "reading": "から～にかけて",
+   "level": "N2",
+   "meaning": "Từ… đến… (khoảng thời gian/địa điểm)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "昨夜から今朝にかけて雨が降った。",
+     "vi": "Trời mưa từ đêm qua đến sáng nay."
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "pattern": "～にわたって・～にわたる",
+   "reading": "にわたって・にわたる",
+   "level": "N2",
+   "meaning": "Suốt/ Khắp… (phạm vi rộng)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "5年間にわたって研究を続けた。",
+     "vi": "Tiếp tục nghiên cứu suốt 5 năm."
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "pattern": "～を通じて・～を通して",
+   "reading": "をつうじて・をとおして",
+   "level": "N2",
+   "meaning": "Suốt trong khoảng thời gian…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "この地方は一年を通じて暖かい。",
+     "vi": "Vùng này ấm áp quanh năm."
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "pattern": "～を皮切りに（して）・～を皮切りとして",
+   "reading": "をかわきりに（して）・をかわきりとして",
+   "level": "N1",
+   "meaning": "Bắt đầu với… (sau đó bùng nổ/phát triển tiếp)",
+   "note": "quan trọng, văn viết",
+   "examples": [
+    {
+     "jp": "ピアノの発表会を皮切りに、音楽活動を始めた。",
+     "vi": "Bắt đầu hoạt động âm nhạc với buổi biểu diễn piano."
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "pattern": "～に至るまで",
+   "reading": "にいたるまで",
+   "level": "N1",
+   "meaning": "Đến tận mức/ Đến cả…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "掃除は天井から床に至るまで完璧だ。",
+     "vi": "Việc dọn dẹp hoàn hảo từ trần nhà đến tận sàn nhà."
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "pattern": "～を限りに",
+   "reading": "をかぎりに",
+   "level": "N1",
+   "meaning": "Đến hết…/ Lần cuối…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "今日を限りに、この店は閉店する。",
+     "vi": "Cửa hàng này sẽ đóng cửa từ hôm nay."
+    }
+   ]
+  }
+ ]
+}

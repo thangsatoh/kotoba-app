@@ -1,0 +1,105 @@
+{
+ "category_id": 6,
+ "category": "VI. 時間的同時性",
+ "category_vi": "Tính đồng thời",
+ "items": [
+  {
+   "id": 30,
+   "pattern": "～たとたんに",
+   "reading": "たとたんに",
+   "level": "N2",
+   "meaning": "Vừa mới… thì ngay lập tức (bất ngờ)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "家を出たとたんに、雨が降ってきた。",
+     "vi": "Vừa mới ra khỏi nhà thì trời đổ mưa."
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "pattern": "～かと思うと・～かと思ったら",
+   "reading": "かとおもうと・かとおもったら",
+   "level": "N2",
+   "meaning": "Vừa mới thấy… thì đã…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "赤ちゃんは泣いたかと思うと、もう笑っている。",
+     "vi": "Em bé vừa mới khóc xong thì đã cười ngay."
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "pattern": "～次第",
+   "reading": "しだい",
+   "level": "N2",
+   "meaning": "Sau khi… thì sẽ làm ngay (có ý chí)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "到着次第、ご連絡いたします。",
+     "vi": "Ngay sau khi đến, tôi sẽ liên lạc."
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "pattern": "～が早いか",
+   "reading": "がはやいか",
+   "level": "N1",
+   "meaning": "Vừa mới… xong là ngay lập tức (nhanh chóng)",
+   "note": "quan trọng, văn viết",
+   "examples": [
+    {
+     "jp": "ベルが鳴るが早いか、生徒たちが教室を飛び出した。",
+     "vi": "Chuông vừa reo là học sinh phóng ngay ra khỏi lớp."
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "pattern": "～や・～や否や",
+   "reading": "や・やいなや",
+   "level": "N1",
+   "meaning": "Vừa mới… thì ngay (bất ngờ)",
+   "note": "quan trọng, văn viết",
+   "examples": [
+    {
+     "jp": "帰宅するや否や、電話が鳴った。",
+     "vi": "Vừa về đến nhà thì điện thoại reo."
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "pattern": "～なり",
+   "reading": "なり",
+   "level": "N1",
+   "meaning": "Vừa mới… là đã lập tức (hành động bất thường)",
+   "note": "văn viết",
+   "examples": [
+    {
+     "jp": "彼は部屋に入ってくるなり、怒り出した。",
+     "vi": "Anh ấy vừa bước vào phòng là đã nổi giận."
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "pattern": "～そばから",
+   "reading": "そばから",
+   "level": "N1",
+   "meaning": "Vừa mới… là lại cứ… (lặp đi lặp lại)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "掃除するそばから子供が散らかす。",
+     "vi": "Vừa dọn dẹp xong thì trẻ con lại làm bừa."
+    }
+   ]
+  }
+ ]
+}

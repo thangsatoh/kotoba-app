@@ -1,0 +1,91 @@
+{
+ "category_id": 39,
+ "category": "XXXIX. 主張・断定",
+ "category_vi": "Chủ trương & Khẳng định",
+ "items": [
+  {
+   "id": 181,
+   "pattern": "～ものだ",
+   "reading": "ものだ",
+   "level": "N2",
+   "meaning": "Đương nhiên là… (bản chất)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "人は誰でも失敗するものだ。",
+     "vi": "Con người ai cũng có lúc thất bại."
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "pattern": "～わけではない",
+   "reading": "わけではない",
+   "level": "N2",
+   "meaning": "Không hẳn là… (phủ định một phần để khẳng định)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "怒っていない。ただ疲れているだけだ。",
+     "vi": "Tôi không giận. Chỉ là tôi đang mệt thôi."
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "pattern": "～に決まっている",
+   "reading": "にきまっている",
+   "level": "N2",
+   "meaning": "Chắc chắn là…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "そんなこと、嘘に決まっている。",
+     "vi": "Chuyện đó chắc chắn là xạo rồi."
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "pattern": "～に違いない",
+   "reading": "にちがいない",
+   "level": "N2",
+   "meaning": "Chắc chắn là… (tin tưởng)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は疲れているに違いない。",
+     "vi": "Chắc chắn anh ấy đang rất mệt."
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "pattern": "～といえども",
+   "reading": "といえども",
+   "level": "N1",
+   "meaning": "Dù cho có là… đi nữa (nhượng bộ để khẳng định)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "どんな偉人といえども、ミスをすることもある。",
+     "vi": "Dù là vĩ nhân vĩ đại đến đâu, đôi khi cũng mắc sai lầm."
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "pattern": "～ずにはおかない",
+   "reading": "ずにはおかない",
+   "level": "N1",
+   "meaning": "Chắc chắn sẽ làm… (ý chí mạnh mẽ)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼はこの成功を無駄にはせずにおかないだろう。",
+     "vi": "Anh ấy sẽ không để thành công này trở nên vô ích đâu."
+    }
+   ]
+  }
+ ]
+}

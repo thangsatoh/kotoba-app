@@ -1,0 +1,63 @@
+{
+ "category_id": 36,
+ "category": "XXXVI. 強制",
+ "category_vi": "Cưỡng chế, Bắt buộc",
+ "items": [
+  {
+   "id": 167,
+   "pattern": "～なければならない",
+   "reading": "なければならない",
+   "level": "N2",
+   "meaning": "Có nghĩa vụ phải…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "学生は勉強しなければならない。",
+     "vi": "Học sinh phải học tập."
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "pattern": "～ずにはいられない",
+   "reading": "ずにはいられない",
+   "level": "N1",
+   "meaning": "Không thể không… (thôi thúc)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼の話を聞いて、笑わずにはいられなかった。",
+     "vi": "Nghe câu chuyện của anh ấy, tôi không thể không bật cười."
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "pattern": "～ざるを得ない",
+   "reading": "ざるをえない",
+   "level": "N1",
+   "meaning": "(Không muốn nhưng) buộc phải làm…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "状況が悪く、計画の変更を余儀なくされた（＝変更せざるを得ない）。",
+     "vi": "Tình hình xấu đi, buộc phải thay đổi kế hoạch."
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "pattern": "～べし",
+   "reading": "べし",
+   "level": "N1",
+   "meaning": "Nên… (nghĩa vụ mạnh, cổ)",
+   "note": "cổ ngữ, nhấn mạnh",
+   "examples": [
+    {
+     "jp": "為すべきことを為せ。",
+     "vi": "Hãy làm những gì cần phải làm."
+    }
+   ]
+  }
+ ]
+}

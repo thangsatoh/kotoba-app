@@ -1,0 +1,109 @@
+{
+ "category_id": 1,
+ "category": "I. 動作の対象",
+ "category_vi": "Đối tượng hành động",
+ "items": [
+  {
+   "id": 1,
+   "pattern": "～について",
+   "reading": "について",
+   "level": "N2",
+   "meaning": "về…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "日本の歴史について研究しています。",
+     "vi": "Tôi đang nghiên cứu về lịch sử Nhật Bản."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "pattern": "～に関して・～に関する",
+   "reading": "にかんして・にかんする",
+   "level": "N2",
+   "meaning": "liên quan đến…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "その件に関して、新しい情報が入った。",
+     "vi": "Về vụ việc đó, đã có thông tin mới."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "pattern": "～に対して・～に対する",
+   "reading": "にたいして・にたいする",
+   "level": "N2",
+   "meaning": "đối với…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "目上の人に対して敬語を使う。",
+     "vi": "Dùng kính ngữ đối với người bề trên."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "pattern": "～にこたえて・～にこたえる",
+   "reading": "にこたえて・にこたえる",
+   "level": "N2",
+   "meaning": "đáp lại…, đáp ứng…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "ファンの期待にこたえて歌った。",
+     "vi": "Đã hát để đáp lại kỳ vọng của người hâm mộ."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "pattern": "～をめぐって・～をめぐる",
+   "reading": "をめぐって・をめぐる",
+   "level": "N2",
+   "meaning": "xoay quanh…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "遺産をめぐって兄弟で争っている。",
+     "vi": "Anh em đang tranh chấp xoay quanh vấn đề di sản."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "pattern": "～向けに・～向けの・～向けだ",
+   "reading": "むけに・むけの・むけだ",
+   "level": "N2",
+   "meaning": "dành cho…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "これは初心者向けの教科書です。",
+     "vi": "Đây là sách giáo khoa dành cho người mới bắt đầu."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "pattern": "～にかかわる",
+   "reading": "にかかわる",
+   "level": "N1",
+   "meaning": "liên quan đến…, ảnh hưởng đến…",
+   "note": "văn viết, quan trọng",
+   "examples": [
+    {
+     "jp": "命にかかわる重大な病気だ。",
+     "vi": "Đây là căn bệnh nghiêm trọng liên quan đến tính mạng."
+    },
+    {
+     "jp": "彼の今後の人生にかかわる問題だ。",
+     "vi": "Đây là vấn đề ảnh hưởng đến cuộc đời sau này của anh ấy."
+    }
+   ]
+  }
+ ]
+}

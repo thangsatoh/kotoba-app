@@ -1,0 +1,77 @@
+{
+ "category_id": 32,
+ "category": "XXXIII. 否定・部分否定",
+ "category_vi": "Phủ định & Phủ định một phần",
+ "items": [
+  {
+   "id": 147,
+   "pattern": "～わけではない",
+   "reading": "わけではない",
+   "level": "N2",
+   "meaning": "Không hẳn là…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "嫌いなわけではないが、今は食べたくない。",
+     "vi": "Không hẳn là tôi ghét, nhưng bây giờ tôi không muốn ăn."
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "pattern": "～どころか",
+   "reading": "どころか",
+   "level": "N2",
+   "meaning": "Hoàn toàn ngược lại với dự đoán",
+   "note": null,
+   "examples": [
+    {
+     "jp": "週末は休むどころか、仕事が忙しかった。",
+     "vi": "Cuối tuần không những không được nghỉ mà còn bận rộn với công việc."
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "pattern": "～かねる",
+   "reading": "かねる",
+   "level": "N2",
+   "meaning": "(Về mặt tâm lý) không thể…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "その提案には賛成しかねる。",
+     "vi": "Tôi không thể đồng ý với đề xuất đó."
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "pattern": "～べくもない",
+   "reading": "べくもない",
+   "level": "N1",
+   "meaning": "Không thể… vì không có điều kiện",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼は優勝など望むべくもない。",
+     "vi": "Anh ấy không thể nào mong vô địch được."
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "pattern": "～にはあたらない",
+   "reading": "にはあたらない",
+   "level": "N1",
+   "meaning": "Không cần phải… (không có gì to tát)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "驚くにはあたらない。",
+     "vi": "Không có gì phải ngạc nhiên cả."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "category_id": 5,
+ "category": "V. 時点・場面",
+ "category_vi": "Thời điểm・Tình huống",
+ "items": [
+  {
+   "id": 25,
+   "pattern": "～折（に）・～折の",
+   "reading": "おり（に）・おりの",
+   "level": "N2",
+   "meaning": "Nhân dịp/ Khi…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "お近くにお越しの折には、ぜひお立ち寄りください。",
+     "vi": "Khi có dịp đến gần đây, xin hãy ghé qua."
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "pattern": "～際に・～際の",
+   "reading": "さいに・さいの",
+   "level": "N2",
+   "meaning": "Khi… (trang trọng)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "申し込みの際に、身分証明書が必要です。",
+     "vi": "Khi đăng ký, cần có giấy tờ tùy thân."
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "pattern": "～に際して",
+   "reading": "にさいして",
+   "level": "N2",
+   "meaning": "Nhân khi bắt đầu… (chuẩn bị sự kiện)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "開店に際して、多くの花が届いた。",
+     "vi": "Nhân dịp khai trương, nhiều hoa đã được gửi đến."
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "pattern": "～最中に・～最中だ",
+   "reading": "さいちゅうに・さいちゅうだ",
+   "level": "N2",
+   "meaning": "Đúng lúc đang cao trào…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "試合の最中に雨が降ってきた。",
+     "vi": "Đang lúc trận đấu diễn ra thì trời đổ mưa."
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "pattern": "～にあって",
+   "reading": "にあって",
+   "level": "N1",
+   "meaning": "Trong hoàn cảnh/ Ở vào tình thế…",
+   "note": "quan trọng, văn viết",
+   "examples": [
+    {
+     "jp": "厳しい状況にあって、彼は諦めなかった。",
+     "vi": "Trong hoàn cảnh khắc nghiệt, anh ấy đã không bỏ cuộc."
+    }
+   ]
+  }
+ ]
+}

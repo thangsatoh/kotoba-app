@@ -1,0 +1,77 @@
+{
+ "category_id": 38,
+ "category": "XXXVIII. 感嘆・願望",
+ "category_vi": "Cảm thán & Nguyện vọng",
+ "items": [
+  {
+   "id": 176,
+   "pattern": "～ものだ",
+   "reading": "ものだ",
+   "level": "N2",
+   "meaning": "Cảm thấy… sâu sắc",
+   "note": null,
+   "examples": [
+    {
+     "jp": "昔はよくここで遊んだものだ。",
+     "vi": "Ngày xưa tôi thường hay chơi ở đây."
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "pattern": "～たいものだ",
+   "reading": "たいものだ",
+   "level": "N2",
+   "meaning": "Thực sự rất muốn…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "一度でいいから、宇宙へ行ってみたいものだ。",
+     "vi": "Chỉ một lần thôi cũng được, tôi rất muốn thử đi lên vũ trụ."
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "pattern": "～てたまらない",
+   "reading": "てたまらない",
+   "level": "N2",
+   "meaning": "Không thể chịu đựng được vì quá…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "会いたくてたまらない。",
+     "vi": "Tôi nhớ (muốn gặp) đến mức không chịu nổi."
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "pattern": "～ことだ",
+   "reading": "ことだ",
+   "level": "N1",
+   "meaning": "Thật là… (cảm thán)",
+   "note": "quan trọng, cảm thán",
+   "examples": [
+    {
+     "jp": "なんという幸運なことだろう。",
+     "vi": "Thật là một điều may mắn biết bao!"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "pattern": "～んばかりだ",
+   "reading": "んばかりだ",
+   "level": "N1",
+   "meaning": "Cứ như thể sắp… (biểu lộ cảm xúc)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "喜びせんばかりに飛び跳ねた。",
+     "vi": "Nhảy cẫng lên như thể hiện niềm vui sướng tột độ."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "category_id": 10,
+ "category": "X. 付帯や非付帯",
+ "category_vi": "Kèm theo & Không kèm theo",
+ "items": [
+  {
+   "id": 51,
+   "pattern": "～ついでに",
+   "reading": "ついでに",
+   "level": "N2",
+   "meaning": "Nhân tiện khi làm việc gì đó, làm luôn việc khác",
+   "note": null,
+   "examples": [
+    {
+     "jp": "買い物のついでに、銀行に寄った。",
+     "vi": "Nhân tiện đi mua sắm, tôi ghé qua ngân hàng."
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "pattern": "～つつ",
+   "reading": "つつ",
+   "level": "N2",
+   "meaning": "Vừa… vừa…",
+   "note": "văn viết",
+   "examples": [
+    {
+     "jp": "将来のことを考えつつ、努力している。",
+     "vi": "Vừa suy nghĩ về tương lai, tôi vừa nỗ lực."
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "pattern": "～ことなく",
+   "reading": "ことなく",
+   "level": "N2",
+   "meaning": "Mà không…",
+   "note": "văn viết",
+   "examples": [
+    {
+     "jp": "彼は休むことなく働き続けた。",
+     "vi": "Anh ấy tiếp tục làm việc mà không nghỉ ngơi."
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "pattern": "～かたわら",
+   "reading": "かたわら",
+   "level": "N1",
+   "meaning": "Bên cạnh công việc chính, còn làm việc khác",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼は教師の仕事のかたわら、小説を書いている。",
+     "vi": "Bên cạnh công việc giáo viên, anh ấy còn viết tiểu thuyết."
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "pattern": "～がてら",
+   "reading": "がてら",
+   "level": "N1",
+   "meaning": "Nhân tiện làm việc gì đó, cũng đạt được mục đích khác",
+   "note": null,
+   "examples": [
+    {
+     "jp": "散歩がてら、手紙を出しに行く。",
+     "vi": "Nhân tiện đi dạo, tôi đi gửi thư luôn."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "category_id": 17,
+ "category": "XVII. 評価の視点",
+ "category_vi": "Góc nhìn đánh giá",
+ "items": [
+  {
+   "id": 85,
+   "pattern": "～わりに(は)",
+   "reading": "わりに(は)",
+   "level": "N2",
+   "meaning": "So với… thì (trái với dự đoán)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "この店は安いわりに、とても美味しい。",
+     "vi": "Quán này giá rẻ mà lại rất ngon."
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "pattern": "～にしては",
+   "reading": "にしては",
+   "level": "N2",
+   "meaning": "So với sự thật là… (trái với dự đoán)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "初めてにしては、よくできた。",
+     "vi": "Xét là lần đầu tiên thì làm khá tốt."
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "pattern": "～向きに・～向きの",
+   "reading": "むきに・むきの",
+   "level": "N2",
+   "meaning": "Phù hợp với…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼の性格は、この仕事向きだ。",
+     "vi": "Tính cách của anh ấy phù hợp với công việc này."
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "pattern": "～ともなると / ～ともなれば",
+   "reading": "ともなると / ともなれば",
+   "level": "N1",
+   "meaning": "Khi đạt đến trình độ cao như…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "プロともなれば、ミスは許されない。",
+     "vi": "Khi đã là dân chuyên nghiệp thì không được phép mắc lỗi."
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "pattern": "～たる",
+   "reading": "たる",
+   "level": "N1",
+   "meaning": "Người ở vị trí cao như…",
+   "note": "văn viết, quan trọng",
+   "examples": [
+    {
+     "jp": "学生たるもの、勉強を第一にすべきだ。",
+     "vi": "Đã là học sinh thì nên đặt việc học lên hàng đầu."
+    }
+   ]
+  }
+ ]
+}

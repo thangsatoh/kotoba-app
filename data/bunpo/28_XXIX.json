@@ -1,0 +1,63 @@
+{
+ "category_id": 28,
+ "category": "XXIX. 傾向・状態",
+ "category_vi": "Xu hướng & Trạng thái",
+ "items": [
+  {
+   "id": 132,
+   "pattern": "～がちだ",
+   "reading": "がちだ",
+   "level": "N2",
+   "meaning": "Có xu hướng… (thường là điều xấu)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "最近、病気がちだ。",
+     "vi": "Dạo gần đây tôi hay bị ốm."
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "pattern": "～気味だ",
+   "reading": "ぎみだ",
+   "level": "N2",
+   "meaning": "Có một chút xu hướng…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "今日は少し風邪気味だ。",
+     "vi": "Hôm nay tôi hơi có cảm giác bị cảm."
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "pattern": "～だらけだ",
+   "reading": "だらけだ",
+   "level": "N2",
+   "meaning": "Đầy… (trạng thái xấu)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "この部屋はゴミだらけだ。",
+     "vi": "Căn phòng này đầy rác."
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "pattern": "～まみれ",
+   "reading": "まみれ",
+   "level": "N2",
+   "meaning": "Bị bẩn bởi…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "泥まみれになって遊んだ。",
+     "vi": "Chơi đùa đến mức lấm lem bùn đất."
+    }
+   ]
+  }
+ ]
+}

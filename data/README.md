@@ -10,23 +10,24 @@ Mọi dữ liệu học nằm ở đây. App tự đọc, bạn **không cần s
 ```
 data/
 ├── README.md                 ← file này (form JSON + quy tắc)
-├── vocab/                    ← TỪ VỰNG (tiếng Nhật + tiếng Anh) và dữ liệu CẶP TỪ
-│   ├── index.json            ← danh sách các file từ vựng
-│   ├── G1-1.json
-│   ├── G1-Td-thD.json        ← có thêm trường transitive* → hiện ở tab "Cặp từ" (tự/tha động)
-│   └── G1-doiNghia.json      ← có thêm trường antonym*    → hiện ở tab "Cặp từ" (trái nghĩa)
-├── bunpo/                    ← NGỮ PHÁP
-│   ├── index.json            ← danh sách nhóm (category) + file tương ứng
-│   └── I_doutai_taishou.json ← mỗi nhóm một file
+├── vocab/                    ← TỪ VỰNG (Nhật + Anh) và dữ liệu CẶP TỪ
+│   ├── index.json            ← danh sách các file, THEO THỨ TỰ (xem lưu ý ở mục 1)
+│   ├── ja/                   ← tiếng Nhật, mỗi chủ đề một file (G1-1.json, G1-Td-thD.json, G1-doiNghia.json, G2-..., G3-..., G-na.json, G-i.json)
+│   └── en/                   ← tiếng Anh (en_oxford3000.json, en-grammar.json)
+├── bunpo/                    ← NGỮ PHÁP JA: index.json + mỗi nhóm một file (01_I.json ... 39_XXXIX.json)
 └── english/                  ← TIẾNG ANH: động từ bất quy tắc + lộ trình 30 ngày
     ├── index.json
     ├── irregular-verbs.json
     └── roadmap-30days.json
 ```
 
+**Dữ liệu thật nằm ở đây, không nằm trong nút "Nhập file".** Mỗi lần mở hoặc tải lại trang, app nạp lại từ thư mục `data/` và **thay** mọi thứ bạn nhập tay trước đó (nút "Nhập file" chỉ để thử nhanh khi không có web server). Muốn thêm hay sửa dữ liệu lâu dài: sửa file trong `data/`, rồi upload lại. Tiến độ học thì không mất vì lưu riêng.
+
 **Thêm một file mới**: (1) tạo file `.json` trong đúng thư mục, (2) thêm một dòng vào `index.json` của thư mục đó,
 (3) chạy kiểm tra: `python3 tools/check_data.py`, (4) upload lên GitHub/Cloudflare.
 Muốn tạm ẩn một file từ vựng mà không xóa: thêm `"enabled": false` vào dòng của nó trong `index.json`.
+
+> **Lưu ý về thứ tự trong `data/vocab/index.json`:** với các từ xuất hiện ở nhiều chủ đề (hiện có khoảng 1.100 từ), từ đứng trước giữ khóa tiến độ gốc, từ đứng sau có khóa riêng. Vì vậy **không đổi chỗ các file đã có**; file mới thêm vào **cuối** danh sách. Tên file có thể nằm trong thư mục con (ví dụ `ja/G1-1.json`).
 
 ---
 
@@ -35,9 +36,9 @@ Muốn tạm ẩn một file từ vựng mà không xóa: thêm `"enabled": fals
 ```json
 {
   "files": [
-    {"file": "G1-1.json", "title": "G1-1 · Từ vựng"},
-    {"file": "G1-Td-thD.json", "title": "G1 · Tự/Tha động"},
-    {"file": "G1-doiNghia.json", "enabled": false}
+    {"file": "ja/G1-1.json", "title": "G1-1 (144)"},
+    {"file": "ja/G1-Td-thD.json", "title": "G1 Tự/Tha động"},
+    {"file": "ja/G1-doiNghia.json", "enabled": false}
   ]
 }
 ```

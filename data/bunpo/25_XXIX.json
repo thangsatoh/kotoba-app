@@ -1,0 +1,91 @@
+{
+ "category_id": 25,
+ "category": "XXIX. 仮定条件・確定条件",
+ "category_vi": "Điều kiện giả định & Điều kiện xác định",
+ "items": [
+  {
+   "id": 118,
+   "pattern": "～なら",
+   "reading": "なら",
+   "level": "N2",
+   "meaning": "Giả định rằng…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "時間があるなら、手伝ってほしい。",
+     "vi": "Nếu có thời gian thì hãy giúp tôi nhé."
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "pattern": "～ば～ほど",
+   "reading": "ば～ほど",
+   "level": "N2",
+   "meaning": "Càng… càng…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "頑張れば頑張るほど、結果が出る。",
+     "vi": "Càng cố gắng thì càng có kết quả."
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "pattern": "～ともなると",
+   "reading": "ともなると",
+   "level": "N1",
+   "meaning": "Khi ở trong tình huống/trình độ…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "社会人ともなれば、責任が伴う。",
+     "vi": "Khi đã là người đi làm thì phải có trách nhiệm."
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "pattern": "～となると",
+   "reading": "となると",
+   "level": "N2",
+   "meaning": "Khi chuyển sang chủ đề…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼のこととなると、誰も何も言えない。",
+     "vi": "Hễ động đến chuyện của anh ấy là không ai nói được gì."
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "pattern": "～てこそ",
+   "reading": "てこそ",
+   "level": "N1",
+   "meaning": "Chỉ khi… thì mới có giá trị",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "努力してこそ、成功がある。",
+     "vi": "Chỉ khi nỗ lực mới có thành công."
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "pattern": "～ばこそ",
+   "reading": "ばこそ",
+   "level": "N1",
+   "meaning": "Chính vì có lý do… nên (nhấn mạnh)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "あなたのためを思えばこそ、厳しいことを言う。",
+     "vi": "Chính vì nghĩ cho bạn nên tôi mới nói những lời nghiêm khắc."
+    }
+   ]
+  }
+ ]
+}

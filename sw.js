@@ -1,6 +1,6 @@
 // Service worker: dùng được offline.
 // Đổi VERSION mỗi khi bạn sửa index.html / app.js / style.css để máy người dùng cập nhật ngay.
-const VERSION = 'kotoba-v8';
+const VERSION = 'kotoba-v9';
 const CORE = ['./', './index.html', './style.css', './app.js', './bunpo.js', './pairs.js', './irregular.js', './roadmap.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './data/vocab/index.json', './data/bunpo/index.json', './data/english/index.json'];
 
 self.addEventListener('install', event => {

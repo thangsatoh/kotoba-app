@@ -443,9 +443,17 @@
             return { total: items.length, crossTopic, noExample, noReading };
         }
 
-        function saveVocabCache() {
-            if (!lsSet(VOCAB_CACHE_KEY, JSON.stringify(allItems))) {
-                showToast('Bộ nhớ đầy, không lưu được kho từ trên máy', '⚠️');
+        // Lưu bản sao kho từ trên máy (bỏ các trường rỗng cho gọn). quiet = true khi dữ liệu đến từ server:
+        // lúc đó nếu bộ nhớ trình duyệt không đủ chỗ thì bỏ qua êm (lần sau vẫn đọc lại từ server).
+        function saveVocabCache(quiet = false) {
+            const compact = allItems.map(i => {
+                const o = {};
+                Object.keys(i).forEach(k => { if (i[k] !== '' && i[k] !== null && i[k] !== undefined) o[k] = i[k]; });
+                return o;
+            });
+            if (!lsSet(VOCAB_CACHE_KEY, JSON.stringify(compact))) {
+                try { localStorage.removeItem(VOCAB_CACHE_KEY); } catch (e) { /* bỏ qua */ }
+                if (!quiet) showToast('Bộ nhớ trình duyệt đầy, không lưu được kho từ trên máy', '⚠️');
             }
         }
 
@@ -1047,7 +1055,7 @@
                 const removedDup = mapped.length - cleaned.length;
                 const skipped = rawArray.length - mapped.length;
                 allItems = cleaned;
-                saveVocabCache();
+                saveVocabCache(true);
 
                 vocabUrlList = okFiles.map(f => src.source === 'data/vocab' ? `./data/vocab/${f.file}` : `./${f.file}`);
                 if (src.source === 'data/vocab') vocabUrlList.push('./data/vocab/index.json');

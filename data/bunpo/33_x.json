@@ -1,0 +1,77 @@
+{
+ "category_id": 33,
+ "category": "XXXIV-1. 伝聞・推量",
+ "category_vi": "Truyền đạt & Suy đoán 1",
+ "items": [
+  {
+   "id": 152,
+   "pattern": "～そうだ",
+   "reading": "そうだ",
+   "level": "N2",
+   "meaning": "Nghe nói… / Trông có vẻ…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "天気予報によると、明日は雨だそうだ。",
+     "vi": "Theo dự báo thời tiết, nghe nói ngày mai trời mưa."
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "pattern": "～らしい",
+   "reading": "らしい",
+   "level": "N2",
+   "meaning": "Suy đoán dựa trên thông tin khách quan",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は最近忙しいらしい。",
+     "vi": "Có vẻ dạo này anh ấy bận rộn."
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "pattern": "～ようだ",
+   "reading": "ようだ",
+   "level": "N2",
+   "meaning": "Suy đoán hoặc trạng thái chủ quan",
+   "note": null,
+   "examples": [
+    {
+     "jp": "どうやら誤解しているようだ。",
+     "vi": "Có vẻ như đã có sự hiểu lầm."
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "pattern": "～げだ",
+   "reading": "げだ",
+   "level": "N2",
+   "meaning": "Trông có vẻ… (cảm xúc)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は悲しげな顔をしている。",
+     "vi": "Anh ấy có vẻ mặt buồn."
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "pattern": "～かのようだ",
+   "reading": "かのようだ",
+   "level": "N1",
+   "meaning": "Cứ như thể là…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "彼はすべてを知っているかのように話す。",
+     "vi": "Anh ấy nói chuyện cứ như thể biết mọi thứ vậy."
+    }
+   ]
+  }
+ ]
+}

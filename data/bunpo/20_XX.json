@@ -1,0 +1,63 @@
+{
+ "category_id": 20,
+ "category": "XX. 無関係や無視や例外",
+ "category_vi": "Không liên quan, Phớt lờ, Ngoại lệ",
+ "items": [
+  {
+   "id": 98,
+   "pattern": "～にかかわらず / ～にせよ",
+   "reading": "にかかわらず / にせよ",
+   "level": "N2",
+   "meaning": "Không liên quan đến…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "性別にかかわらず、誰でも参加できる。",
+     "vi": "Không phân biệt giới tính, ai cũng có thể tham gia."
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "pattern": "～をよそに",
+   "reading": "をよそに",
+   "level": "N1",
+   "meaning": "Phớt lờ…, không liên quan…",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "親の心配をよそに、彼は遊んでばかりいる。",
+     "vi": "Phớt lờ nỗi lo của cha mẹ, anh ấy chỉ suốt ngày chơi."
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "pattern": "～をものともせず",
+   "reading": "をものともせず",
+   "level": "N1",
+   "meaning": "Không sợ…, phớt lờ…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼は困難をものともせず、目標を達成した。",
+     "vi": "Không sợ khó khăn, anh ấy đã đạt được mục tiêu."
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "pattern": "～問わず",
+   "reading": "とわず",
+   "level": "N2",
+   "meaning": "Không liên quan đến…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "年齢を問わず、募集しています。",
+     "vi": "Chúng tôi đang tuyển dụng không giới hạn độ tuổi."
+    }
+   ]
+  }
+ ]
+}

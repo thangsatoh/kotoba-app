@@ -1,0 +1,49 @@
+{
+ "category_id": 30,
+ "category": "XXXI. 経過",
+ "category_vi": "Quá trình",
+ "items": [
+  {
+   "id": 139,
+   "pattern": "～てくる / ～ていく",
+   "reading": "てくる / ていく",
+   "level": "N2",
+   "meaning": "Thay đổi theo thời gian",
+   "note": null,
+   "examples": [
+    {
+     "jp": "寒くなってくる。",
+     "vi": "Trời trở nên lạnh dần."
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "pattern": "～ずじまいだ",
+   "reading": "ずじまいだ",
+   "level": "N1",
+   "meaning": "Kết thúc mà không làm gì cả",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "結局、一度も会わずじまいだった。",
+     "vi": "Cuối cùng, tôi đã không gặp được lần nào."
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "pattern": "～てまで",
+   "reading": "てまで",
+   "level": "N1",
+   "meaning": "Đến mức phải làm… (vất vả)",
+   "note": null,
+   "examples": [
+    {
+     "jp": "借金をしてまで、高級車を買う。",
+     "vi": "Mua xe hơi hạng sang đến mức phải vay nợ."
+    }
+   ]
+  }
+ ]
+}

@@ -181,7 +181,11 @@ def check_vocab():
             continue
         total += len(rows)
         check_vocab_file(f, rows)
-    for f in sorted(os.listdir(base)):
+    on_disk = []
+    for root, _, fs in os.walk(base):
+        for fn in fs:
+            on_disk.append(os.path.relpath(os.path.join(root, fn), base).replace(os.sep, '/'))
+    for f in sorted(on_disk):
         if f.endswith('.json') and f != 'index.json' and f not in listed:
             add('CHÚ Ý', 'idx', 'file có trong thư mục nhưng chưa khai báo trong index.json (app sẽ không nạp)', f)
         elif not f.endswith('.json') and f != 'index.json':

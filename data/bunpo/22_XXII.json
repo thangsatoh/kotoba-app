@@ -1,0 +1,63 @@
+{
+ "category_id": 22,
+ "category": "XXII. 強調その１",
+ "category_vi": "Nhấn mạnh 1",
+ "items": [
+  {
+   "id": 106,
+   "pattern": "～こそ",
+   "reading": "こそ",
+   "level": "N2",
+   "meaning": "Chính là…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "これこそ私が探していた本だ。",
+     "vi": "Đây chính là cuốn sách tôi đang tìm."
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "pattern": "～さえ / ～ですら",
+   "reading": "さえ / ですら",
+   "level": "N2",
+   "meaning": "Ngay cả một ví dụ cực đoan như…",
+   "note": null,
+   "examples": [
+    {
+     "jp": "彼でさえ分からない問題を、私が解けるはずがない。",
+     "vi": "Ngay cả anh ấy còn không hiểu, tôi làm sao giải được."
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "pattern": "～さえ～ば",
+   "reading": "さえ～ば",
+   "level": "N2",
+   "meaning": "Chỉ cần có điều kiện… thì không cần gì khác",
+   "note": null,
+   "examples": [
+    {
+     "jp": "体さえ丈夫なら、何でもできる。",
+     "vi": "Chỉ cần cơ thể khỏe mạnh thì việc gì cũng làm được."
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "pattern": "～極まる / ～極まりない",
+   "reading": "きわまる / きわまりない",
+   "level": "N1",
+   "meaning": "Vô cùng… (vượt quá giới hạn)",
+   "note": "quan trọng",
+   "examples": [
+    {
+     "jp": "失礼極まる態度だ。",
+     "vi": "Thái độ vô cùng thất lễ."
+    }
+   ]
+  }
+ ]
+}
